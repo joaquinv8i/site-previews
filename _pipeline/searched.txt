@@ -19,3 +19,15 @@ bakery|Montgomery AL
 alterations|Spokane WA
 barbershop|Savannah GA
 soul food|Columbia SC
+barbershop|Macon GA
+nail salon|Lakeland FL
+bakery cakes|Lexington KY
+hair salon|Augusta GA
+auto repair|Springfield MO
+mobile mechanic|Little Rock AR
+alterations|Birmingham AL
+upholstery|Richmond VA
+dog grooming|Tulsa OK
+hair salon|Knoxville TN
+Mexican restaurant|Bakersfield CA
+mobile detailing|Pensacola FL
