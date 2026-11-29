@@ -154,5 +154,42 @@
  ],
  "hfont": "Playfair Display",
  "bfont": "Karla",
- "radius": "0"
+ "radius": "0",
+ "quotes": [
+  "Undoubtedly the best cake in the world.",
+  "Absolutely delicious strawberry cupcakes",
+  "Beyond her incredible baking skills, Ms. Peggy was an absolute pleasure to work with."
+ ],
+ "form": {
+  "h": "Send an order request",
+  "intro": "Fill this in and it opens an email to Peggy with your details. She'll reply to confirm.",
+  "subject": "Cake order request",
+  "button": "Send order request",
+  "fields": [
+   [
+    "Your name",
+    "text"
+   ],
+   [
+    "Phone",
+    "tel"
+   ],
+   [
+    "Date you need it",
+    "date"
+   ],
+   [
+    "Number of people",
+    "number"
+   ],
+   [
+    "Cake, flavor and filling",
+    "textarea"
+   ],
+   [
+    "Design or picture to match",
+    "textarea"
+   ]
+  ]
+ }
 }

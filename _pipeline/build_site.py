@@ -159,6 +159,7 @@ def page(b):
     second = (f'<a class="btn line" href="tel:{tel}">Call {e(disp)}</a>' if cta_url
               else f'<a class="btn line" href="{maps}" target="_blank" rel="noopener">Get directions</a>' if place or "garage" in b["slug"] else "")
     css = CSS % dict(b["pal"], radius=b["radius"], hfont=b["hfont"], bfont=b.get("bfont","Inter"))
+    css += EXTRA_CSS
     fonts = "&".join("family=" + f for f in b["fonts"])
 
     # menu
@@ -172,15 +173,24 @@ def page(b):
         return f'<li><span>{e(n)}</span><span class="d">{e(d or "")}</span><span class="p">{e(p or "")}</span></li>'
     menu = "".join(f'<div class="cat" data-cat="{e(c)}">{f"<h3>{e(c)}</h3>" if len(cats)>1 else ""}<ul class="menu{"" if priced else " plain"}">' +
                    "".join(li(*it) for it in items) + "</ul></div>" for c, items in cats)
+    notice = f'<p class="notice">{e(b["notice"])}</p>' if b.get("notice") else ""
     menu_photo = "" if place else f'<div class="ph" style="aspect-ratio:4/5"><img src="{U.format(ph[1],900)}" alt="" loading="lazy" width="900" height="1125"></div>'
-    menu_sec = (f'<section id="prices"><div class="wrap"><h2>{e(b["menu_h"])}</h2><p class="intro">{e(b["menu_intro"])}</p>{tabs}<div class="cats">{menu}</div></div></section>'
+    menu_sec = (f'<section id="prices"><div class="wrap"><h2>{e(b["menu_h"])}</h2><p class="intro">{e(b["menu_intro"])}</p>{tabs}<div class="cats">{menu}</div>{notice}</div></section>'
                 if place else
-                f'<section id="prices"><div class="wrap split"><div><h2>{e(b["menu_h"])}</h2><p class="intro">{e(b["menu_intro"])}</p>{menu}</div>{menu_photo}</div></section>')
+                f'<section id="prices"><div class="wrap split"><div><h2>{e(b["menu_h"])}</h2><p class="intro">{e(b["menu_intro"])}</p>{menu}{notice}</div>{menu_photo}</div></section>')
 
+    qs = b.get("quotes") or []
+    quotes_sec = (f'<section id="reviews" style="padding-top:0"><div class="wrap"><h2>{e(b.get("quotes_h") or "What customers say on Google")}</h2><p class="intro">{b["rating"]} out of 5 from {b["reviews"]} Google reviews. A few of them:</p><ul class="quotes">' +
+                  "".join(f"<li><q>{e(x)}</q><span>Google review</span></li>" for x in qs) + "</ul></div></section>") if qs else ""
+    fm = b.get("form")
+    form_html = ""
+    if fm:
+        flds = "".join(f'<label class="{"full" if t=="textarea" else ""}">{e(l)}' + (f'<textarea name="{e(l)}"></textarea>' if t=="textarea" else f'<input name="{e(l)}" type="{t}"' + (' autocomplete="name"' if t=="text" and l=="Your name" else ' autocomplete="tel"' if t=="tel" else "") + ">") + "</label>" for l, t in fm["fields"])
+        form_html = f'<h3 style="margin-top:48px">{e(fm["h"])}</h3><p class="intro">{e(fm["intro"])}</p><form class="req" data-to="{b["email"]}" data-subject="{e(fm["subject"])}">{flds}<button class="btn main" type="submit">{e(fm["button"])}</button></form>'
     steps = "".join(f"<li><b>{e(t)}</b><p>{e(d)}</p></li>" for t, d in b["steps"])
     good = "".join(f"<li>{e(g)}</li>" for g in b["good"])
     how = f'''<section id="book" style="padding-top:0"><div class="wrap"><h2>{b.get('book_h') or ('How to book' if place else 'How it works')}</h2><p class="intro">{"Three steps, start to finish." }</p>
-<ol class="steps">{steps}</ol><div class="good"><b>Good to know</b><ul>{good}</ul></div></div></section>'''
+<ol class="steps">{steps}</ol><div class="good"><b>Good to know</b><ul>{good}</ul></div>{form_html}</div></section>'''
 
     faq = "".join(f"<details><summary>{e(qq)}</summary><p>{e(a)}</p></details>" for qq, a in b["faq"])
     faq_sec = f'<section id="faq" style="padding-top:0"><div class="wrap split"><div><h2>Questions</h2><p class="intro">Quick answers to common questions.</p></div><div>{faq}</div></div></section>'
@@ -229,6 +239,7 @@ def page(b):
 {f'<div class="gal">{gallery}</div>' if gallery else ''}
 </div>
 {menu_sec}
+{quotes_sec}
 {how}
 {faq_sec}
 {visit}
@@ -237,6 +248,7 @@ def page(b):
  <p>Photos: stand-in images from Unsplash, to be replaced with the business's own.</p>
 </footer></div>
 <div class="bar">{main_btn}</div>
+<script>document.querySelectorAll("form.req").forEach(function(f){{f.addEventListener("submit",function(ev){{ev.preventDefault();var b=[];f.querySelectorAll("input,textarea").forEach(function(i){{if(i.value)b.push(i.name+": "+i.value)}});location.href="mailto:"+f.dataset.to+"?subject="+encodeURIComponent(f.dataset.subject)+"&body="+encodeURIComponent(b.join("\\n"))}})}});</script>
 <script>{JS % dict(hours=hours_js, tz=b.get('tz','Europe/London'))}</script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
@@ -250,6 +262,22 @@ gsap.from(el,{{y:18,opacity:0,duration:.5,ease:"power2.out",scrollTrigger:{{trig
 }});}}
 </script>
 </body></html>"""
+
+EXTRA_CSS = r"""
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none}
+.quotes li{border:1px solid var(--line);padding:24px;background:#fff8}
+.quotes q{display:block;font-size:18px;line-height:1.5;quotes:"\201C" "\201D"}
+.quotes span{display:block;margin-top:12px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.quotes{grid-template-columns:1fr;gap:12px}}
+.notice{margin-top:24px;color:var(--soft);font-size:14px;max-width:62ch}
+form.req{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;max-width:760px}
+form.req label{display:grid;gap:6px;font-size:15px;font-weight:600}
+form.req .full{grid-column:1/-1}
+form.req input,form.req textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--soft);background:#fff;color:var(--ink);border-radius:var(--r,0)}
+form.req textarea{min-height:110px}
+form.req button{grid-column:1/-1;justify-self:start}
+@media(max-width:760px){form.req{grid-template-columns:1fr}form.req button{justify-self:stretch}}
+"""
 
 for b in BIZ:
     open(f"{OUT}/{b['slug']}.html", "w").write(page(b))

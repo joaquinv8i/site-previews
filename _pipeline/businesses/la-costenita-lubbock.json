@@ -149,5 +149,12 @@
  ],
  "hfont": "Abril Fatface",
  "bfont": "Work Sans",
- "radius": "0"
+ "radius": "0",
+ "quotes": [
+  "Lubbock has a ceviche gem!!",
+  "the food was a huge portion and came with tostadas/saltines.",
+  "Brenda has always served up the best ceviche, shrimp cocktail, and the BEST oysters."
+ ],
+ "quotes_h": "Lo que dicen en Google",
+ "notice": "Consuming raw or undercooked seafood or shellfish may increase your risk of foodborne illness."
 }

@@ -103,7 +103,8 @@
  ],
  "good": [
   "Closed Sundays and Mondays.",
-  "Saturdays close at 3pm."
+  "Saturdays close at 3pm.",
+  "Ask for Marie or Tammy."
  ],
  "faq": [
   [
@@ -144,5 +145,10 @@
  ],
  "hfont": "Outfit",
  "bfont": "Work Sans",
- "radius": "0"
+ "radius": "0",
+ "quotes": [
+  "Both the ladies that work in there are so kind and so good with kids.",
+  "She was very patient, gentle, and accommodating.",
+  "Great haircuts. Great prices. Great atmosphere."
+ ]
 }

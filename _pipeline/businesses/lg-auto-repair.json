@@ -132,5 +132,38 @@
  ],
  "hfont": "Outfit",
  "bfont": "Work Sans",
- "radius": "8px"
+ "radius": "8px",
+ "quotes": [
+  "Great guy and great service that won't break the bank.",
+  "He is honest, affordable and trustworthy.",
+  "Lincoln quickly diagnosed the problem"
+ ],
+ "form": {
+  "h": "Ask for a quote",
+  "intro": "Fill this in and it opens an email to Lincoln with your details. He'll get back to you with a price.",
+  "subject": "Repair quote request",
+  "button": "Send quote request",
+  "fields": [
+   [
+    "Your name",
+    "text"
+   ],
+   [
+    "Phone",
+    "tel"
+   ],
+   [
+    "Year, make and model",
+    "text"
+   ],
+   [
+    "Mileage",
+    "text"
+   ],
+   [
+    "What's the car doing?",
+    "textarea"
+   ]
+  ]
+ }
 }

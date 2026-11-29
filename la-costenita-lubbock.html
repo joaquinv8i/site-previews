@@ -109,6 +109,20 @@ footer p+p{margin-top:6px}
  .bar{display:flex;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);z-index:10}
  .bar .btn{width:100%}
 }
+
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none}
+.quotes li{border:1px solid var(--line);padding:24px;background:#fff8}
+.quotes q{display:block;font-size:18px;line-height:1.5;quotes:"\201C" "\201D"}
+.quotes span{display:block;margin-top:12px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.quotes{grid-template-columns:1fr;gap:12px}}
+.notice{margin-top:24px;color:var(--soft);font-size:14px;max-width:62ch}
+form.req{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;max-width:760px}
+form.req label{display:grid;gap:6px;font-size:15px;font-weight:600}
+form.req .full{grid-column:1/-1}
+form.req input,form.req textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--soft);background:#fff;color:var(--ink);border-radius:var(--r,0)}
+form.req textarea{min-height:110px}
+form.req button{grid-column:1/-1;justify-self:start}
+@media(max-width:760px){form.req{grid-template-columns:1fr}form.req button{justify-self:stretch}}
 </style></head><body>
 <div class="note">Preview made for La Costeñita. Not the official site yet.</div>
 <div class="wrap">
@@ -125,7 +139,8 @@ footer p+p{margin-top:6px}
 </header>
 <div class="gal"><div class="ph"><img src="https://images.unsplash.com/photo-1769830644804-0ede2ee32a62?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div></div>
 </div>
-<section id="prices"><div class="wrap"><h2>Mariscos y antojitos</h2><p class="intro">Fresh Mexican seafood served with tostadas and saltines. Fruit is cut in front of you.</p><div class="cats"><div class="cat" data-cat="Mariscos"><h3>Mariscos</h3><ul class="menu plain"><li>Ceviche</li><li>Shrimp cocktail</li><li>Vuelve a la Vida cocktail</li><li>Oysters</li><li>Chicharrón especial with shrimp and octopus</li></ul></div><div class="cat" data-cat="Antojitos"><h3>Antojitos</h3><ul class="menu plain"><li>Fruta loca</li><li>Flan</li></ul></div></div></div></section>
+<section id="prices"><div class="wrap"><h2>Mariscos y antojitos</h2><p class="intro">Fresh Mexican seafood served with tostadas and saltines. Fruit is cut in front of you.</p><div class="cats"><div class="cat" data-cat="Mariscos"><h3>Mariscos</h3><ul class="menu plain"><li>Ceviche</li><li>Shrimp cocktail</li><li>Vuelve a la Vida cocktail</li><li>Oysters</li><li>Chicharrón especial with shrimp and octopus</li></ul></div><div class="cat" data-cat="Antojitos"><h3>Antojitos</h3><ul class="menu plain"><li>Fruta loca</li><li>Flan</li></ul></div></div><p class="notice">Consuming raw or undercooked seafood or shellfish may increase your risk of foodborne illness.</p></div></section>
+<section id="reviews" style="padding-top:0"><div class="wrap"><h2>Lo que dicen en Google</h2><p class="intro">4.8 out of 5 from 164 Google reviews. A few of them:</p><ul class="quotes"><li><q>Lubbock has a ceviche gem!!</q><span>Google review</span></li><li><q>the food was a huge portion and came with tostadas/saltines.</q><span>Google review</span></li><li><q>Brenda has always served up the best ceviche, shrimp cocktail, and the BEST oysters.</q><span>Google review</span></li></ul></div></section>
 <section id="book" style="padding-top:0"><div class="wrap"><h2>How to order</h2><p class="intro">Three steps, start to finish.</p>
 <ol class="steps"><li><b>Call or come in</b><p>Order by phone or at the counter.</p></li><li><b>Dine in or curbside</b><p>Eat in, or pick up at the curb.</p></li><li><b>Enjoy</b><p>Big portions with tostadas and saltines.</p></li></ol><div class="good"><b>Good to know</b><ul><li>Closed Mondays and Tuesdays.</li><li>Se habla español.</li></ul></div></div></section>
 <section id="faq" style="padding-top:0"><div class="wrap split"><div><h2>Questions</h2><p class="intro">Quick answers to common questions.</p></div><div><details><summary>When are you open?</summary><p>Wednesday to Sunday, 11am to 9pm.</p></details><details><summary>Can I pick up without going in?</summary><p>Yes, curbside pickup is available.</p></details><details><summary>Do you have oysters?</summary><p>Yes, along with ceviche and shrimp cocktails.</p></details><details><summary>Who runs it?</summary><p>Owner Brenda Haro.</p></details></div></div></section>
@@ -139,6 +154,7 @@ footer p+p{margin-top:6px}
  <p>Photos: stand-in images from Unsplash, to be replaced with the business's own.</p>
 </footer></div>
 <div class="bar"><a class="btn main" href="tel:+18063171700">Call to order</a></div>
+<script>document.querySelectorAll("form.req").forEach(function(f){f.addEventListener("submit",function(ev){ev.preventDefault();var b=[];f.querySelectorAll("input,textarea").forEach(function(i){if(i.value)b.push(i.name+": "+i.value)});location.href="mailto:"+f.dataset.to+"?subject="+encodeURIComponent(f.dataset.subject)+"&body="+encodeURIComponent(b.join("\n"))})});</script>
 <script>
 (function(){
  var H=[null, null, ["11:00", "21:00"], ["11:00", "21:00"], ["11:00", "21:00"], ["11:00", "21:00"], ["11:00", "21:00"]],TZ='America/Chicago';

@@ -96,3 +96,13 @@ Add new rows below the last filled row with Status "Not contacted", Preview file
 - Follow-up drafts created; replies received (highlight these)
 - Problems: rejected candidates and why, missing data, search gaps, anything that failed (push, Pages, Gmail, tracker)
 - Reminder: "Drafts are waiting in Gmail. Send 5-10 a day."
+
+## What good sites in each trade have (checked against real sites, Nov 2026)
+Fill what you can from real sources; ask the owner for the rest in the email ("What's missing").
+- **Every site**: 3 short real Google review quotes (`quotes`, exact words, under 20 words each, labelled "Google review"; never invent or edit). Staff first names only if they appear in reviews (add as a "Good to know" line).
+- **Barber / hair**: price and time per service (cut, fade, beard, kids, senior), walk-in vs appointment rule, barbers' names, photos of real cuts, payment methods. Ask for: price list, photos of cuts.
+- **Cake / bakery**: sizes and how many each serves, flavors and fillings, how far ahead to order, deposit/payment, pickup/delivery, allergy note, and an order request form (`form`: name, phone, date, people, flavor, design). Ask for: sizes/servings and prices, lead time, deposit, cake photos.
+- **Nail salon**: full menu with prices (manicure, gel, dip, acrylic full set/fill, pedicure tiers, add-ons like chrome, removal, kids), cancellation or walk-in policy, gift cards, techs' names. Ask for: price list, gift cards yes/no, photos of their work.
+- **Restaurant / mariscos**: full menu with descriptions and prices, drinks, pickup/delivery or online order link, gift cards. Raw seafood/oysters/ceviche: add the consumer advisory `notice`. Ask for: menu with prices, food photos, ordering link.
+- **Auto repair**: list of services (brakes, A/C, check engine, oil, transmission), makes served, warranty on repairs (e.g. months/miles), certifications (ASE) only if confirmed, waiting area/shuttle/after-hours drop-off, and a quote request form (`form`: name, phone, year/make/model, mileage, problem). Ask for: warranty, certifications, makes served, shop photos.
+Optional JSON keys the builder supports: `quotes` [strings], `quotes_h`, `notice`, `form` {h, intro, subject, button, fields: [[label, text|tel|date|number|textarea]]}.

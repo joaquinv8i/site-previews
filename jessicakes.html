@@ -109,6 +109,20 @@ footer p+p{margin-top:6px}
  .bar{display:flex;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);z-index:10}
  .bar .btn{width:100%}
 }
+
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none}
+.quotes li{border:1px solid var(--line);padding:24px;background:#fff8}
+.quotes q{display:block;font-size:18px;line-height:1.5;quotes:"\201C" "\201D"}
+.quotes span{display:block;margin-top:12px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.quotes{grid-template-columns:1fr;gap:12px}}
+.notice{margin-top:24px;color:var(--soft);font-size:14px;max-width:62ch}
+form.req{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;max-width:760px}
+form.req label{display:grid;gap:6px;font-size:15px;font-weight:600}
+form.req .full{grid-column:1/-1}
+form.req input,form.req textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--soft);background:#fff;color:var(--ink);border-radius:var(--r,0)}
+form.req textarea{min-height:110px}
+form.req button{grid-column:1/-1;justify-self:start}
+@media(max-width:760px){form.req{grid-template-columns:1fr}form.req button{justify-self:stretch}}
 </style></head><body>
 <div class="note">Preview made for JessiCakes. Not the official site yet.</div>
 <div class="wrap">
@@ -126,6 +140,7 @@ footer p+p{margin-top:6px}
 <div class="gal"><div class="ph"><img src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div></div>
 </div>
 <section id="prices"><div class="wrap"><h2>What Jessi bakes</h2><p class="intro">Birthday, baby shower and themed cakes, with matching cupcakes. Flavors include confetti, red velvet, vanilla and chocolate.</p><div class="cats"><div class="cat" data-cat="Cakes"><h3>Cakes</h3><ul class="menu plain"><li>Custom theme cakes</li><li>Tiered cakes</li><li>Birthday cakes</li><li>Baby shower cakes</li></ul></div><div class="cat" data-cat="Extras"><h3>Extras</h3><ul class="menu plain"><li>Cupcakes to match</li><li>Cookies</li><li>Edible images</li><li>Cake toppers</li></ul></div></div></div></section>
+
 <section id="book" style="padding-top:0"><div class="wrap"><h2>How to order</h2><p class="intro">Three steps, start to finish.</p>
 <ol class="steps"><li><b>Send a photo</b><p>Message or text a picture of the cake you want and the date.</p></li><li><b>Pick flavors</b><p>Choose sizes, flavors and any matching cupcakes.</p></li><li><b>Pick up</b><p>Collect it on Donnelly Road on the day.</p></li></ol><div class="good"><b>Good to know</b><ul><li>Weekends book up, so message early.</li><li>Last-minute orders are sometimes possible. Ask.</li></ul></div></div></section>
 <section id="faq" style="padding-top:0"><div class="wrap split"><div><h2>Questions</h2><p class="intro">Quick answers to common questions.</p></div><div><details><summary>Can you copy a cake from a picture?</summary><p>Yes, that&#x27;s how most orders start.</p></details><details><summary>What flavors do you have?</summary><p>Confetti, red velvet, vanilla and chocolate, among others.</p></details><details><summary>Can I get cupcakes to match?</summary><p>Yes, cupcakes can match the cake&#x27;s theme.</p></details><details><summary>How do I order?</summary><p>Text (419) 260-6956 or send an email.</p></details></div></div></section>
@@ -139,6 +154,7 @@ footer p+p{margin-top:6px}
  <p>Photos: stand-in images from Unsplash, to be replaced with the business's own.</p>
 </footer></div>
 <div class="bar"><a class="btn main" href="mailto:jessicakes5932@gmail.com?subject=Cake%20order" target="_blank" rel="noopener">Message to order</a></div>
+<script>document.querySelectorAll("form.req").forEach(function(f){f.addEventListener("submit",function(ev){ev.preventDefault();var b=[];f.querySelectorAll("input,textarea").forEach(function(i){if(i.value)b.push(i.name+": "+i.value)});location.href="mailto:"+f.dataset.to+"?subject="+encodeURIComponent(f.dataset.subject)+"&body="+encodeURIComponent(b.join("\n"))})});</script>
 <script>
 (function(){
  var H=null,TZ='America/New_York';

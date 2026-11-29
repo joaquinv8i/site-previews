@@ -109,6 +109,20 @@ footer p+p{margin-top:6px}
  .bar{display:flex;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);z-index:10}
  .bar .btn{width:100%}
 }
+
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none}
+.quotes li{border:1px solid var(--line);padding:24px;background:#fff8}
+.quotes q{display:block;font-size:18px;line-height:1.5;quotes:"\201C" "\201D"}
+.quotes span{display:block;margin-top:12px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.quotes{grid-template-columns:1fr;gap:12px}}
+.notice{margin-top:24px;color:var(--soft);font-size:14px;max-width:62ch}
+form.req{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;max-width:760px}
+form.req label{display:grid;gap:6px;font-size:15px;font-weight:600}
+form.req .full{grid-column:1/-1}
+form.req input,form.req textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--soft);background:#fff;color:var(--ink);border-radius:var(--r,0)}
+form.req textarea{min-height:110px}
+form.req button{grid-column:1/-1;justify-self:start}
+@media(max-width:760px){form.req{grid-template-columns:1fr}form.req button{justify-self:stretch}}
 </style></head><body>
 <div class="note">Preview made for Cuts and Fades. Not the official site yet.</div>
 <div class="wrap">
@@ -126,8 +140,9 @@ footer p+p{margin-top:6px}
 <div class="gal"><div class="ph"><img src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div></div>
 </div>
 <section id="prices"><div class="wrap"><h2>Cuts and services</h2><p class="intro">Family owned and woman owned. Fades and tapers, kids&#x27; cuts, color, and a $10 foil shaver beard trim or face shave.</p><div class="cats"><div class="cat" data-cat="Hair"><h3>Hair</h3><ul class="menu plain"><li>Men&#x27;s cuts, fades and tapers</li><li>Kids&#x27; haircuts</li><li>Women&#x27;s cuts</li><li>Hair coloring</li></ul></div><div class="cat" data-cat="Face"><h3>Face</h3><ul class="menu plain"><li>Beard trim with foil shaver</li><li>Face shave</li></ul></div></div></div></section>
+<section id="reviews" style="padding-top:0"><div class="wrap"><h2>What customers say on Google</h2><p class="intro">5.0 out of 5 from 67 Google reviews. A few of them:</p><ul class="quotes"><li><q>Both the ladies that work in there are so kind and so good with kids.</q><span>Google review</span></li><li><q>She was very patient, gentle, and accommodating.</q><span>Google review</span></li><li><q>Great haircuts. Great prices. Great atmosphere.</q><span>Google review</span></li></ul></div></section>
 <section id="book" style="padding-top:0"><div class="wrap"><h2>How to visit</h2><p class="intro">Three steps, start to finish.</p>
-<ol class="steps"><li><b>Walk in</b><p>No appointment needed. Come by Tuesday to Saturday.</p></li><li><b>Say what you want</b><p>Show a photo or describe the cut.</p></li><li><b>Leave fresh</b><p>Pay at the shop and you&#x27;re done.</p></li></ol><div class="good"><b>Good to know</b><ul><li>Closed Sundays and Mondays.</li><li>Saturdays close at 3pm.</li></ul></div></div></section>
+<ol class="steps"><li><b>Walk in</b><p>No appointment needed. Come by Tuesday to Saturday.</p></li><li><b>Say what you want</b><p>Show a photo or describe the cut.</p></li><li><b>Leave fresh</b><p>Pay at the shop and you&#x27;re done.</p></li></ol><div class="good"><b>Good to know</b><ul><li>Closed Sundays and Mondays.</li><li>Saturdays close at 3pm.</li><li>Ask for Marie or Tammy.</li></ul></div></div></section>
 <section id="faq" style="padding-top:0"><div class="wrap split"><div><h2>Questions</h2><p class="intro">Quick answers to common questions.</p></div><div><details><summary>Do I need an appointment?</summary><p>No. Walk in any time the shop is open.</p></details><details><summary>Do you cut kids&#x27; hair?</summary><p>Yes, including first haircuts.</p></details><details><summary>Do you do color?</summary><p>Yes, hair coloring is offered. Call to ask.</p></details><details><summary>Where are you?</summary><p>Suite 126 at 4830 Highway 58.</p></details></div></div></section>
 <section class="band" id="visit"><div class="wrap split">
  <div><h2>Opening hours and address</h2><p class="addr">4830 TN-58 Ste 126, Chattanooga, TN 37416</p>
@@ -139,6 +154,7 @@ footer p+p{margin-top:6px}
  <p>Photos: stand-in images from Unsplash, to be replaced with the business's own.</p>
 </footer></div>
 <div class="bar"><a class="btn main" href="tel:+14235109344">Call the shop</a></div>
+<script>document.querySelectorAll("form.req").forEach(function(f){f.addEventListener("submit",function(ev){ev.preventDefault();var b=[];f.querySelectorAll("input,textarea").forEach(function(i){if(i.value)b.push(i.name+": "+i.value)});location.href="mailto:"+f.dataset.to+"?subject="+encodeURIComponent(f.dataset.subject)+"&body="+encodeURIComponent(b.join("\n"))})});</script>
 <script>
 (function(){
  var H=[null, ["09:00", "17:00"], ["09:00", "17:00"], ["09:00", "17:00"], ["09:00", "17:00"], ["09:00", "15:00"], null],TZ='America/New_York';

@@ -109,6 +109,20 @@ footer p+p{margin-top:6px}
  .bar{display:flex;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);z-index:10}
  .bar .btn{width:100%}
 }
+
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none}
+.quotes li{border:1px solid var(--line);padding:24px;background:#fff8}
+.quotes q{display:block;font-size:18px;line-height:1.5;quotes:"\201C" "\201D"}
+.quotes span{display:block;margin-top:12px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.quotes{grid-template-columns:1fr;gap:12px}}
+.notice{margin-top:24px;color:var(--soft);font-size:14px;max-width:62ch}
+form.req{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;max-width:760px}
+form.req label{display:grid;gap:6px;font-size:15px;font-weight:600}
+form.req .full{grid-column:1/-1}
+form.req input,form.req textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--soft);background:#fff;color:var(--ink);border-radius:var(--r,0)}
+form.req textarea{min-height:110px}
+form.req button{grid-column:1/-1;justify-self:start}
+@media(max-width:760px){form.req{grid-template-columns:1fr}form.req button{justify-self:stretch}}
 </style></head><body>
 <div class="note">Preview made for McKinney Cakes. Not the official site yet.</div>
 <div class="wrap">
@@ -126,8 +140,9 @@ footer p+p{margin-top:6px}
 <div class="gal"><div class="ph"><img src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div></div>
 </div>
 <section id="prices"><div class="wrap"><h2>Cakes Peggy bakes</h2><p class="intro">Her peanut butter fudge cake was named Bama&#x27;s Best Peanut Butter Dessert by the Alabama Peanut Producers Association.</p><div class="cats"><div class="cat" data-cat="Cakes"><h3>Cakes</h3><ul class="menu plain"><li>Peanut butter fudge cake</li><li>Strawberry cake</li><li>Pound cake</li><li>Wedding cakes</li><li>Groom&#x27;s cakes</li></ul></div><div class="cat" data-cat="Fillings and extras"><h3>Fillings and extras</h3><ul class="menu plain"><li>Strawberry and almond filling</li><li>Almond and Grand Marnier filling</li><li>Cupcakes</li></ul></div></div></div></section>
+<section id="reviews" style="padding-top:0"><div class="wrap"><h2>What customers say on Google</h2><p class="intro">4.8 out of 5 from 38 Google reviews. A few of them:</p><ul class="quotes"><li><q>Undoubtedly the best cake in the world.</q><span>Google review</span></li><li><q>Absolutely delicious strawberry cupcakes</q><span>Google review</span></li><li><q>Beyond her incredible baking skills, Ms. Peggy was an absolute pleasure to work with.</q><span>Google review</span></li></ul></div></section>
 <section id="book" style="padding-top:0"><div class="wrap"><h2>How to order</h2><p class="intro">Three steps, start to finish.</p>
-<ol class="steps"><li><b>Call Peggy</b><p>Tell her the date, the occasion and how many people.</p></li><li><b>Pick the cake</b><p>Choose flavors and fillings, or bring a picture to match.</p></li><li><b>Pick up</b><p>Collect it on North Florida Street.</p></li></ol><div class="good"><b>Good to know</b><ul><li>Open weekdays, closed weekends.</li><li>For weddings, call well ahead.</li></ul></div></div></section>
+<ol class="steps"><li><b>Call Peggy</b><p>Tell her the date, the occasion and how many people.</p></li><li><b>Pick the cake</b><p>Choose flavors and fillings, or bring a picture to match.</p></li><li><b>Pick up</b><p>Collect it on North Florida Street.</p></li></ol><div class="good"><b>Good to know</b><ul><li>Open weekdays, closed weekends.</li><li>For weddings, call well ahead.</li></ul></div><h3 style="margin-top:48px">Send an order request</h3><p class="intro">Fill this in and it opens an email to Peggy with your details. She&#x27;ll reply to confirm.</p><form class="req" data-to="peggymckinney127@gmail.com" data-subject="Cake order request"><label class="">Your name<input name="Your name" type="text" autocomplete="name"></label><label class="">Phone<input name="Phone" type="tel" autocomplete="tel"></label><label class="">Date you need it<input name="Date you need it" type="date"></label><label class="">Number of people<input name="Number of people" type="number"></label><label class="full">Cake, flavor and filling<textarea name="Cake, flavor and filling"></textarea></label><label class="full">Design or picture to match<textarea name="Design or picture to match"></textarea></label><button class="btn main" type="submit">Send order request</button></form></div></section>
 <section id="faq" style="padding-top:0"><div class="wrap split"><div><h2>Questions</h2><p class="intro">Quick answers to common questions.</p></div><div><details><summary>Do you make wedding cakes?</summary><p>Yes, wedding and groom&#x27;s cakes are a big part of the work.</p></details><details><summary>What is the peanut butter fudge cake?</summary><p>Chocolate fudge cake with crunchy peanut butter and chocolate buttercream.</p></details><details><summary>Can you match a picture?</summary><p>Yes. Bring or send the picture when you order.</p></details><details><summary>How long have you been baking?</summary><p>Peggy has baked for weddings since 1974 and opened McKinney Cakes in 1997.</p></details></div></div></section>
 <section class="band" id="visit"><div class="wrap split">
  <div><h2>Opening hours and address</h2><p class="addr">506 N Florida St, Montgomery, AL 36107</p>
@@ -139,6 +154,7 @@ footer p+p{margin-top:6px}
  <p>Photos: stand-in images from Unsplash, to be replaced with the business's own.</p>
 </footer></div>
 <div class="bar"><a class="btn main" href="tel:+13342632161">Call to order</a></div>
+<script>document.querySelectorAll("form.req").forEach(function(f){f.addEventListener("submit",function(ev){ev.preventDefault();var b=[];f.querySelectorAll("input,textarea").forEach(function(i){if(i.value)b.push(i.name+": "+i.value)});location.href="mailto:"+f.dataset.to+"?subject="+encodeURIComponent(f.dataset.subject)+"&body="+encodeURIComponent(b.join("\n"))})});</script>
 <script>
 (function(){
  var H=[["09:00", "17:00"], ["09:00", "17:00"], ["09:00", "17:00"], ["09:00", "17:00"], ["09:00", "17:00"], null, null],TZ='America/Chicago';

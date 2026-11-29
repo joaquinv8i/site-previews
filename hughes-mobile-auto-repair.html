@@ -109,6 +109,20 @@ footer p+p{margin-top:6px}
  .bar{display:flex;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);z-index:10}
  .bar .btn{width:100%}
 }
+
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none}
+.quotes li{border:1px solid var(--line);padding:24px;background:#fff8}
+.quotes q{display:block;font-size:18px;line-height:1.5;quotes:"\201C" "\201D"}
+.quotes span{display:block;margin-top:12px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.quotes{grid-template-columns:1fr;gap:12px}}
+.notice{margin-top:24px;color:var(--soft);font-size:14px;max-width:62ch}
+form.req{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;max-width:760px}
+form.req label{display:grid;gap:6px;font-size:15px;font-weight:600}
+form.req .full{grid-column:1/-1}
+form.req input,form.req textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--soft);background:#fff;color:var(--ink);border-radius:var(--r,0)}
+form.req textarea{min-height:110px}
+form.req button{grid-column:1/-1;justify-self:start}
+@media(max-width:760px){form.req{grid-template-columns:1fr}form.req button{justify-self:stretch}}
 </style></head><body>
 <div class="note">Preview made for Hughes Mobile Auto Repair. Not the official site yet.</div>
 <div class="wrap">
@@ -126,6 +140,7 @@ footer p+p{margin-top:6px}
 
 </div>
 <section id="prices"><div class="wrap split"><div><h2>Repairs at your home or work</h2><p class="intro">On-the-spot diagnostics and repairs. You get a quote first, then the work is done in your driveway.</p><div class="cat" data-cat="Repairs"><ul class="menu plain"><li>Diagnostics</li><li>Brakes</li><li>Wheel bearings and hubs</li><li>Parts pressed and fitted</li><li>General repairs</li></ul></div></div><div class="ph" style="aspect-ratio:4/5"><img src="https://images.unsplash.com/photo-1771340012378-3c86cb649193?auto=format&fit=crop&q=70&w=900" alt="" loading="lazy" width="900" height="1125"></div></div></section>
+
 <section id="book" style="padding-top:0"><div class="wrap"><h2>How it works</h2><p class="intro">Three steps, start to finish.</p>
 <ol class="steps"><li><b>Call David</b><p>Describe the car and the problem.</p></li><li><b>Get a quote</b><p>Agree the price before any work starts.</p></li><li><b>Fixed in your driveway</b><p>Many repairs are done in a few hours.</p></li></ol><div class="good"><b>Good to know</b><ul><li>Works Monday to Saturday.</li><li>Quote first, then the repair.</li></ul></div></div></section>
 <section id="faq" style="padding-top:0"><div class="wrap split"><div><h2>Questions</h2><p class="intro">Quick answers to common questions.</p></div><div><details><summary>Do you come to me?</summary><p>Yes. Repairs are done at your home or workplace.</p></details><details><summary>Can you do it today?</summary><p>Same-day jobs are sometimes possible. Call to check.</p></details><details><summary>Will I know the price first?</summary><p>Yes. You get a quote before the work starts.</p></details><details><summary>Can you press a bearing into a part I already removed?</summary><p>Yes, call and describe the part.</p></details></div></div></section>
@@ -139,6 +154,7 @@ footer p+p{margin-top:6px}
  <p>Photos: stand-in images from Unsplash, to be replaced with the business's own.</p>
 </footer></div>
 <div class="bar"><a class="btn main" href="tel:+18658097095">Call for a quote</a></div>
+<script>document.querySelectorAll("form.req").forEach(function(f){f.addEventListener("submit",function(ev){ev.preventDefault();var b=[];f.querySelectorAll("input,textarea").forEach(function(i){if(i.value)b.push(i.name+": "+i.value)});location.href="mailto:"+f.dataset.to+"?subject="+encodeURIComponent(f.dataset.subject)+"&body="+encodeURIComponent(b.join("\n"))})});</script>
 <script>
 (function(){
  var H=[["09:00", "17:30"], ["09:00", "17:30"], ["09:00", "17:30"], ["09:00", "17:30"], ["09:00", "17:30"], ["09:00", "17:00"], null],TZ='America/New_York';

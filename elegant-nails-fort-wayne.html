@@ -109,6 +109,20 @@ footer p+p{margin-top:6px}
  .bar{display:flex;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);z-index:10}
  .bar .btn{width:100%}
 }
+
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none}
+.quotes li{border:1px solid var(--line);padding:24px;background:#fff8}
+.quotes q{display:block;font-size:18px;line-height:1.5;quotes:"\201C" "\201D"}
+.quotes span{display:block;margin-top:12px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.quotes{grid-template-columns:1fr;gap:12px}}
+.notice{margin-top:24px;color:var(--soft);font-size:14px;max-width:62ch}
+form.req{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;max-width:760px}
+form.req label{display:grid;gap:6px;font-size:15px;font-weight:600}
+form.req .full{grid-column:1/-1}
+form.req input,form.req textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--soft);background:#fff;color:var(--ink);border-radius:var(--r,0)}
+form.req textarea{min-height:110px}
+form.req button{grid-column:1/-1;justify-self:start}
+@media(max-width:760px){form.req{grid-template-columns:1fr}form.req button{justify-self:stretch}}
 </style></head><body>
 <div class="note">Preview made for Elegant Nails. Not the official site yet.</div>
 <div class="wrap">
@@ -126,8 +140,9 @@ footer p+p{margin-top:6px}
 <div class="gal"><div class="ph"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1610992015762-45dca7fa3a85?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1775500835259-d3b3f6d6e2f2?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div></div>
 </div>
 <section id="prices"><div class="wrap"><h2>Nail services</h2><p class="intro">Full sets, fills, dip powder, pedicures and designs like chrome and ombre.</p><div class="tabs" role="group" aria-label="Filter by category"><button class="tab" data-cat="all" aria-pressed="true">All</button><button class="tab" data-cat="Nails" aria-pressed="false">Nails</button><button class="tab" data-cat="Feet" aria-pressed="false">Feet</button><button class="tab" data-cat="Designs" aria-pressed="false">Designs</button></div><div class="cats"><div class="cat" data-cat="Nails"><h3>Nails</h3><ul class="menu plain"><li>Acrylic full set</li><li>Fill</li><li>Dip powder</li><li>Manicure</li></ul></div><div class="cat" data-cat="Feet"><h3>Feet</h3><ul class="menu plain"><li>Pedicure</li><li>Deluxe pedicure</li></ul></div><div class="cat" data-cat="Designs"><h3>Designs</h3><ul class="menu plain"><li>Chrome</li><li>Ombre</li><li>Custom nail art</li></ul></div></div></div></section>
+<section id="reviews" style="padding-top:0"><div class="wrap"><h2>What customers say on Google</h2><p class="intro">4.7 out of 5 from 390 Google reviews. A few of them:</p><ul class="quotes"><li><q>Always clean and friendly when you walk in</q><span>Google review</span></li><li><q>I came as a walk in and got right in.</q><span>Google review</span></li><li><q>she actually demonstrated what it would look like on a sample nail before proceeding</q><span>Google review</span></li></ul></div></section>
 <section id="book" style="padding-top:0"><div class="wrap"><h2>How to visit</h2><p class="intro">Three steps, start to finish.</p>
-<ol class="steps"><li><b>Walk in or call</b><p>Walk-ins are welcome, or call ahead.</p></li><li><b>Pick a look</b><p>Show a screenshot and your tech matches the shade.</p></li><li><b>Relax</b><p>Sit back for your set or pedicure.</p></li></ol><div class="good"><b>Good to know</b><ul><li>Open Sundays 11am to 4pm.</li><li>Next to Cap n&#x27; Cork in Chapel Ridge.</li></ul></div></div></section>
+<ol class="steps"><li><b>Walk in or call</b><p>Walk-ins are welcome, or call ahead.</p></li><li><b>Pick a look</b><p>Show a screenshot and your tech matches the shade.</p></li><li><b>Relax</b><p>Sit back for your set or pedicure.</p></li></ol><div class="good"><b>Good to know</b><ul><li>Open Sundays 11am to 4pm.</li><li>Next to Cap n&#x27; Cork in Chapel Ridge.</li><li>Techs include Cathy, Jessica, Kenny and Tony.</li></ul></div></div></section>
 <section id="faq" style="padding-top:0"><div class="wrap split"><div><h2>Questions</h2><p class="intro">Quick answers to common questions.</p></div><div><details><summary>Do you take walk-ins?</summary><p>Yes. Walk in during opening hours.</p></details><details><summary>Can you copy a design from a photo?</summary><p>Yes. Bring a screenshot of what you want.</p></details><details><summary>Are you open Sunday?</summary><p>Yes, 11am to 4pm.</p></details><details><summary>Where are you?</summary><p>Chapel Ridge Shopping Center on Maysville Road.</p></details></div></div></section>
 <section class="band" id="visit"><div class="wrap split">
  <div><h2>Opening hours and address</h2><p class="addr">10164 Maysville Rd, Fort Wayne, IN 46835</p>
@@ -139,6 +154,7 @@ footer p+p{margin-top:6px}
  <p>Photos: stand-in images from Unsplash, to be replaced with the business's own.</p>
 </footer></div>
 <div class="bar"><a class="btn main" href="tel:+12603995980">Call the salon</a></div>
+<script>document.querySelectorAll("form.req").forEach(function(f){f.addEventListener("submit",function(ev){ev.preventDefault();var b=[];f.querySelectorAll("input,textarea").forEach(function(i){if(i.value)b.push(i.name+": "+i.value)});location.href="mailto:"+f.dataset.to+"?subject="+encodeURIComponent(f.dataset.subject)+"&body="+encodeURIComponent(b.join("\n"))})});</script>
 <script>
 (function(){
  var H=[["09:00", "19:00"], ["09:00", "19:00"], ["09:00", "19:00"], ["09:00", "19:00"], ["09:00", "19:00"], ["09:00", "18:00"], ["11:00", "16:00"]],TZ='America/Indiana/Indianapolis';

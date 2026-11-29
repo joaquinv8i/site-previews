@@ -109,6 +109,20 @@ footer p+p{margin-top:6px}
  .bar{display:flex;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);z-index:10}
  .bar .btn{width:100%}
 }
+
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none}
+.quotes li{border:1px solid var(--line);padding:24px;background:#fff8}
+.quotes q{display:block;font-size:18px;line-height:1.5;quotes:"\201C" "\201D"}
+.quotes span{display:block;margin-top:12px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.quotes{grid-template-columns:1fr;gap:12px}}
+.notice{margin-top:24px;color:var(--soft);font-size:14px;max-width:62ch}
+form.req{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;max-width:760px}
+form.req label{display:grid;gap:6px;font-size:15px;font-weight:600}
+form.req .full{grid-column:1/-1}
+form.req input,form.req textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--soft);background:#fff;color:var(--ink);border-radius:var(--r,0)}
+form.req textarea{min-height:110px}
+form.req button{grid-column:1/-1;justify-self:start}
+@media(max-width:760px){form.req{grid-template-columns:1fr}form.req button{justify-self:stretch}}
 </style></head><body>
 <div class="note">Preview made for GM Tailoring &amp; Alterations. Not the official site yet.</div>
 <div class="wrap">
@@ -126,6 +140,7 @@ footer p+p{margin-top:6px}
 <div class="gal"><div class="ph"><img src="https://images.unsplash.com/photo-1536867520774-5b4f2628a69b?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1625479142928-c2f2914318f2?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1497997092403-f091fcf5b6c4?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div></div>
 </div>
 <section id="prices"><div class="wrap"><h2>Alterations</h2><p class="intro">Suits, dresses, shirts and trousers, including wedding wear on a short turnaround. Bring the item in to get a price.</p><div class="tabs" role="group" aria-label="Filter by category"><button class="tab" data-cat="all" aria-pressed="true">All</button><button class="tab" data-cat="Wedding" aria-pressed="false">Wedding</button><button class="tab" data-cat="Suits and shirts" aria-pressed="false">Suits and shirts</button><button class="tab" data-cat="Everyday" aria-pressed="false">Everyday</button></div><div class="cats"><div class="cat" data-cat="Wedding"><h3>Wedding</h3><ul class="menu plain"><li>Wedding suits fitted</li><li>Bridesmaid dresses taken in</li><li>Shirts for the big day</li></ul></div><div class="cat" data-cat="Suits and shirts"><h3>Suits and shirts</h3><ul class="menu plain"><li>Jacket sleeves shortened</li><li>Shirt sleeves shortened</li><li>Trousers tapered and hemmed</li></ul></div><div class="cat" data-cat="Everyday"><h3>Everyday</h3><ul class="menu plain"><li>Skirts fitted</li><li>Slacks hemmed</li><li>Dresses taken in</li></ul></div></div></div></section>
+
 <section id="book" style="padding-top:0"><div class="wrap"><h2>How to book</h2><p class="intro">Three steps, start to finish.</p>
 <ol class="steps"><li><b>Bring it in</b><p>Drop the item at 1411 Grandview Ave, Tuesday to Saturday.</p></li><li><b>Agree the changes</b><p>Say what you want changed and get a price.</p></li><li><b>Pick it up</b><p>Collect it ready to wear.</p></li></ol><div class="good"><b>Good to know</b><ul><li>Closed Sundays and Mondays.</li><li>Wedding coming up? Say your date when you drop off.</li></ul></div></div></section>
 <section id="faq" style="padding-top:0"><div class="wrap split"><div><h2>Questions</h2><p class="intro">Quick answers to common questions.</p></div><div><details><summary>Can you do a wedding suit?</summary><p>Yes. Wedding suits, shirts and bridesmaid dresses are altered here.</p></details><details><summary>How fast is it?</summary><p>Short turnarounds are possible. Ask when you drop the item off.</p></details><details><summary>Do I need an appointment?</summary><p>Call (614) 378-1290 to check before you come.</p></details><details><summary>When are you open?</summary><p>Tuesday to Friday 10am to 6pm, Saturday 10am to 3pm.</p></details></div></div></section>
@@ -139,6 +154,7 @@ footer p+p{margin-top:6px}
  <p>Photos: stand-in images from Unsplash, to be replaced with the business's own.</p>
 </footer></div>
 <div class="bar"><a class="btn main" href="tel:+16143781290">Call about alterations</a></div>
+<script>document.querySelectorAll("form.req").forEach(function(f){f.addEventListener("submit",function(ev){ev.preventDefault();var b=[];f.querySelectorAll("input,textarea").forEach(function(i){if(i.value)b.push(i.name+": "+i.value)});location.href="mailto:"+f.dataset.to+"?subject="+encodeURIComponent(f.dataset.subject)+"&body="+encodeURIComponent(b.join("\n"))})});</script>
 <script>
 (function(){
  var H=[null, ["10:00", "18:00"], ["10:00", "18:00"], ["10:00", "18:00"], ["10:00", "18:00"], ["10:00", "15:00"], null],TZ='America/New_York';

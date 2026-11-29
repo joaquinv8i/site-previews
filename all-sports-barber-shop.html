@@ -109,6 +109,20 @@ footer p+p{margin-top:6px}
  .bar{display:flex;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);z-index:10}
  .bar .btn{width:100%}
 }
+
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none}
+.quotes li{border:1px solid var(--line);padding:24px;background:#fff8}
+.quotes q{display:block;font-size:18px;line-height:1.5;quotes:"\201C" "\201D"}
+.quotes span{display:block;margin-top:12px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.quotes{grid-template-columns:1fr;gap:12px}}
+.notice{margin-top:24px;color:var(--soft);font-size:14px;max-width:62ch}
+form.req{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;max-width:760px}
+form.req label{display:grid;gap:6px;font-size:15px;font-weight:600}
+form.req .full{grid-column:1/-1}
+form.req input,form.req textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--soft);background:#fff;color:var(--ink);border-radius:var(--r,0)}
+form.req textarea{min-height:110px}
+form.req button{grid-column:1/-1;justify-self:start}
+@media(max-width:760px){form.req{grid-template-columns:1fr}form.req button{justify-self:stretch}}
 </style></head><body>
 <div class="note">Preview made for All Sports Barber Shop. Not the official site yet.</div>
 <div class="wrap">
@@ -126,6 +140,7 @@ footer p+p{margin-top:6px}
 <div class="gal"><div class="ph"><img src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div></div>
 </div>
 <section id="prices"><div class="wrap"><h2>Services</h2><p class="intro">Cuts for men, women and kids, plus beard work. Nikki and Shawn will cut it the way you ask.</p><div class="cats"><div class="cat" data-cat="Services"><ul class="menu plain"><li>Men&#x27;s haircut</li><li>Kids&#x27; haircut</li><li>Beard trim and shape-up</li><li>Women&#x27;s cuts</li></ul></div></div></div></section>
+
 <section id="book" style="padding-top:0"><div class="wrap"><h2>How to book</h2><p class="intro">Three steps, start to finish.</p>
 <ol class="steps"><li><b>Call or text</b><p>Text or call (937) 307-5683 for a time.</p></li><li><b>Come in</b><p>928 Valley St. Walk-ins are welcome, but expect a wait at busy times.</p></li><li><b>Pay your way</b><p>Cash and cards are both accepted.</p></li></ol><div class="good"><b>Good to know</b><ul><li>Appointments save you a wait.</li><li>Saturdays are mornings only, 9am to noon.</li><li>Nervous little ones are welcome. The barbers are good with kids.</li></ul></div></div></section>
 <section id="faq" style="padding-top:0"><div class="wrap split"><div><h2>Questions</h2><p class="intro">Quick answers to common questions.</p></div><div><details><summary>Do you take walk-ins?</summary><p>Yes, but booking ahead saves you a wait at busy times.</p></details><details><summary>Do you cut kids&#x27; hair?</summary><p>Yes, from toddlers to teens.</p></details><details><summary>Do you take cards?</summary><p>Yes, cash and major cards.</p></details><details><summary>Are you open Sundays or Mondays?</summary><p>No. Tuesday to Saturday only.</p></details></div></div></section>
@@ -139,6 +154,7 @@ footer p+p{margin-top:6px}
  <p>Photos: stand-in images from Unsplash, to be replaced with the business's own.</p>
 </footer></div>
 <div class="bar"><a class="btn main" href="tel:+19373075683">Call or text to book</a></div>
+<script>document.querySelectorAll("form.req").forEach(function(f){f.addEventListener("submit",function(ev){ev.preventDefault();var b=[];f.querySelectorAll("input,textarea").forEach(function(i){if(i.value)b.push(i.name+": "+i.value)});location.href="mailto:"+f.dataset.to+"?subject="+encodeURIComponent(f.dataset.subject)+"&body="+encodeURIComponent(b.join("\n"))})});</script>
 <script>
 (function(){
  var H=[null, ["10:00", "17:00"], ["10:00", "17:00"], ["10:00", "17:00"], ["10:00", "18:00"], ["09:00", "12:00"], null],TZ='America/New_York';

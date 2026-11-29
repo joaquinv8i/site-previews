@@ -109,6 +109,20 @@ footer p+p{margin-top:6px}
  .bar{display:flex;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);z-index:10}
  .bar .btn{width:100%}
 }
+
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none}
+.quotes li{border:1px solid var(--line);padding:24px;background:#fff8}
+.quotes q{display:block;font-size:18px;line-height:1.5;quotes:"\201C" "\201D"}
+.quotes span{display:block;margin-top:12px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.quotes{grid-template-columns:1fr;gap:12px}}
+.notice{margin-top:24px;color:var(--soft);font-size:14px;max-width:62ch}
+form.req{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;max-width:760px}
+form.req label{display:grid;gap:6px;font-size:15px;font-weight:600}
+form.req .full{grid-column:1/-1}
+form.req input,form.req textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--soft);background:#fff;color:var(--ink);border-radius:var(--r,0)}
+form.req textarea{min-height:110px}
+form.req button{grid-column:1/-1;justify-self:start}
+@media(max-width:760px){form.req{grid-template-columns:1fr}form.req button{justify-self:stretch}}
 </style></head><body>
 <div class="note">Preview made for Restaurante &amp; Taquería Doña Carmelita. Not the official site yet.</div>
 <div class="wrap">
@@ -126,6 +140,7 @@ footer p+p{margin-top:6px}
 <div class="gal"><div class="ph"><img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1760322328049-91bb196d41d9?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1683062332605-4e1209d75346?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div></div>
 </div>
 <section id="prices"><div class="wrap"><h2>On the menu</h2><p class="intro">Pick from the hot line, or order tacos. The dining room is big enough for groups.</p><div class="cats"><div class="cat" data-cat="Tacos and more"><h3>Tacos and more</h3><ul class="menu plain"><li>Asada tacos</li><li>Nachos</li><li>Chicken, queso and chorizo plate</li></ul></div><div class="cat" data-cat="From the line"><h3>From the line</h3><ul class="menu plain"><li>Daily hot dishes, cafeteria style</li><li>House fettuccine</li></ul></div></div></div></section>
+
 <section id="book" style="padding-top:0"><div class="wrap"><h2>How it works</h2><p class="intro">Three steps, start to finish.</p>
 <ol class="steps"><li><b>Come in from 10am</b><p>2118 E 3rd St, Tulsa.</p></li><li><b>Choose from the line</b><p>Point at what you want, or order tacos.</p></li><li><b>Sit down and eat</b><p>Plenty of space for groups.</p></li></ol><div class="good"><b>Good to know</b><ul><li>No breakfast menu. Lunch starts when the doors open.</li><li>Big dining room, good for groups.</li></ul></div></div></section>
 <section id="faq" style="padding-top:0"><div class="wrap split"><div><h2>Questions</h2><p class="intro">Quick answers to common questions.</p></div><div><details><summary>Do you serve breakfast?</summary><p>No. The hot line is lunch and dinner food.</p></details><details><summary>Is it table service?</summary><p>It&#x27;s cafeteria style: choose from the line, or order tacos.</p></details><details><summary>Do you have room for a group?</summary><p>Yes, the dining room is spacious.</p></details><details><summary>How do I reach you?</summary><p>Call (918) 382-7227 or email carmelitagradma@gmail.com.</p></details></div></div></section>
@@ -139,6 +154,7 @@ footer p+p{margin-top:6px}
  <p>Photos: stand-in images from Unsplash, to be replaced with the business's own.</p>
 </footer></div>
 <div class="bar"><a class="btn main" href="tel:+19183827227">Call the restaurant</a></div>
+<script>document.querySelectorAll("form.req").forEach(function(f){f.addEventListener("submit",function(ev){ev.preventDefault();var b=[];f.querySelectorAll("input,textarea").forEach(function(i){if(i.value)b.push(i.name+": "+i.value)});location.href="mailto:"+f.dataset.to+"?subject="+encodeURIComponent(f.dataset.subject)+"&body="+encodeURIComponent(b.join("\n"))})});</script>
 <script>
 (function(){
  var H=null,TZ='America/Chicago';
