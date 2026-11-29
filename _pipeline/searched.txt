@@ -6,3 +6,16 @@ Jamaican restaurant|Hartford CT
 dog grooming|Fresno CA
 nail salon|El Paso TX
 taqueria soul food|Tulsa OK
+barbershop|Chattanooga TN
+cleaning service|Wichita KS
+mobile detailing|Albuquerque NM
+lawn care|Omaha NE
+food truck|Boise ID
+hair braiding|Birmingham AL
+auto repair|Shreveport LA
+Mexican restaurant|Lubbock TX
+nail salon|Fort Wayne IN
+bakery|Montgomery AL
+alterations|Spokane WA
+barbershop|Savannah GA
+soul food|Columbia SC

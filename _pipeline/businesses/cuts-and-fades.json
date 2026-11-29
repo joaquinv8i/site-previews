@@ -1,0 +1,148 @@
+{
+ "tz": "America/New_York",
+ "slug": "cuts-and-fades",
+ "kind": "place",
+ "book_h": "How to visit",
+ "name": "Cuts and Fades",
+ "h1": "Haircuts on Highway 58, Chattanooga",
+ "sub": "Walk-in haircuts for men, women and kids. No appointment needed, Tuesday to Saturday.",
+ "cta": [
+  "Call the shop",
+  null
+ ],
+ "phone": "+14235109344",
+ "phone_disp": "(423) 510-9344",
+ "sms": false,
+ "email": "cutsandfades126@gmail.com",
+ "instagram": null,
+ "address": "4830 TN-58 Ste 126, Chattanooga, TN 37416",
+ "area": "Chattanooga",
+ "rating": "5.0",
+ "reviews": "67",
+ "hours": [
+  null,
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "15:00"
+  ],
+  null
+ ],
+ "menu_h": "Cuts and services",
+ "menu_intro": "Family owned and woman owned. Fades and tapers, kids' cuts, color, and a $10 foil shaver beard trim or face shave.",
+ "menu": [
+  [
+   "Hair",
+   [
+    [
+     "Men's cuts, fades and tapers",
+     null,
+     null
+    ],
+    [
+     "Kids' haircuts",
+     null,
+     null
+    ],
+    [
+     "Women's cuts",
+     null,
+     null
+    ],
+    [
+     "Hair coloring",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Face",
+   [
+    [
+     "Beard trim with foil shaver",
+     null,
+     null
+    ],
+    [
+     "Face shave",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Walk in",
+   "No appointment needed. Come by Tuesday to Saturday."
+  ],
+  [
+   "Say what you want",
+   "Show a photo or describe the cut."
+  ],
+  [
+   "Leave fresh",
+   "Pay at the shop and you're done."
+  ]
+ ],
+ "good": [
+  "Closed Sundays and Mondays.",
+  "Saturdays close at 3pm."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "No. Walk in any time the shop is open."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes, including first haircuts."
+  ],
+  [
+   "Do you do color?",
+   "Yes, hair coloring is offered. Call to ask."
+  ],
+  [
+   "Where are you?",
+   "Suite 126 at 4830 Highway 58."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f",
+  "1621605815971-fbc98d665033",
+  "1585747860715-2ba37e788b70"
+ ],
+ "pal": {
+  "bg": "#FAF7F2",
+  "ink": "#3F3A36",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#9A3412",
+  "on": "#FFF7ED",
+  "acc": "#9A3412"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0"
+}

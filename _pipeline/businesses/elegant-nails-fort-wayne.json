@@ -1,0 +1,174 @@
+{
+ "tz": "America/Indiana/Indianapolis",
+ "slug": "elegant-nails-fort-wayne",
+ "kind": "place",
+ "book_h": "How to visit",
+ "name": "Elegant Nails",
+ "h1": "Nail salon on Maysville Road, Fort Wayne",
+ "sub": "Acrylics, dip, pedicures and nail art in Chapel Ridge Shopping Center. Walk-ins welcome, open 7 days.",
+ "cta": [
+  "Call the salon",
+  null
+ ],
+ "phone": "+12603995980",
+ "phone_disp": "(260) 399-5980",
+ "sms": false,
+ "email": "elegantnailsfw@gmail.com",
+ "instagram": null,
+ "address": "10164 Maysville Rd, Fort Wayne, IN 46835",
+ "area": "Fort Wayne",
+ "rating": "4.7",
+ "reviews": "390",
+ "hours": [
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "11:00",
+   "16:00"
+  ]
+ ],
+ "menu_h": "Nail services",
+ "menu_intro": "Full sets, fills, dip powder, pedicures and designs like chrome and ombre.",
+ "menu": [
+  [
+   "Nails",
+   [
+    [
+     "Acrylic full set",
+     null,
+     null
+    ],
+    [
+     "Fill",
+     null,
+     null
+    ],
+    [
+     "Dip powder",
+     null,
+     null
+    ],
+    [
+     "Manicure",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Feet",
+   [
+    [
+     "Pedicure",
+     null,
+     null
+    ],
+    [
+     "Deluxe pedicure",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Designs",
+   [
+    [
+     "Chrome",
+     null,
+     null
+    ],
+    [
+     "Ombre",
+     null,
+     null
+    ],
+    [
+     "Custom nail art",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Walk in or call",
+   "Walk-ins are welcome, or call ahead."
+  ],
+  [
+   "Pick a look",
+   "Show a screenshot and your tech matches the shade."
+  ],
+  [
+   "Relax",
+   "Sit back for your set or pedicure."
+  ]
+ ],
+ "good": [
+  "Open Sundays 11am to 4pm.",
+  "Next to Cap n' Cork in Chapel Ridge."
+ ],
+ "faq": [
+  [
+   "Do you take walk-ins?",
+   "Yes. Walk in during opening hours."
+  ],
+  [
+   "Can you copy a design from a photo?",
+   "Yes. Bring a screenshot of what you want."
+  ],
+  [
+   "Are you open Sunday?",
+   "Yes, 11am to 4pm."
+  ],
+  [
+   "Where are you?",
+   "Chapel Ridge Shopping Center on Maysville Road."
+  ]
+ ],
+ "photos": [
+  "1632345031435-8727f6897d53",
+  "1604654894610-df63bc536371",
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#4A1D3F",
+  "soft": "#6B4A5E",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FDF2F8",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Cormorant+Garamond:wght@600;700",
+  "Montserrat:wght@400;500;600"
+ ],
+ "hfont": "Cormorant Garamond",
+ "bfont": "Montserrat",
+ "radius": "0"
+}

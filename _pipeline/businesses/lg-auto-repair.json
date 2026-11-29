@@ -1,0 +1,136 @@
+{
+ "tz": "America/Chicago",
+ "slug": "lg-auto-repair",
+ "kind": "service",
+ "name": "L&G Auto Repair",
+ "h1": "Auto repair on Standard Oil Road, Shreveport",
+ "sub": "Lincoln diagnoses the problem, gives you an honest price and fixes it, often while you wait.",
+ "cta": [
+  "Call for a quote",
+  null
+ ],
+ "phone": "+13183815444",
+ "phone_disp": "(318) 381-5444",
+ "sms": false,
+ "email": "lgauto2727@gmail.com",
+ "instagram": null,
+ "address": "2727 Standard Oil Rd, Shreveport, LA 71108",
+ "area": "Shreveport",
+ "rating": "4.9",
+ "reviews": "50",
+ "hours": [
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  null,
+  null
+ ],
+ "menu_h": "Repairs and maintenance",
+ "menu_intro": "Diagnostics, repairs and second opinions for most makes. Call with the car and the problem for a price.",
+ "menu": [
+  [
+   "Repairs",
+   [
+    [
+     "Diagnostics",
+     null,
+     null
+    ],
+    [
+     "Power steering hoses",
+     null,
+     null
+    ],
+    [
+     "Transmission mounts",
+     null,
+     null
+    ],
+    [
+     "Second opinions on dealer quotes",
+     null,
+     null
+    ],
+    [
+     "General repairs and maintenance",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Call Lincoln",
+   "Describe the car and what it's doing."
+  ],
+  [
+   "Get a price",
+   "Hear the estimate before work starts."
+  ],
+  [
+   "Drive away",
+   "Many repairs are done the same day."
+  ]
+ ],
+ "good": [
+  "Open weekdays 9am to 6pm.",
+  "Ask for a phone estimate first."
+ ],
+ "faq": [
+  [
+   "Can I wait for my car?",
+   "Many small jobs are done while you wait. Call to check."
+  ],
+  [
+   "Will I know the price first?",
+   "Yes. You get an estimate before work starts."
+  ],
+  [
+   "Do you give second opinions?",
+   "Yes. Bring a quote from another shop."
+  ],
+  [
+   "Where are you?",
+   "2727 Standard Oil Road, Shreveport."
+  ]
+ ],
+ "photos": [
+  "1625047509248-ec889cbff17f",
+  "1771340012378-3c86cb649193",
+  "1775590766345-c117265f0c1b"
+ ],
+ "pal": {
+  "bg": "#F4F4F5",
+  "ink": "#18181B",
+  "soft": "#52525B",
+  "line": "#E4E4E7",
+  "brand": "#14532D",
+  "on": "#F4F4F5",
+  "acc": "#B45309"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "8px"
+}

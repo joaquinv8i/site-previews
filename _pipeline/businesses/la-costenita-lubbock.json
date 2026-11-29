@@ -1,0 +1,153 @@
+{
+ "tz": "America/Chicago",
+ "slug": "la-costenita-lubbock",
+ "kind": "place",
+ "book_h": "How to order",
+ "name": "La Costeñita",
+ "h1": "Mexican seafood on Avenue Q, Lubbock",
+ "sub": "Ceviche, shrimp cocktails, oysters and antojitos. Dine in or curbside pickup, Wednesday to Sunday.",
+ "cta": [
+  "Call to order",
+  null
+ ],
+ "phone": "+18063171700",
+ "phone_disp": "(806) 317-1700",
+ "sms": false,
+ "email": "lacostenitalubbock@gmail.com",
+ "instagram": null,
+ "address": "2802 Avenue Q, Lubbock, TX 79411",
+ "area": "Lubbock",
+ "rating": "4.8",
+ "reviews": "164",
+ "hours": [
+  null,
+  null,
+  [
+   "11:00",
+   "21:00"
+  ],
+  [
+   "11:00",
+   "21:00"
+  ],
+  [
+   "11:00",
+   "21:00"
+  ],
+  [
+   "11:00",
+   "21:00"
+  ],
+  [
+   "11:00",
+   "21:00"
+  ]
+ ],
+ "menu_h": "Mariscos y antojitos",
+ "menu_intro": "Fresh Mexican seafood served with tostadas and saltines. Fruit is cut in front of you.",
+ "menu": [
+  [
+   "Mariscos",
+   [
+    [
+     "Ceviche",
+     null,
+     null
+    ],
+    [
+     "Shrimp cocktail",
+     null,
+     null
+    ],
+    [
+     "Vuelve a la Vida cocktail",
+     null,
+     null
+    ],
+    [
+     "Oysters",
+     null,
+     null
+    ],
+    [
+     "Chicharrón especial with shrimp and octopus",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Antojitos",
+   [
+    [
+     "Fruta loca",
+     null,
+     null
+    ],
+    [
+     "Flan",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Call or come in",
+   "Order by phone or at the counter."
+  ],
+  [
+   "Dine in or curbside",
+   "Eat in, or pick up at the curb."
+  ],
+  [
+   "Enjoy",
+   "Big portions with tostadas and saltines."
+  ]
+ ],
+ "good": [
+  "Closed Mondays and Tuesdays.",
+  "Se habla español."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Wednesday to Sunday, 11am to 9pm."
+  ],
+  [
+   "Can I pick up without going in?",
+   "Yes, curbside pickup is available."
+  ],
+  [
+   "Do you have oysters?",
+   "Yes, along with ceviche and shrimp cocktails."
+  ],
+  [
+   "Who runs it?",
+   "Owner Brenda Haro."
+  ]
+ ],
+ "photos": [
+  "1761314036709-f6f68a3d7cf1",
+  "1769830644804-0ede2ee32a62",
+  "1599974579688-8dbdd335c77f",
+  "1565299585323-38d6b0865b47"
+ ],
+ "pal": {
+  "bg": "#F0F9FF",
+  "ink": "#0C2D3F",
+  "soft": "#3B5566",
+  "line": "#BAE6FD",
+  "brand": "#0E7490",
+  "on": "#F0F9FF",
+  "acc": "#C2410C"
+ },
+ "fonts": [
+  "Abril+Fatface",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Abril Fatface",
+ "bfont": "Work Sans",
+ "radius": "0"
+}

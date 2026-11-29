@@ -1,0 +1,158 @@
+{
+ "tz": "America/Chicago",
+ "slug": "mckinney-cakes",
+ "kind": "place",
+ "book_h": "How to order",
+ "name": "McKinney Cakes",
+ "h1": "Wedding and party cakes in Montgomery",
+ "sub": "Peggy McKinney has baked cakes in Montgomery since 1974. Call to order, pick up on North Florida Street.",
+ "cta": [
+  "Call to order",
+  null
+ ],
+ "phone": "+13342632161",
+ "phone_disp": "(334) 263-2161",
+ "sms": false,
+ "email": "peggymckinney127@gmail.com",
+ "instagram": null,
+ "address": "506 N Florida St, Montgomery, AL 36107",
+ "area": "Montgomery",
+ "rating": "4.8",
+ "reviews": "38",
+ "hours": [
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  null,
+  null
+ ],
+ "menu_h": "Cakes Peggy bakes",
+ "menu_intro": "Her peanut butter fudge cake was named Bama's Best Peanut Butter Dessert by the Alabama Peanut Producers Association.",
+ "menu": [
+  [
+   "Cakes",
+   [
+    [
+     "Peanut butter fudge cake",
+     null,
+     null
+    ],
+    [
+     "Strawberry cake",
+     null,
+     null
+    ],
+    [
+     "Pound cake",
+     null,
+     null
+    ],
+    [
+     "Wedding cakes",
+     null,
+     null
+    ],
+    [
+     "Groom's cakes",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Fillings and extras",
+   [
+    [
+     "Strawberry and almond filling",
+     null,
+     null
+    ],
+    [
+     "Almond and Grand Marnier filling",
+     null,
+     null
+    ],
+    [
+     "Cupcakes",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Call Peggy",
+   "Tell her the date, the occasion and how many people."
+  ],
+  [
+   "Pick the cake",
+   "Choose flavors and fillings, or bring a picture to match."
+  ],
+  [
+   "Pick up",
+   "Collect it on North Florida Street."
+  ]
+ ],
+ "good": [
+  "Open weekdays, closed weekends.",
+  "For weddings, call well ahead."
+ ],
+ "faq": [
+  [
+   "Do you make wedding cakes?",
+   "Yes, wedding and groom's cakes are a big part of the work."
+  ],
+  [
+   "What is the peanut butter fudge cake?",
+   "Chocolate fudge cake with crunchy peanut butter and chocolate buttercream."
+  ],
+  [
+   "Can you match a picture?",
+   "Yes. Bring or send the picture when you order."
+  ],
+  [
+   "How long have you been baking?",
+   "Peggy has baked for weddings since 1974 and opened McKinney Cakes in 1997."
+  ]
+ ],
+ "photos": [
+  "1606983340126-99ab4feaa64a",
+  "1558301211-0d8c8ddee6ec",
+  "1621303837174-89787a7d4729",
+  "1606890737304-57a1ca8a5b62"
+ ],
+ "pal": {
+  "bg": "#FBF5EE",
+  "ink": "#3B2416",
+  "soft": "#6B4A36",
+  "line": "#EADBC8",
+  "brand": "#7C2D12",
+  "on": "#FBF5EE",
+  "acc": "#7C2D12"
+ },
+ "fonts": [
+  "Playfair+Display:wght@600;700",
+  "Karla:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Karla",
+ "radius": "0"
+}
