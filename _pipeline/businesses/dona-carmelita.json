@@ -1,0 +1,120 @@
+{
+ "tz": "America/Chicago",
+ "slug": "dona-carmelita",
+ "book_h": "How it works",
+ "kind": "place",
+ "name": "Restaurante & Taquería Doña Carmelita",
+ "h1": "Mexican restaurant on East 3rd Street, Tulsa",
+ "sub": "2118 E 3rd St. Homestyle Mexican food served cafeteria style, plus tacos. Doors open at 10am.",
+ "cta": [
+  "Call the restaurant",
+  null
+ ],
+ "phone": "+19183827227",
+ "phone_disp": "(918) 382-7227",
+ "sms": false,
+ "email": "carmelitagradma@gmail.com",
+ "instagram": null,
+ "address": "2118 E 3rd St, Tulsa, OK 74104",
+ "area": "Tulsa",
+ "rating": "4.6",
+ "reviews": "87",
+ "hours": null,
+ "menu_h": "On the menu",
+ "menu_intro": "Pick from the hot line, or order tacos. The dining room is big enough for groups.",
+ "menu": [
+  [
+   "Tacos and more",
+   [
+    [
+     "Asada tacos",
+     null,
+     null
+    ],
+    [
+     "Nachos",
+     null,
+     null
+    ],
+    [
+     "Chicken, queso and chorizo plate",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "From the line",
+   [
+    [
+     "Daily hot dishes, cafeteria style",
+     null,
+     null
+    ],
+    [
+     "House fettuccine",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Come in from 10am",
+   "2118 E 3rd St, Tulsa."
+  ],
+  [
+   "Choose from the line",
+   "Point at what you want, or order tacos."
+  ],
+  [
+   "Sit down and eat",
+   "Plenty of space for groups."
+  ]
+ ],
+ "good": [
+  "No breakfast menu. Lunch starts when the doors open.",
+  "Big dining room, good for groups."
+ ],
+ "faq": [
+  [
+   "Do you serve breakfast?",
+   "No. The hot line is lunch and dinner food."
+  ],
+  [
+   "Is it table service?",
+   "It's cafeteria style: choose from the line, or order tacos."
+  ],
+  [
+   "Do you have room for a group?",
+   "Yes, the dining room is spacious."
+  ],
+  [
+   "How do I reach you?",
+   "Call (918) 382-7227 or email carmelitagradma@gmail.com."
+  ]
+ ],
+ "photos": [
+  "1599974579688-8dbdd335c77f",
+  "1565299585323-38d6b0865b47",
+  "1760322328049-91bb196d41d9",
+  "1683062332605-4e1209d75346"
+ ],
+ "pal": {
+  "bg": "#FFF7F2",
+  "ink": "#450A0A",
+  "soft": "#6B3A2E",
+  "line": "#FECACA",
+  "brand": "#7F1D1D",
+  "on": "#FFF7F2",
+  "acc": "#B91C1C"
+ },
+ "fonts": [
+  "Abril+Fatface",
+  "Merriweather:wght@400;700"
+ ],
+ "hfont": "Abril Fatface",
+ "bfont": "Merriweather",
+ "radius": "0"
+}

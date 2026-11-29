@@ -1,0 +1,167 @@
+{
+ "tz": "America/New_York",
+ "slug": "gm-tailoring-alterations",
+ "kind": "place",
+ "name": "GM Tailoring & Alterations",
+ "h1": "Tailor and alterations on Grandview Avenue",
+ "sub": "1411 Grandview Ave, Columbus. Wedding suits, dresses and everyday fixes. Tuesday to Saturday.",
+ "cta": [
+  "Call about alterations",
+  null
+ ],
+ "phone": "+16143781290",
+ "phone_disp": "(614) 378-1290",
+ "sms": false,
+ "email": "tailoringgm@gmail.com",
+ "instagram": null,
+ "address": "1411 Grandview Ave, Columbus, OH 43212",
+ "area": "Grandview, Columbus",
+ "rating": "4.9",
+ "reviews": "80",
+ "hours": [
+  null,
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "15:00"
+  ],
+  null
+ ],
+ "menu_h": "Alterations",
+ "menu_intro": "Suits, dresses, shirts and trousers, including wedding wear on a short turnaround. Bring the item in to get a price.",
+ "menu": [
+  [
+   "Wedding",
+   [
+    [
+     "Wedding suits fitted",
+     null,
+     null
+    ],
+    [
+     "Bridesmaid dresses taken in",
+     null,
+     null
+    ],
+    [
+     "Shirts for the big day",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Suits and shirts",
+   [
+    [
+     "Jacket sleeves shortened",
+     null,
+     null
+    ],
+    [
+     "Shirt sleeves shortened",
+     null,
+     null
+    ],
+    [
+     "Trousers tapered and hemmed",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Everyday",
+   [
+    [
+     "Skirts fitted",
+     null,
+     null
+    ],
+    [
+     "Slacks hemmed",
+     null,
+     null
+    ],
+    [
+     "Dresses taken in",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Bring it in",
+   "Drop the item at 1411 Grandview Ave, Tuesday to Saturday."
+  ],
+  [
+   "Agree the changes",
+   "Say what you want changed and get a price."
+  ],
+  [
+   "Pick it up",
+   "Collect it ready to wear."
+  ]
+ ],
+ "good": [
+  "Closed Sundays and Mondays.",
+  "Wedding coming up? Say your date when you drop off."
+ ],
+ "faq": [
+  [
+   "Can you do a wedding suit?",
+   "Yes. Wedding suits, shirts and bridesmaid dresses are altered here."
+  ],
+  [
+   "How fast is it?",
+   "Short turnarounds are possible. Ask when you drop the item off."
+  ],
+  [
+   "Do I need an appointment?",
+   "Call (614) 378-1290 to check before you come."
+  ],
+  [
+   "When are you open?",
+   "Tuesday to Friday 10am to 6pm, Saturday 10am to 3pm."
+  ]
+ ],
+ "photos": [
+  "1633655442356-ab2dbc69c772",
+  "1536867520774-5b4f2628a69b",
+  "1625479142928-c2f2914318f2",
+  "1497997092403-f091fcf5b6c4"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#020617",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#0F172A",
+  "on": "#F8FAFC",
+  "acc": "#0369A1"
+ },
+ "fonts": [
+  "Cormorant+Garamond:wght@500;600",
+  "Libre+Baskerville:wght@400;700"
+ ],
+ "hfont": "Cormorant Garamond",
+ "bfont": "Libre Baskerville",
+ "radius": "0"
+}

@@ -1,0 +1,139 @@
+{
+ "tz": "America/New_York",
+ "slug": "hughes-mobile-auto-repair",
+ "kind": "service",
+ "name": "Hughes Mobile Auto Repair",
+ "h1": "Mobile mechanic in Knoxville",
+ "sub": "David repairs your car where it's parked, Monday to Saturday. Call for a quote and a time.",
+ "cta": [
+  "Call for a quote",
+  null
+ ],
+ "phone": "+18658097095",
+ "phone_disp": "(865) 809-7095",
+ "sms": false,
+ "email": "HughesMobileRepair@gmail.com",
+ "instagram": null,
+ "address": "Serving Knoxville and West Knox, TN",
+ "area": "Knoxville",
+ "rating": "4.9",
+ "reviews": "65",
+ "hours": [
+  [
+   "09:00",
+   "17:30"
+  ],
+  [
+   "09:00",
+   "17:30"
+  ],
+  [
+   "09:00",
+   "17:30"
+  ],
+  [
+   "09:00",
+   "17:30"
+  ],
+  [
+   "09:00",
+   "17:30"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  null
+ ],
+ "menu_h": "Repairs at your home or work",
+ "menu_intro": "On-the-spot diagnostics and repairs. You get a quote first, then the work is done in your driveway.",
+ "menu": [
+  [
+   "Repairs",
+   [
+    [
+     "Diagnostics",
+     null,
+     null
+    ],
+    [
+     "Brakes",
+     null,
+     null
+    ],
+    [
+     "Wheel bearings and hubs",
+     null,
+     null
+    ],
+    [
+     "Parts pressed and fitted",
+     null,
+     null
+    ],
+    [
+     "General repairs",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Call David",
+   "Describe the car and the problem."
+  ],
+  [
+   "Get a quote",
+   "Agree the price before any work starts."
+  ],
+  [
+   "Fixed in your driveway",
+   "Many repairs are done in a few hours."
+  ]
+ ],
+ "good": [
+  "Works Monday to Saturday.",
+  "Quote first, then the repair."
+ ],
+ "faq": [
+  [
+   "Do you come to me?",
+   "Yes. Repairs are done at your home or workplace."
+  ],
+  [
+   "Can you do it today?",
+   "Same-day jobs are sometimes possible. Call to check."
+  ],
+  [
+   "Will I know the price first?",
+   "Yes. You get a quote before the work starts."
+  ],
+  [
+   "Can you press a bearing into a part I already removed?",
+   "Yes, call and describe the part."
+  ]
+ ],
+ "photos": [
+  "1625047509248-ec889cbff17f",
+  "1771340012378-3c86cb649193",
+  "1775590766345-c117265f0c1b"
+ ],
+ "pal": {
+  "bg": "#EFF6FF",
+  "ink": "#1E3A8A",
+  "soft": "#475569",
+  "line": "#BFDBFE",
+  "brand": "#1E40AF",
+  "on": "#EFF6FF",
+  "acc": "#C2410C"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "8px"
+}

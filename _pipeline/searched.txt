@@ -1,0 +1,8 @@
+tailor|Columbus OH
+barbershop|Dayton OH
+mobile mechanic|Knoxville TN
+bakery cakes|Toledo OH
+Jamaican restaurant|Hartford CT
+dog grooming|Fresno CA
+nail salon|El Paso TX
+taqueria soul food|Tulsa OK

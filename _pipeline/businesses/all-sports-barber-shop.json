@@ -1,0 +1,133 @@
+{
+ "tz": "America/New_York",
+ "slug": "all-sports-barber-shop",
+ "kind": "place",
+ "name": "All Sports Barber Shop",
+ "h1": "Barbershop on Valley Street, Dayton",
+ "sub": "928 Valley St. Haircuts and beard trims for men and kids. Tuesday to Saturday.",
+ "cta": [
+  "Call or text to book",
+  null
+ ],
+ "phone": "+19373075683",
+ "phone_disp": "(937) 307-5683",
+ "sms": true,
+ "email": "nikki.a.gallion@gmail.com",
+ "instagram": null,
+ "address": "928 Valley St, Dayton, OH 45404",
+ "area": "Dayton",
+ "rating": "4.8",
+ "reviews": "80",
+ "hours": [
+  null,
+  [
+   "10:00",
+   "17:00"
+  ],
+  [
+   "10:00",
+   "17:00"
+  ],
+  [
+   "10:00",
+   "17:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "12:00"
+  ],
+  null
+ ],
+ "menu_h": "Services",
+ "menu_intro": "Cuts for men, women and kids, plus beard work. Nikki and Shawn will cut it the way you ask.",
+ "menu": [
+  [
+   "Services",
+   [
+    [
+     "Men's haircut",
+     null,
+     null
+    ],
+    [
+     "Kids' haircut",
+     null,
+     null
+    ],
+    [
+     "Beard trim and shape-up",
+     null,
+     null
+    ],
+    [
+     "Women's cuts",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Call or text",
+   "Text or call (937) 307-5683 for a time."
+  ],
+  [
+   "Come in",
+   "928 Valley St. Walk-ins are welcome, but expect a wait at busy times."
+  ],
+  [
+   "Pay your way",
+   "Cash and cards are both accepted."
+  ]
+ ],
+ "good": [
+  "Appointments save you a wait.",
+  "Saturdays are mornings only, 9am to noon.",
+  "Nervous little ones are welcome. The barbers are good with kids."
+ ],
+ "faq": [
+  [
+   "Do you take walk-ins?",
+   "Yes, but booking ahead saves you a wait at busy times."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes, from toddlers to teens."
+  ],
+  [
+   "Do you take cards?",
+   "Yes, cash and major cards."
+  ],
+  [
+   "Are you open Sundays or Mondays?",
+   "No. Tuesday to Saturday only."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f",
+  "1621605815971-fbc98d665033",
+  "1585747860715-2ba37e788b70"
+ ],
+ "pal": {
+  "bg": "#FAFAFA",
+  "ink": "#111827",
+  "soft": "#475569",
+  "line": "#E5E7EB",
+  "brand": "#7F1D1D",
+  "on": "#FEF2F2",
+  "acc": "#DC2626"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Rubik:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Rubik",
+ "radius": "0"
+}

@@ -1,0 +1,135 @@
+{
+ "tz": "America/New_York",
+ "slug": "jessicakes",
+ "book_h": "How to order",
+ "kind": "place",
+ "name": "JessiCakes",
+ "h1": "Custom cakes in Toledo",
+ "sub": "Send a photo of the cake you want and Jessi makes it to match. Order by message, pick up on Donnelly Road.",
+ "cta": [
+  "Message to order",
+  "mailto:jessicakes5932@gmail.com?subject=Cake%20order"
+ ],
+ "phone": "+14192606956",
+ "phone_disp": "(419) 260-6956",
+ "sms": true,
+ "email": "jessicakes5932@gmail.com",
+ "instagram": null,
+ "address": "5932 Donnelly Rd, Toledo, OH 43623",
+ "area": "Toledo",
+ "rating": "5.0",
+ "reviews": "26",
+ "hours": null,
+ "menu_h": "What Jessi bakes",
+ "menu_intro": "Birthday, baby shower and themed cakes, with matching cupcakes. Flavors include confetti, red velvet, vanilla and chocolate.",
+ "menu": [
+  [
+   "Cakes",
+   [
+    [
+     "Custom theme cakes",
+     null,
+     null
+    ],
+    [
+     "Tiered cakes",
+     null,
+     null
+    ],
+    [
+     "Birthday cakes",
+     null,
+     null
+    ],
+    [
+     "Baby shower cakes",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Extras",
+   [
+    [
+     "Cupcakes to match",
+     null,
+     null
+    ],
+    [
+     "Cookies",
+     null,
+     null
+    ],
+    [
+     "Edible images",
+     null,
+     null
+    ],
+    [
+     "Cake toppers",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Send a photo",
+   "Message or text a picture of the cake you want and the date."
+  ],
+  [
+   "Pick flavors",
+   "Choose sizes, flavors and any matching cupcakes."
+  ],
+  [
+   "Pick up",
+   "Collect it on Donnelly Road on the day."
+  ]
+ ],
+ "good": [
+  "Weekends book up, so message early.",
+  "Last-minute orders are sometimes possible. Ask."
+ ],
+ "faq": [
+  [
+   "Can you copy a cake from a picture?",
+   "Yes, that's how most orders start."
+  ],
+  [
+   "What flavors do you have?",
+   "Confetti, red velvet, vanilla and chocolate, among others."
+  ],
+  [
+   "Can I get cupcakes to match?",
+   "Yes, cupcakes can match the cake's theme."
+  ],
+  [
+   "How do I order?",
+   "Text (419) 260-6956 or send an email."
+  ]
+ ],
+ "photos": [
+  "1606983340126-99ab4feaa64a",
+  "1558301211-0d8c8ddee6ec",
+  "1621303837174-89787a7d4729",
+  "1606890737304-57a1ca8a5b62"
+ ],
+ "pal": {
+  "bg": "#FEF3C7",
+  "ink": "#78350F",
+  "soft": "#7C4A1E",
+  "line": "#FDE68A",
+  "brand": "#92400E",
+  "on": "#FEF3C7",
+  "acc": "#92400E"
+ },
+ "fonts": [
+  "Playfair+Display+SC:wght@400;700",
+  "Karla:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display SC",
+ "bfont": "Karla",
+ "radius": "0"
+}
