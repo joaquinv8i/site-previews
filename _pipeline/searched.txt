@@ -31,3 +31,14 @@ dog grooming|Tulsa OK
 hair salon|Knoxville TN
 Mexican restaurant|Bakersfield CA
 mobile detailing|Pensacola FL
+nail salon|Grand Rapids MI
+custom cakes|Akron OH
+barber shop|Wichita KS
+lash studio|Tucson AZ
+mobile pet grooming|Reno NV
+auto repair|Amarillo TX
+taqueria|Corpus Christi TX
+handyman|Des Moines IA
+tailor alterations|Louisville KY
+shoe repair|Syracuse NY
+soul food|Jackson MS
