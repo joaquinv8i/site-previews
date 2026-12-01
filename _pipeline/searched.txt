@@ -42,3 +42,18 @@ handyman|Des Moines IA
 tailor alterations|Louisville KY
 shoe repair|Syracuse NY
 soul food|Jackson MS
+nail salon|Toledo OH
+barbershop|Knoxville TN
+lash studio|Birmingham AL
+hair braiding|Jackson MS
+custom cakes|Lubbock TX
+auto repair|Tulsa OK
+mobile mechanic|Montgomery AL
+mobile detailing|El Paso TX
+dog grooming|Omaha NE
+pressure washing|Chattanooga TN
+Mexican restaurant|Wichita KS
+Caribbean restaurant|Columbia SC
+bakery cakes|Shreveport LA
+barbershop|Augusta GA
+nail salon|Baton Rouge LA
