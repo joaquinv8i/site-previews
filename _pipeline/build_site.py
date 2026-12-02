@@ -159,8 +159,8 @@ def page(b):
     second = (f'<a class="btn line" href="tel:{tel}">Call {e(disp)}</a>' if cta_url
               else f'<a class="btn line" href="{maps}" target="_blank" rel="noopener">Get directions</a>' if place or "garage" in b["slug"] else "")
     css = CSS % dict(b["pal"], radius=b["radius"], hfont=b["hfont"], bfont=b.get("bfont","Inter"))
-    css += EXTRA_CSS
-    fonts = "&".join("family=" + f for f in b["fonts"])
+    css += EXTRA_CSS + PREMIUM_CSS
+    fonts = "family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@400;500"
 
     # menu
     cats = b["menu"]; priced = any(it[2] for _, items in cats for it in items)
@@ -175,12 +175,12 @@ def page(b):
                    "".join(li(*it) for it in items) + "</ul></div>" for c, items in cats)
     notice = f'<p class="notice">{e(b["notice"])}</p>' if b.get("notice") else ""
     menu_photo = "" if place else f'<div class="ph" style="aspect-ratio:4/5"><img src="{U.format(ph[1],900)}" alt="" loading="lazy" width="900" height="1125"></div>'
-    menu_sec = (f'<section id="prices"><div class="wrap"><h2>{e(b["menu_h"])}</h2><p class="intro">{e(b["menu_intro"])}</p>{tabs}<div class="cats">{menu}</div>{notice}</div></section>'
+    menu_sec = (f'<section id="prices"><div class="wrap"><div class="head"><div class="rule"></div><h2>{e(b["menu_h"])}</h2><p class="intro">{e(b["menu_intro"])}</p></div>{tabs}<div class="cats">{menu}</div>{notice}</div></section>'
                 if place else
                 f'<section id="prices"><div class="wrap split"><div><h2>{e(b["menu_h"])}</h2><p class="intro">{e(b["menu_intro"])}</p>{menu}{notice}</div>{menu_photo}</div></section>')
 
     qs = b.get("quotes") or []
-    quotes_sec = (f'<section id="reviews" style="padding-top:0"><div class="wrap"><h2>{e(b.get("quotes_h") or "What customers say on Google")}</h2><p class="intro">{b["rating"]} out of 5 from {b["reviews"]} Google reviews. A few of them:</p><ul class="quotes">' +
+    quotes_sec = (f'<section id="reviews" class="qband"><div class="wrap"><div class="head"><h2>{e(b.get("quotes_h") or "What customers say on Google")}</h2><p class="intro">{b["rating"]} out of 5 from {b["reviews"]} Google reviews.</p></div><ul class="quotes">' +
                   "".join(f"<li><q>{e(x)}</q><span>Google review</span></li>" for x in qs) + "</ul></div></section>") if qs else ""
     fm = b.get("form")
     form_html = ""
@@ -215,6 +215,8 @@ def page(b):
     gallery = "".join(f'<div class="ph"><img src="{U.format(p,800)}" alt="" loading="lazy" width="800" height="800"></div>' for p in ph[1:4]) if place else ""
     navlinks = f'<div class="links"><a href="#prices">{e(b["menu_h"])}</a><a href="#book">{b.get('book_h') or ("How to book" if place else "How it works")}</a><a href="#faq">Questions</a><a href="#visit">{"Find us" if place else "Contact"}</a><a class="tel" href="tel:{tel}">{e(disp)}</a></div>'
     hours_js = json.dumps(b["hours"]) if b["hours"] else "null"
+    _h = b["h1"]
+    h1_html = (e(_h.split(", ",1)[0]) + ", <em>" + e(_h.split(", ",1)[1]) + "</em>") if ", " in _h else e(_h)
 
     return f"""<!DOCTYPE html>
 <html lang="en-US"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -224,29 +226,28 @@ def page(b):
 <link href="https://fonts.googleapis.com/css2?{fonts}&display=swap" rel="stylesheet">
 <style>{css}</style></head><body>
 <div class="note">Preview made for {e(b["name"])}. Not the official site yet.</div>
-<div class="wrap">
-<nav><a class="logo" href="#">{e(b["name"])}</a>{navlinks}</nav>
-<header class="hero">
- <div class="txt">
+<div class="top"><div class="wrap"><nav><a class="logo" href="#">{e(b["name"])}</a>{navlinks}</nav></div></div>
+<header class="hero2">
+ <img src="{U.format(ph[0],2000)}" alt="" width="2000" height="1300" fetchpriority="high">
+ <div class="wrap txt">
   <p class="status" id="status" aria-live="polite"></p>
-  <h1>{e(b["h1"])}</h1>
+  <h1>{h1_html}</h1>
   <p class="sub">{e(b["sub"])}</p>
   <div class="ctas">{main_btn}{second}</div>
   <p class="rating"><b>{b["rating"]} out of 5</b> from {b["reviews"]} reviews on <a href="{maps}" target="_blank" rel="noopener">Google</a></p>
  </div>
- <div class="ph"><img src="{U.format(ph[0],1400)}" alt="" width="1400" height="1100" fetchpriority="high"></div>
 </header>
-{f'<div class="gal">{gallery}</div>' if gallery else ''}
-</div>
+{f'<div class="wrap"><div class="gal">{gallery}</div></div>' if gallery else ''}
 {menu_sec}
 {quotes_sec}
 {how}
 {faq_sec}
 {visit}
-<div class="wrap"><footer>
- <p>{e(b["name"])}, {e(b["address"])}. <a href="tel:{tel}">{e(disp)}</a></p>
- <p>Photos: stand-in images from Unsplash, to be replaced with the business's own.</p>
-</footer></div>
+<footer class="pf"><div class="wrap">
+ <div class="cols"><div><span class="logo">{e(b["name"])}</span><p>{e(b["address"])}</p></div>
+ <div><h4>Contact</h4><p><a href="tel:{tel}">{e(disp)}</a></p>{f'<p><a href="mailto:{b["email"]}">{e(b["email"])}</a></p>' if b["email"] else ''}</div></div>
+ <p class="fine">Photos are stand-ins from Unsplash, to be replaced with the business's own.</p>
+</div></footer>
 <div class="bar">{main_btn}</div>
 <script>document.querySelectorAll("form.req").forEach(function(f){{f.addEventListener("submit",function(ev){{ev.preventDefault();var b=[];f.querySelectorAll("input,textarea").forEach(function(i){{if(i.value)b.push(i.name+": "+i.value)}});location.href="mailto:"+f.dataset.to+"?subject="+encodeURIComponent(f.dataset.subject)+"&body="+encodeURIComponent(b.join("\\n"))}})}});</script>
 <script>{JS % dict(hours=hours_js, tz=b.get('tz','Europe/London'))}</script>
@@ -255,13 +256,68 @@ def page(b):
 <script>
 if(window.gsap&&window.ScrollTrigger){{gsap.registerPlugin(ScrollTrigger);var mm=gsap.matchMedia();
 mm.add("(prefers-reduced-motion: no-preference)",function(){{
-gsap.from(".hero .txt > *",{{y:16,opacity:0,duration:.6,stagger:.06,ease:"power2.out"}});
-gsap.from(".hero .ph",{{opacity:0,scale:.98,duration:.8,ease:"power2.out"}});
-gsap.utils.toArray("section h2, .gal .ph, .steps li, .cat").forEach(function(el){{
-gsap.from(el,{{y:18,opacity:0,duration:.5,ease:"power2.out",scrollTrigger:{{trigger:el,start:"top 88%",once:true}}}})}});
+gsap.from(".hero2 .txt > *",{{y:16,opacity:0,duration:.7,stagger:.07,ease:"power2.out"}});
+gsap.from(".hero2 > img",{{scale:1.06,duration:2.2,ease:"power2.out"}});
 }});}}
 </script>
 </body></html>"""
+
+PREMIUM_CSS = r"""
+body{font-family:'Jost',system-ui,sans-serif;letter-spacing:.005em}
+h1,h2,h3,.logo{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;letter-spacing:-.015em}
+h1 em,h2 em{font-style:italic}
+.btn{border-radius:999px;font-family:'Jost',system-ui,sans-serif;font-weight:500;letter-spacing:.02em}
+.btn.main{background:var(--brand);color:var(--on)}
+.btn.main:hover{filter:brightness(.92)}
+.tab{border-width:1px;font-family:'Jost',system-ui,sans-serif;font-weight:500}
+.tab[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:var(--on)}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:saturate(1.4) blur(10px);box-shadow:0 1px 0 var(--line)}
+nav{height:72px}
+.logo{font-size:26px}
+.links .tel{font-weight:500;color:var(--soft)}
+.hero2{position:relative;min-height:calc(100dvh - 110px);display:flex;align-items:flex-end;overflow:hidden;color:#fff}
+.hero2>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero2::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,15,14,.78) 0%,rgba(15,15,14,.45) 45%,rgba(15,15,14,0) 78%),linear-gradient(0deg,rgba(15,15,14,.5),rgba(15,15,14,0) 40%)}
+.hero2 .txt{position:relative;z-index:1;width:100%;padding-top:96px;padding-bottom:88px}
+.hero2 h1{font-size:clamp(52px,7vw,104px);line-height:.98;max-width:12ch;margin-bottom:28px;color:#fff}
+.hero2 .sub{color:#EEE9E1;max-width:38ch}
+.hero2 .status,.hero2 .rating{color:#EEE9E1}.hero2 .rating b{color:#fff}
+.hero2 .btn.main{background:#fff;color:#141413}.hero2 .btn.main:hover{background:#F3EFE8;filter:none}
+.hero2 .btn.line{color:#fff;border-color:rgba(255,255,255,.7)}.hero2 .btn.line:hover{background:#fff;color:#141413;border-color:#fff}
+.gal{padding-top:32px}
+.gal .ph{aspect-ratio:4/5;border-radius:4px}
+.head{text-align:center;max-width:720px;margin:0 auto 48px}
+.head .intro{margin:0 auto}
+.rule{width:56px;height:1px;background:var(--acc);margin:0 auto 24px}
+h2{font-size:clamp(40px,4.6vw,62px)}
+.cat h3{font-size:30px;font-style:italic}
+.menu li{border-bottom-color:var(--line)}
+.qband{background:var(--brand);color:var(--on)}
+.qband .intro{color:var(--on);opacity:.85}
+.quotes li{border:0;border-top:1px solid color-mix(in srgb,var(--on) 35%,transparent);background:transparent;padding:20px 0 0}
+.quotes q{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:28px;line-height:1.3}
+.quotes span{color:var(--on);opacity:.8}
+.steps li{border-top:1px solid var(--acc)}
+.steps li::before{font-style:italic}
+.good{border-radius:6px}
+.map{border-radius:6px}
+footer.pf{background:#161614;color:#CFCAC0;padding:72px 0 40px;font-size:15px}
+.pf .cols{display:grid;grid-template-columns:2fr 1fr;gap:40px;margin-bottom:40px}
+.pf .logo{display:block;color:#F6F2EB;font-size:30px;margin-bottom:8px}
+.pf h4{font:500 15px 'Jost',system-ui,sans-serif;color:#F6F2EB;margin-bottom:8px}
+.pf a{color:#CFCAC0;text-decoration:none}.pf a:hover{color:#fff}
+.pf .fine{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-size:13px}
+.bar{background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px)}
+@media (max-width:860px){
+ .hero2{min-height:78dvh}
+ .hero2::after{background:linear-gradient(0deg,rgba(15,15,14,.85) 0%,rgba(15,15,14,.6) 55%,rgba(15,15,14,.45) 100%)}
+ .hero2 .txt{padding-bottom:40px}
+ .gal .ph:nth-child(3){display:none}
+ .pf .cols{grid-template-columns:1fr}
+ .quotes q{font-size:24px}
+}
+@media (max-width:480px){.hero2 h1{font-size:50px}}
+"""
 
 EXTRA_CSS = r"""
 .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none}
