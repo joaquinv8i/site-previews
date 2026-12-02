@@ -189,6 +189,26 @@ footer{border-top:1px solid var(--line);padding:32px 0 120px;font-size:14px;colo
 .toast.show{transform:translate(-50%,0)}
 .toast button{background:none;border:0;color:#fff;text-decoration:underline;font-weight:600;cursor:pointer;min-height:32px}
 .mbar{display:none}
+.spin{width:18px;height:18px;border:2px solid rgba(255,255,255,.45);border-top-color:#fff;border-radius:50%;animation:sp .7s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.btn.ok{background:var(--brand)!important}
+.btn.busy{pointer-events:none}
+.cartbtn.bump{animation:bump .5s ease}
+@keyframes bump{30%{transform:scale(1.25)}60%{transform:scale(.92)}100%{transform:none}}
+.cut{display:inline-flex;align-items:center;gap:8px;background:#EEF4F0;color:var(--brand);font-weight:600;font-size:15px;padding:8px 14px;margin-bottom:24px}
+.cut svg{flex:none}
+.abox{background:var(--bg);width:min(480px,100%);padding:28px;position:relative;display:flex;flex-direction:column;gap:16px;max-height:calc(100dvh - 48px);overflow:auto}
+.abox h2{font-size:30px;margin:0;display:flex;align-items:center;gap:10px}
+.aitem{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.aitem .ph{width:96px;height:96px}
+.aitem h3{font-size:22px;line-height:1.2}
+.aitem p{font-size:15px;color:var(--soft)}
+.upsell{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);padding:12px}
+.upsell .ph{width:64px;height:64px}
+.upsell .btn{min-height:44px;padding:0 16px;font-size:15px}
+.dlv{background:var(--card);border:1px solid var(--line);padding:16px;display:flex;flex-direction:column;gap:12px}
+.dlv .two{gap:12px}
+.mbox .small a{color:var(--acc)}
 
 @media (max-width:1024px){.grid{grid-template-columns:repeat(3,1fr)}.search{max-width:none}.tel{display:none}}
 @media (max-width:860px){
@@ -242,6 +262,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 120px;font-size:14px;colo
   <div class="status"><span class="dot" id="dot"></span><span id="st">Monday to Friday, 8:30am to 4:30pm</span></div>
   <h1>Tulsa florist since 1905</h1>
   <p class="sub">Bouquets, roses, plants and sympathy flowers. Order by noon for same-day delivery, Monday to Friday.</p>
+  <p class="cut" id="cut" hidden><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2"/></svg><span id="cutTxt"></span></p>
   <div class="ctas"><a class="btn main" href="#shop">Shop flowers</a><a class="btn line" href="tel:+19185830118">Call (918) 583-0118</a></div>
   <p class="rating"><b>4.8 out of 5</b> from 108 reviews on Google</p>
  </div>
@@ -325,6 +346,11 @@ footer{border-top:1px solid var(--line);padding:32px 0 120px;font-size:14px;colo
    <span class="small" id="mCat"></span>
    <h2 id="mName"></h2>
    <p class="lp" id="mPrice" style="font-size:22px"></p>
+   <div class="dlv"><b>When and where should it arrive?</b>
+    <div class="two"><div class="field" id="f-mTown"><label for="mTown">Town</label><select id="mTown"><option value="">Choose a town</option></select><span class="em">Choose a town to continue.</span></div>
+    <div class="field"><label for="mDate">Delivery date</label><select id="mDate"></select></div></div>
+    <span class="small" id="mNote">Delivered by Mrs. DeHaven's, Monday to Friday. Outside these towns? Call <a href="tel:+19185830118">(918) 583-0118</a>.</span>
+   </div>
    <div class="field"><label for="mMsg">Card message (optional)</label><textarea id="mMsg" maxlength="200" placeholder="Happy birthday, Mom. Love, Sam"></textarea><span class="hint">Up to 200 characters, written on a card with the flowers.</span></div>
    <div class="row" style="align-items:center"><span style="font-weight:600">Quantity</span><div class="qty"><button id="mMinus" aria-label="Less">&minus;</button><span id="mQty">1</span><button id="mPlus" aria-label="More">+</button></div></div>
    <button class="btn main block" id="mAdd">Add to cart</button>
@@ -341,7 +367,18 @@ footer{border-top:1px solid var(--line);padding:32px 0 120px;font-size:14px;colo
  <div class="wrap" id="coBody"></div>
 </div>
 
-<div class="toast" id="toast" role="status"><span id="toastTxt"></span><button id="toastView">View cart</button></div>
+<div class="modal" id="added" role="dialog" aria-modal="true" aria-labelledby="aTitle">
+ <div class="abox">
+  <button class="iconbtn close" data-close aria-label="Close"><svg width="20" height="20" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17" stroke="currentColor" stroke-width="1.8"/></svg></button>
+  <h2 id="aTitle"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1F4D3A"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2"/></svg>Added to your cart</h2>
+  <div class="aitem" id="aItem"></div>
+  <div id="aUp"></div>
+  <div class="row"><span id="aCount"></span><b id="aSub"></b></div>
+  <button class="btn main block" id="aCheckout">Checkout</button>
+  <button class="btn line block" id="aKeep">Keep shopping</button>
+  <button class="rm" id="aView" style="align-self:center">View cart</button>
+ </div>
+</div>
 
 <script>
 (function(){
@@ -426,7 +463,7 @@ document.addEventListener("click",function(e){if(!e.target.closest(".search"))sg
 /* overlays */
 var lastFocus=null;
 function lock(on){document.body.classList.toggle("lock",on)}
-function closeAll(){$("#modal").classList.remove("open");$("#drawer").classList.remove("open");$("#drawer").setAttribute("aria-hidden","true");$("#scrim").classList.remove("open");lock(false);if(lastFocus)lastFocus.focus()}
+function closeAll(){$("#modal").classList.remove("open");$("#added").classList.remove("open");$("#drawer").classList.remove("open");$("#drawer").setAttribute("aria-hidden","true");$("#scrim").classList.remove("open");lock(false);if(lastFocus)lastFocus.focus()}
 $("#scrim").addEventListener("click",closeAll);
 document.querySelectorAll("[data-close]").forEach(function(b){b.addEventListener("click",closeAll)});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!$("#co").classList.contains("open"))closeAll()});
@@ -435,16 +472,37 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!$("#co").c
 var cur=null,mq=1;
 function openModal(id){var p=byId(id);if(!p)return;cur=p;mq=1;lastFocus=document.activeElement;
  $("#mImg").src=IMG(p.img,1000);$("#mImg").alt=p.n;$("#mCat").textContent=p.c;$("#mName").textContent=p.n;$("#mPrice").textContent=money(p.p);$("#mQty").textContent=1;$("#mMsg").value="";
- $("#modal").classList.add("open");$("#scrim").classList.add("open");lock(true);$("#mAdd").focus()}
+ $("#mTown").innerHTML='<option value="">Choose a town</option>'+TOWNS.map(function(t){return '<option'+(co.d.town===t?" selected":"")+'>'+t+'</option>'}).join("");
+ $("#mDate").innerHTML=dateOpts().map(function(o){return '<option value="'+o.v+'"'+(co.d.date===o.v?" selected":"")+'>'+o.t+'</option>'}).join("");
+ $("#f-mTown").classList.remove("err");resetAdd();
+ $("#modal").classList.add("open");$("#scrim").classList.add("open");lock(true);(co.d.town?$("#mAdd"):$("#mTown")).focus()}
+function resetAdd(){var b=$("#mAdd");b.className="btn main block";b.disabled=false;b.innerHTML="Add to cart"}
 $("#mMinus").onclick=function(){mq=Math.max(1,mq-1);$("#mQty").textContent=mq};
 $("#mPlus").onclick=function(){mq=Math.min(20,mq+1);$("#mQty").textContent=mq};
-$("#mAdd").onclick=function(){add(cur.id,mq,$("#mMsg").value.trim());closeAll()};
-$("#grid").addEventListener("click",function(e){var a=e.target.closest("[data-add]"),o=e.target.closest("[data-open]");if(a)add(a.dataset.add,1,"");else if(o)openModal(o.dataset.open)});
+$("#mAdd").onclick=function(){var t=$("#mTown").value;if(!t){$("#f-mTown").classList.add("err");$("#mTown").focus();return}
+ co.d.town=t;co.d.date=$("#mDate").value;var b=this,id=cur.id,q=mq,msg=$("#mMsg").value.trim();
+ b.classList.add("busy");b.innerHTML='<span class="spin" aria-hidden="true"></span>Adding...';
+ setTimeout(function(){add(id,q,msg);b.classList.remove("busy");b.classList.add("ok");b.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="2.6"/></svg>Added';
+  setTimeout(function(){$("#modal").classList.remove("open");showAdded(id,q,msg)},450)},650)};
+$("#mTown").onchange=function(){$("#f-mTown").classList.remove("err")};
+$("#grid").addEventListener("click",function(e){var a=e.target.closest("[data-add]"),o=e.target.closest("[data-open]");if(a)openModal(a.dataset.add);else if(o)openModal(o.dataset.open)});
 
 /* cart */
-function add(id,n,msg){var l=cart.filter(function(x){return x.id===id&&x.msg===msg})[0];if(l)l.q=Math.min(20,l.q+n);else cart.push({id:id,q:n,msg:msg});save();drawCart();toast(byId(id).n+" added to cart")}
-var tt;function toast(t){$("#toastTxt").textContent=t;$("#toast").classList.add("show");clearTimeout(tt);tt=setTimeout(function(){$("#toast").classList.remove("show")},3200)}
-$("#toastView").onclick=function(){$("#toast").classList.remove("show");openCart()};
+function add(id,n,msg){var l=cart.filter(function(x){return x.id===id&&x.msg===msg})[0];if(l)l.q=Math.min(20,l.q+n);else cart.push({id:id,q:n,msg:msg});save();drawCart();var cb=$("#cartBtn");cb.classList.remove("bump");void cb.offsetWidth;cb.classList.add("bump")}
+function showAdded(id,q,msg){var p=byId(id),dt=dateOpts().filter(function(o){return o.v===co.d.date})[0];
+ $("#aItem").innerHTML='<div class="ph"><img src="'+IMG(p.img,240)+'" alt=""></div><div><h3>'+esc(p.n)+'</h3><p>'+q+' &times; '+money(p.p)+'</p>'+(msg?'<p><i>"'+esc(msg)+'"</i></p>':'')+'<p>Delivery: '+esc(co.d.town)+(dt?', '+dt.t:'')+'</p></div>';
+ var c=byId("cookie-bouquet"),has=cart.some(function(l){return l.id==="cookie-bouquet"});
+ $("#aUp").innerHTML=(id!=="cookie-bouquet"&&!has)?'<p class="small" style="margin-bottom:8px">Add a little extra</p><div class="upsell"><div class="ph"><img src="'+IMG(c.img,160)+'" alt=""></div><div><b>'+c.n+'</b><br><span class="small">'+money(c.p)+'</span></div><button class="btn line" id="aUpBtn">Add</button></div>':'';
+ var ub=$("#aUpBtn");if(ub)ub.onclick=function(){add("cookie-bouquet",1,"");ub.textContent="Added";ub.disabled=true;upd()};
+ function upd(){var n=items();$("#aCount").textContent="Cart: "+n+" item"+(n===1?"":"s");$("#aSub").textContent="Subtotal "+money(sub())}upd();
+ $("#added").classList.add("open");$("#scrim").classList.add("open");lock(true);$("#aCheckout").focus()}
+$("#aCheckout").onclick=startCheckout;$("#aKeep").onclick=closeAll;$("#aView").onclick=function(){$("#added").classList.remove("open");openCart()};
+function cutoff(){var n=tulsaNow(),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),el=$("#cut");
+ if(d>=1&&d<=5&&m<510){$("#cutTxt").textContent="Order by noon today for same-day delivery"}
+ else if(d>=1&&d<=5&&m<720){var left=720-m;$("#cutTxt").textContent="Order in the next "+(Math.floor(left/60)?Math.floor(left/60)+"h ":"")+(left%60)+"m for same-day delivery";}
+ else{var o=dateOpts()[0];$("#cutTxt").textContent="Order now for delivery "+o.t.replace("Today, ","")}
+ el.hidden=false}
+cutoff();setInterval(cutoff,60000);
 function sub(){return cart.reduce(function(s,l){return s+byId(l.id).p*l.q},0)}
 function items(){return cart.reduce(function(s,l){return s+l.q},0)}
 function drawCart(){var n=items();$("#count").textContent=n;$("#count").hidden=!n;$("#mCount").textContent=n;
@@ -455,7 +513,7 @@ $("#lines").addEventListener("click",function(e){var b=e.target.closest("button"
  if(b.dataset.inc)cart[+b.dataset.inc].q=Math.min(20,cart[+b.dataset.inc].q+1);
  else if(b.dataset.dec){var l=cart[+b.dataset.dec];l.q--;if(l.q<1)cart.splice(+b.dataset.dec,1)}
  else if(b.dataset.rm)cart.splice(+b.dataset.rm,1);else return;save();drawCart()});
-function openCart(){$("#toast").classList.remove("show");lastFocus=document.activeElement;$("#drawer").classList.add("open");$("#drawer").setAttribute("aria-hidden","false");$("#scrim").classList.add("open");lock(true);$("#drawer [data-close]").focus()}
+function openCart(){lastFocus=document.activeElement;$("#drawer").classList.add("open");$("#drawer").setAttribute("aria-hidden","false");$("#scrim").classList.add("open");lock(true);$("#drawer [data-close]").focus()}
 $("#cartBtn").onclick=openCart;$("#mCart").onclick=openCart;
 
 /* checkout */
