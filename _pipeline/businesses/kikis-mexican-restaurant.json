@@ -1,0 +1,207 @@
+{
+ "tz": "America/Denver",
+ "slug": "kikis-mexican-restaurant",
+ "kind": "place",
+ "book_h": "Visit Kiki's",
+ "name": "Kiki's Mexican Restaurant",
+ "h1": "Mexican restaurant on Piedras Street",
+ "sub": "Machaca, crab enchiladas and chicken mole. Open 10:30am to 9pm, closed Tuesdays.",
+ "cta": [
+  "Call Kiki's",
+  null
+ ],
+ "phone": "+19155656713",
+ "phone_disp": "(915) 565-6713",
+ "sms": false,
+ "email": null,
+ "instagram": null,
+ "address": "2719 N Piedras St, El Paso, TX 79930",
+ "area": "El Paso",
+ "rating": "4.5",
+ "reviews": "4,257",
+ "hours": [
+  [
+   "10:30",
+   "21:00"
+  ],
+  null,
+  [
+   "10:30",
+   "21:00"
+  ],
+  [
+   "10:30",
+   "21:00"
+  ],
+  [
+   "10:30",
+   "21:00"
+  ],
+  [
+   "10:30",
+   "21:00"
+  ],
+  [
+   "10:30",
+   "21:00"
+  ]
+ ],
+ "menu_h": "Menu and prices",
+ "menu_intro": "Lunch is served 10:30am to 4pm, dinner 4pm to 9pm.",
+ "menu": [
+  [
+   "Appetizers",
+   [
+    [
+     "Nachos",
+     null,
+     "$10.95"
+    ],
+    [
+     "Queso fries",
+     null,
+     "$9.75"
+    ],
+    [
+     "Chile con queso, small or large",
+     null,
+     "$6.75 / $10.95"
+    ],
+    [
+     "Guacamole, small or large",
+     null,
+     "$7.25 / $10.75"
+    ]
+   ]
+  ],
+  [
+   "Plates",
+   [
+    [
+     "Chicken mole",
+     null,
+     "$13.95"
+    ],
+    [
+     "Fajitas, beef or chicken",
+     null,
+     "$17.25"
+    ],
+    [
+     "Picadillo",
+     null,
+     "$13.75"
+    ],
+    [
+     "#1 combo",
+     null,
+     "$13.25"
+    ],
+    [
+     "Carne asada",
+     null,
+     "$21.25"
+    ]
+   ]
+  ],
+  [
+   "Tacos, three with rice and beans",
+   [
+    [
+     "Chicken, crab, tilapia or ground beef",
+     null,
+     "$12.75"
+    ],
+    [
+     "Brisket",
+     null,
+     "$13.25"
+    ],
+    [
+     "Steak",
+     null,
+     "$13.95"
+    ]
+   ]
+  ],
+  [
+   "Dessert",
+   [
+    [
+     "Homemade flan",
+     null,
+     "$6.95"
+    ],
+    [
+     "Cheesecake",
+     null,
+     "$6.95"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Come in",
+   "Walk in or call ahead. It gets busy at peak times."
+  ],
+  [
+   "Order",
+   "Lunch until 4pm, dinner until 9pm."
+  ],
+  [
+   "Eat",
+   "Plates come hot, with Kiki's salsa on the table."
+  ]
+ ],
+ "good": [
+  "Closed Tuesdays.",
+  "Se habla español."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "10:30am to 9pm, every day except Tuesday."
+  ],
+  [
+   "What should I order first?",
+   "Guests on Google recommend the nachos and the machaca burrito with green chile."
+  ],
+  [
+   "Is there a lunch menu?",
+   "Lunch runs 10:30am to 4pm, dinner 4pm to 9pm."
+  ],
+  [
+   "Where are you?",
+   "2719 N Piedras St, El Paso."
+  ]
+ ],
+ "photos": [
+  "1599974579688-8dbdd335c77f",
+  "1565299585323-38d6b0865b47",
+  "1760322328049-91bb196d41d9",
+  "1683062332605-4e1209d75346"
+ ],
+ "pal": {
+  "bg": "#FFF8F0",
+  "ink": "#2B1408",
+  "soft": "#5C3D2E",
+  "line": "#F3D9C4",
+  "brand": "#9A3412",
+  "on": "#FFF8F0",
+  "acc": "#166534"
+ },
+ "fonts": [
+  "Alfa+Slab+One",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Alfa Slab One",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Try the nachos and the machaca burrito with the green chile sauce on top.",
+  "Every dish was flavorful, freshly prepared, and cooked to perfection.",
+  "the food was delicious and worth the wait."
+ ],
+ "quotes_h": "Lo que dicen en Google"
+}

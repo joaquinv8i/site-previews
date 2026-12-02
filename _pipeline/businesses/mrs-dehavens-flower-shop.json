@@ -1,0 +1,185 @@
+{
+ "tz": "America/Chicago",
+ "slug": "mrs-dehavens-flower-shop",
+ "kind": "place",
+ "book_h": "How to order",
+ "name": "Mrs. DeHaven's Flower Shop",
+ "h1": "Tulsa florist since 1905",
+ "sub": "Bouquets, wedding and sympathy flowers. Order by noon for same-day delivery, Monday to Friday.",
+ "cta": [
+  "Order flowers",
+  "https://www.mrsdehavens.com"
+ ],
+ "phone": "+19185830118",
+ "phone_disp": "(918) 583-0118",
+ "sms": false,
+ "email": "info@mrsdehavens.com",
+ "instagram": null,
+ "address": "106 E 15th St, Tulsa, OK 74119",
+ "area": "Tulsa",
+ "rating": "4.8",
+ "reviews": "108",
+ "hours": [
+  [
+   "08:30",
+   "16:30"
+  ],
+  [
+   "08:30",
+   "16:30"
+  ],
+  [
+   "08:30",
+   "16:30"
+  ],
+  [
+   "08:30",
+   "16:30"
+  ],
+  [
+   "08:30",
+   "16:30"
+  ],
+  null,
+  null
+ ],
+ "menu_h": "Flowers and prices",
+ "menu_intro": "Everyday bouquets start at $65. A delivery fee is added at checkout, based on the address.",
+ "menu": [
+  [
+   "Bouquets",
+   [
+    [
+     "Floral Notes",
+     null,
+     "$65"
+    ],
+    [
+     "Designer's Choice",
+     null,
+     "$75"
+    ],
+    [
+     "Garden Bouquet",
+     null,
+     "$75"
+    ],
+    [
+     "Roses and Hydrangeas",
+     null,
+     "$75"
+    ],
+    [
+     "One dozen roses, traditional",
+     null,
+     "$135"
+    ]
+   ]
+  ],
+  [
+   "Signature collection",
+   [
+    [
+     "Ms. Gwenn",
+     null,
+     "$200"
+    ],
+    [
+     "Mrs. Trula",
+     null,
+     "$300"
+    ],
+    [
+     "Mrs. Josephine",
+     null,
+     "$400"
+    ]
+   ]
+  ],
+  [
+   "Plants and sympathy",
+   [
+    [
+     "Phalaenopsis orchid plant",
+     null,
+     "$75"
+    ],
+    [
+     "Modern sympathy vase arrangement",
+     null,
+     "$100"
+    ],
+    [
+     "Peace and Prayers",
+     null,
+     "$125"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Choose or call",
+   "Pick a design online, or call and describe what you want."
+  ],
+  [
+   "Order by noon",
+   "Orders in before noon can go out the same day."
+  ],
+  [
+   "We deliver",
+   "Across Tulsa, Bixby, Broken Arrow, Jenks, Owasso, Sand Springs and Sapulpa."
+  ]
+ ],
+ "good": [
+  "Started by Josephine DeHaven in 1905.",
+  "Delivers to Tulsa hospitals and funeral homes.",
+  "Closed Saturday and Sunday."
+ ],
+ "faq": [
+  [
+   "Can I get flowers delivered today?",
+   "Yes, if you order before noon on a weekday. Later orders go out the next business day."
+  ],
+  [
+   "Where do you deliver?",
+   "Tulsa, Bixby, Broken Arrow, Jenks, Owasso, Sand Springs and Sapulpa, including hospitals and funeral homes."
+  ],
+  [
+   "Do you do wedding flowers?",
+   "Yes: bridal bouquets, corsages, boutonnieres and centerpieces."
+  ],
+  [
+   "What does delivery cost?",
+   "It depends on the address and shows at checkout."
+  ]
+ ],
+ "photos": [
+  "1589244159943-460088ed5c92",
+  "1639696194673-67b86204b885",
+  "1589243853654-393fcf7c870b",
+  "1619707046314-e76ae25d5ab3"
+ ],
+ "pal": {
+  "bg": "#FBF8F3",
+  "ink": "#1C1917",
+  "soft": "#57534E",
+  "line": "#E7E0D5",
+  "brand": "#1F4D3A",
+  "on": "#FBF8F3",
+  "acc": "#9F1239"
+ },
+ "fonts": [
+  "Cormorant+Garamond:wght@500;600",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Cormorant Garamond",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "within hours they made the bouquet of my dreams.",
+  "She took my inspiration photos and made something even more beautiful.",
+  "The flowers were absolutely beautiful and my wife was the happiest person"
+ ],
+ "quotes_h": "What customers say on Google"
+}

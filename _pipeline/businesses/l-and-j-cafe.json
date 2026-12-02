@@ -1,0 +1,200 @@
+{
+ "tz": "America/Denver",
+ "slug": "l-and-j-cafe",
+ "kind": "place",
+ "book_h": "Eat at L & J",
+ "name": "L & J Cafe",
+ "h1": "Mexican food in El Paso since 1927",
+ "sub": "Opened as Tony's Place in 1927. Open daily from 9am, breakfast included.",
+ "cta": [
+  "Order online",
+  "https://www.clover.com/online-ordering/l--j-cafe-inc-el-paso"
+ ],
+ "phone": "+19155668418",
+ "phone_disp": "(915) 566-8418",
+ "sms": false,
+ "email": null,
+ "instagram": "ljcafe",
+ "address": "3622 E Missouri Ave, El Paso, TX 79903",
+ "area": "El Paso",
+ "rating": "4.6",
+ "reviews": "9,918",
+ "hours": [
+  [
+   "09:00",
+   "21:00"
+  ],
+  [
+   "09:00",
+   "21:00"
+  ],
+  [
+   "09:00",
+   "21:00"
+  ],
+  [
+   "09:00",
+   "22:00"
+  ],
+  [
+   "09:00",
+   "22:00"
+  ],
+  [
+   "09:00",
+   "22:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ]
+ ],
+ "menu_h": "Menu and prices",
+ "menu_intro": "A few favorites. Plates come with rice, beans and a choice of tortillas where noted on the full menu.",
+ "menu": [
+  [
+   "Breakfast",
+   [
+    [
+     "Two eggs with bacon or sausage",
+     null,
+     "$8.99"
+    ],
+    [
+     "Molletes",
+     null,
+     "$4.99"
+    ],
+    [
+     "Banana foster French toast",
+     null,
+     "$9.99"
+    ]
+   ]
+  ],
+  [
+   "Starters",
+   [
+    [
+     "Chile con queso",
+     null,
+     "$10.99"
+    ],
+    [
+     "Guacamole",
+     null,
+     "$9.99"
+    ],
+    [
+     "Queso fries",
+     null,
+     "$8.99"
+    ]
+   ]
+  ],
+  [
+   "Plates",
+   [
+    [
+     "Mexican combination plate",
+     null,
+     "$15.99"
+    ],
+    [
+     "Chicken enchiladas",
+     null,
+     "$12.49"
+    ],
+    [
+     "Steak tacos",
+     null,
+     "$15.99"
+    ],
+    [
+     "Chile verde con carne",
+     null,
+     "$11.99"
+    ],
+    [
+     "Fajitas",
+     null,
+     "$14.99"
+    ]
+   ]
+  ],
+  [
+   "Dessert",
+   [
+    [
+     "Sopapillas",
+     null,
+     "$4.00"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Walk in or book",
+   "Book a table online or just come by."
+  ],
+  [
+   "Order",
+   "Breakfast, plates, burgers and family packs."
+  ],
+  [
+   "Or take it home",
+   "Order online for pickup."
+  ]
+ ],
+ "good": [
+  "Family-run since 1927, renamed L & J by Lilia and John Duran in 1968.",
+  "Catering for birthdays, weddings and work events."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Monday to Wednesday 9am to 9pm, Thursday to Saturday 9am to 10pm, Sunday 9am to 5pm."
+  ],
+  [
+   "Do you serve breakfast?",
+   "Yes, from 9am."
+  ],
+  [
+   "Can I order for pickup?",
+   "Yes, order online and pick up at the restaurant."
+  ],
+  [
+   "Do you cater?",
+   "Yes, for birthdays, weddings and corporate events. Call to ask."
+  ]
+ ],
+ "photos": [
+  "1565299585323-38d6b0865b47",
+  "1599974579688-8dbdd335c77f",
+  "1683062332605-4e1209d75346",
+  "1760322328049-91bb196d41d9"
+ ],
+ "pal": {
+  "bg": "#FAF6EE",
+  "ink": "#1F1A17",
+  "soft": "#4A4039",
+  "line": "#E6DCCB",
+  "brand": "#1E3A5F",
+  "on": "#FAF6EE",
+  "acc": "#B45309"
+ },
+ "fonts": [
+  "DM+Serif+Display",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "DM Serif Display",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "You've never been to El Paso until you've eaten at this place.",
+  "I really enjoyed the queso with chips.",
+  "I can tell why this restaurant is very popular and has great reviews."
+ ],
+ "quotes_h": "What guests say on Google"
+}
