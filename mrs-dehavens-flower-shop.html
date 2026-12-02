@@ -1,189 +1,510 @@
 <!DOCTYPE html>
 <html lang="en-US"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Mrs. DeHaven&#x27;s Flower Shop | Tulsa florist since 1905</title>
-<meta name="description" content="Tulsa florist since 1905. Bouquets, wedding and sympathy flowers. Order by noon for same-day delivery, Monday to Friday.">
+<title>Mrs. DeHaven's Flower Shop | Tulsa florist since 1905</title>
+<meta name="description" content="Tulsa florist since 1905. Bouquets, roses, plants and sympathy flowers. Order by noon for same-day delivery, Monday to Friday.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#FBF8F3;--ink:#1C1917;--soft:#57534E;--line:#E7E0D5;--brand:#1F4D3A;--on:#FBF8F3;--acc:#9F1239;--r:0}
+:root{--bg:#FBF8F3;--ink:#1C1917;--soft:#57534E;--line:#E7E0D5;--brand:#1F4D3A;--on:#FBF8F3;--acc:#9F1239;--card:#fff}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font:17px/1.6 'Work Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+body.lock{overflow:hidden}
 img{display:block;width:100%;height:100%;object-fit:cover}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 .note{background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 16px}
-h1,h2,h3,.logo{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-.01em;line-height:1.08}
-nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
-.logo{font-size:22px;text-decoration:none}
-.links{display:flex;gap:28px;align-items:center;font-size:15px}
-.links a{text-decoration:none}
-.links a:hover{text-decoration:underline;text-underline-offset:4px}
-.links .tel{font-weight:600;font-variant-numeric:tabular-nums}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;font:600 16px/1 'Work Sans',system-ui,sans-serif;text-decoration:none;border-radius:var(--r);transition:transform .15s,background .15s,box-shadow .15s,color .15s;cursor:pointer;border:0}
+h1,h2,h3,.logo{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;font:600 16px/1 'Work Sans',system-ui,sans-serif;text-decoration:none;border:0;border-radius:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s,color .15s}
 .btn.main{background:var(--acc);color:#fff}
 .btn.main:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(0,0,0,.15)}
 .btn.main:active{transform:none}
-.btn.line{border:1.5px solid currentColor;background:transparent;color:inherit}
+.btn.main[disabled]{opacity:.5;cursor:not-allowed;transform:none;box-shadow:none}
+.btn.line{border:1.5px solid currentColor;background:transparent}
 .btn.line:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.hero{min-height:calc(100dvh - 105px);display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:center;padding-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--soft);margin-bottom:20px;min-height:22px}
-.dot{width:9px;height:9px;border-radius:50%;background:#9aa1a8}
-.dot.open{background:#1f8a4c}
-h1{font-size:clamp(40px,5.2vw,74px);margin-bottom:24px;max-width:13ch}
+.btn.block{width:100%}
+.iconbtn{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;background:transparent;border:0;cursor:pointer}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:24px;height:76px}
+.logo{font-size:24px;text-decoration:none;white-space:nowrap}
+.shopmenu{position:relative}
+.shopbtn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 4px;background:none;border:0;cursor:pointer;font-weight:500;font-size:15px}
+.shopbtn svg{transition:transform .15s}
+.shopbtn[aria-expanded=true] svg{transform:rotate(180deg)}
+.dd{position:absolute;top:100%;left:-16px;min-width:240px;background:var(--card);border:1px solid var(--line);box-shadow:0 12px 32px rgba(0,0,0,.12);padding:8px 0;display:none}
+.dd.open{display:block}
+.dd button{display:flex;justify-content:space-between;width:100%;padding:12px 20px;background:none;border:0;text-align:left;cursor:pointer;font-size:15px}
+.dd button:hover,.dd button:focus-visible{background:var(--bg)}
+.dd span{color:var(--soft)}
+.search{position:relative;flex:1;max-width:460px}
+.search input{width:100%;height:48px;padding:0 16px 0 44px;border:1.5px solid var(--line);background:var(--card);font-size:16px;border-radius:0}
+.search input:focus{border-color:var(--ink);outline:none}
+.search>svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--soft);pointer-events:none}
+.sugg{position:absolute;top:calc(100% + 4px);left:0;right:0;background:var(--card);border:1px solid var(--line);box-shadow:0 12px 32px rgba(0,0,0,.12);list-style:none;display:none;max-height:420px;overflow:auto;z-index:40}
+.sugg.open{display:block}
+.sugg li{display:flex;align-items:center;gap:12px;padding:8px 12px;cursor:pointer}
+.sugg li[aria-selected=true],.sugg li:hover{background:var(--bg)}
+.sugg .th{width:44px;height:44px;flex:none;background:var(--line);overflow:hidden}
+.sugg .nm{flex:1;font-size:15px}
+.sugg .pr{font-weight:600;font-variant-numeric:tabular-nums}
+.sugg .empty{color:var(--soft);cursor:default}
+.sugg .all{justify-content:center;color:var(--acc);font-weight:600;font-size:15px;border-top:1px solid var(--line)}
+.right{display:flex;align-items:center;gap:8px;margin-left:auto}
+.tel{font-weight:600;font-size:15px;text-decoration:none;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cartbtn{position:relative}
+.count{position:absolute;top:4px;right:2px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:var(--acc);color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.count[hidden]{display:none}
+
+/* hero */
+.hero{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:center;min-height:calc(100dvh - 110px);padding:40px 0}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--soft);margin-bottom:20px}
+.dot{width:9px;height:9px;border-radius:50%;background:#9aa1a8}.dot.open{background:#1f8a4c}
+h1{font-size:clamp(44px,5.6vw,80px);margin-bottom:24px}
 .sub{font-size:19px;color:var(--soft);max-width:36ch;margin-bottom:32px}
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.rating{margin-top:24px;font-size:16px;color:var(--soft)}
-.rating b{color:var(--ink)}
-.ph{overflow:hidden;border-radius:var(--r);background:var(--line)}
+.rating{margin-top:24px;font-size:16px;color:var(--soft)}.rating b{color:var(--ink)}
+.ph{overflow:hidden;background:var(--line)}
 .ph img{transition:transform .5s ease}
-.ph:hover img{transform:scale(1.03)}
-.hero .ph{height:min(78dvh,720px)}
-section{padding:96px 0}
-h2{font-size:clamp(32px,3.6vw,48px);margin-bottom:16px}
-.intro{color:var(--soft);max-width:58ch;margin-bottom:40px}
-.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-bottom:96px}
-.gal .ph{aspect-ratio:1}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px}
-.tab{min-height:44px;padding:0 18px;border:1.5px solid var(--line);background:transparent;border-radius:999px;font:600 15px 'Work Sans',system-ui,sans-serif;color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
-.tab:hover{border-color:var(--ink)}
-.tab[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.cats{columns:2;column-gap:64px}
-.cat{break-inside:avoid;margin-bottom:40px}
-.cat[hidden]{display:none}
-.cat h3{font-size:24px;margin-bottom:8px}
-.menu{list-style:none}
-.menu li{display:grid;grid-template-columns:1fr auto auto;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
-.menu .d{color:var(--soft);font-size:15px;white-space:nowrap}
-.menu .p{font-weight:600;font-variant-numeric:tabular-nums;min-width:3.2ch;text-align:right}
-.menu.plain li{grid-template-columns:1fr}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none;counter-reset:s}
-.steps li{counter-increment:s;padding-top:20px;border-top:2px solid var(--ink)}
-.steps li::before{content:counter(s);display:block;font:500 40px/1 'Cormorant Garamond',Georgia,serif;color:var(--acc);margin-bottom:16px}
-.steps b{display:block;font-size:19px;margin-bottom:6px}
-.steps p{color:var(--soft)}
-.good{margin-top:48px;padding:24px 28px;background:color-mix(in srgb,var(--acc) 8%,var(--bg));border-left:3px solid var(--acc);border-radius:var(--r)}
-.good b{display:block;margin-bottom:8px}
-.good ul{padding-left:20px;color:var(--soft)}
-.good li+li{margin-top:4px}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
-details{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-size:18px;font-weight:600;position:relative}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:26px;font-weight:400;transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{padding:0 0 20px;color:var(--soft);max-width:56ch}
-.band{background:var(--brand);color:var(--on)}
-.band .intro{color:var(--on);opacity:.85}
-.band .btn.main{background:var(--on);color:var(--brand)}
-.band .btn.line:hover{background:var(--on);color:var(--brand);border-color:var(--on)}
-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-td{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.18)}
-td+td{text-align:right;opacity:.85}
-tr.today td{font-weight:600;opacity:1}
-.addr{font-size:20px;margin-bottom:24px}
-.acts{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
-.contact{list-style:none;opacity:.9}
-.contact li{padding:6px 0}
-.map{width:100%;aspect-ratio:16/10;border:0;border-radius:var(--r);background:rgba(255,255,255,.1);margin-top:32px;display:block}
-footer{padding:40px 0 48px;color:var(--soft);font-size:14px}
-footer p+p{margin-top:6px}
-.bar{display:none}
-@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-@media (max-width:960px){.links a:not(.tel){display:none}.cats{columns:1}}
-@media (max-width:860px){
- body{font-size:16px;padding-bottom:76px}
- .hero{grid-template-columns:1fr;gap:24px;min-height:auto;padding-top:4px}
- .hero .ph{order:-1;height:34dvh}
- .split{grid-template-columns:1fr;gap:40px}
- .steps{grid-template-columns:1fr;gap:28px}
- .gal{grid-template-columns:1fr 1fr;gap:12px;padding-bottom:64px}
- .gal .ph:nth-child(3){display:none}
- section{padding:64px 0}
- .links{display:none}
- .ctas .btn,.acts .btn{width:100%}
- .tabs{flex-wrap:nowrap;overflow-x:auto;margin:0 -24px 24px;padding:0 24px;scrollbar-width:none}
- .tab{flex:none}
- .bar{display:flex;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);z-index:10}
- .bar .btn{width:100%}
-}
+.hero .ph{height:min(74dvh,700px)}
 
+/* shop */
+section{padding:96px 0}
+h2{font-size:clamp(34px,3.8vw,52px);margin-bottom:12px}
+.intro{color:var(--soft);max-width:58ch;margin-bottom:32px}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:32px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;flex:1}
+.chip{min-height:44px;padding:0 18px;border:1.5px solid var(--line);background:transparent;border-radius:999px;font-weight:600;font-size:15px;cursor:pointer}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sel{display:flex;gap:12px}
+.sel label{position:absolute;left:-9999px}
+select{height:44px;padding:0 36px 0 14px;border:1.5px solid var(--line);background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231C1917' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 14px center;appearance:none;border-radius:0;font-size:15px;cursor:pointer}
+.result{font-size:15px;color:var(--soft);margin-bottom:16px;min-height:24px}
+.result button{background:none;border:0;color:var(--acc);font-weight:600;cursor:pointer;text-decoration:underline;font-size:15px;min-height:44px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.card{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.card:hover .ph img{transform:scale(1.03)}
+.card .ph{aspect-ratio:1;cursor:pointer}
+.card .bd{padding:16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card .ct{font-size:13px;color:var(--soft)}
+.card h3{font-size:24px;line-height:1.15;cursor:pointer}
+.card .pr{font-weight:600;font-variant-numeric:tabular-nums;margin-top:auto;padding-top:8px}
+.card .btn{margin:0 16px 16px}
+.none{padding:48px 0;text-align:center;color:var(--soft)}
+
+/* info */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.how div{border-top:2px solid var(--ink);padding-top:16px}
+.how h3{font-size:26px;margin-bottom:8px}
+.how p{color:var(--soft)}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.towns span{border:1px solid var(--line);padding:6px 14px;font-size:15px;background:var(--card)}
+.band{background:var(--brand);color:var(--on)}
+.band .intro{color:#dfe9e3}
 .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none}
-.quotes li{border:1px solid var(--line);padding:24px;background:#fff8}
-.quotes q{display:block;font-size:18px;line-height:1.5;quotes:"\201C" "\201D"}
-.quotes span{display:block;margin-top:12px;color:var(--soft);font-size:15px}
-@media(max-width:760px){.quotes{grid-template-columns:1fr;gap:12px}}
-.notice{margin-top:24px;color:var(--soft);font-size:14px;max-width:62ch}
-form.req{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;max-width:760px}
-form.req label{display:grid;gap:6px;font-size:15px;font-weight:600}
-form.req .full{grid-column:1/-1}
-form.req input,form.req textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--soft);background:#fff;color:var(--ink);border-radius:var(--r,0)}
-form.req textarea{min-height:110px}
-form.req button{grid-column:1/-1;justify-self:start}
-@media(max-width:760px){form.req{grid-template-columns:1fr}form.req button{justify-self:stretch}}
-</style></head><body>
-<div class="note">Preview made for Mrs. DeHaven&#x27;s Flower Shop. Not the official site yet.</div>
-<div class="wrap">
-<nav><a class="logo" href="#">Mrs. DeHaven&#x27;s Flower Shop</a><div class="links"><a href="#prices">Flowers and prices</a><a href="#book">How to order</a><a href="#faq">Questions</a><a href="#visit">Find us</a><a class="tel" href="tel:+19185830118">(918) 583-0118</a></div></nav>
-<header class="hero">
- <div class="txt">
-  <p class="status" id="status" aria-live="polite"></p>
-  <h1>Tulsa florist since 1905</h1>
-  <p class="sub">Bouquets, wedding and sympathy flowers. Order by noon for same-day delivery, Monday to Friday.</p>
-  <div class="ctas"><a class="btn main" href="https://www.mrsdehavens.com" target="_blank" rel="noopener">Order flowers</a><a class="btn line" href="tel:+19185830118">Call (918) 583-0118</a></div>
-  <p class="rating"><b>4.8 out of 5</b> from 108 reviews on <a href="https://www.google.com/maps/search/?api=1&query=Mrs.%20DeHaven%27s%20Flower%20Shop%2C%20106%20E%2015th%20St%2C%20Tulsa%2C%20OK%2074119" target="_blank" rel="noopener">Google</a></p>
+.quotes li{border-top:1px solid rgba(255,255,255,.35);padding-top:20px;font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;line-height:1.3}
+.quotes small{display:block;margin-top:12px;font:14px 'Work Sans',system-ui,sans-serif;color:#dfe9e3}
+.faq{max-width:760px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font-weight:600;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq p{color:var(--soft);padding-bottom:20px}
+.find{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.find ul{list-style:none}
+.find li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
+footer{border-top:1px solid var(--line);padding:32px 0 120px;font-size:14px;color:var(--soft)}
+
+/* overlays */
+.scrim{position:fixed;inset:0;background:rgba(28,25,23,.45);z-index:50;display:none}
+.scrim.open{display:block}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100vw);background:var(--bg);z-index:60;transform:translateX(100%);transition:transform .25s ease;display:flex;flex-direction:column}
+.drawer.open{transform:none}
+.dhead{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;border-bottom:1px solid var(--line)}
+.dhead h2{font-size:30px;margin:0}
+.dbody{flex:1;overflow:auto;padding:8px 24px}
+.dfoot{border-top:1px solid var(--line);padding:20px 24px;display:flex;flex-direction:column;gap:12px}
+.cl{display:grid;grid-template-columns:72px 1fr auto;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.cl .ph{width:72px;height:72px}
+.cl h3{font-size:20px;line-height:1.2}
+.cl .msg{font-size:14px;color:var(--soft);font-style:italic;margin-top:4px}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);margin-top:8px}
+.qty button{width:40px;height:40px;background:none;border:0;cursor:pointer;font-size:18px}
+.qty span{min-width:28px;text-align:center;font-variant-numeric:tabular-nums}
+.rm{background:none;border:0;color:var(--soft);text-decoration:underline;cursor:pointer;font-size:14px;min-height:44px}
+.lp{font-weight:600;font-variant-numeric:tabular-nums}
+.row{display:flex;justify-content:space-between;gap:16px}
+.row.tot{font-weight:600;font-size:19px}
+.small{font-size:14px;color:var(--soft)}
+
+.modal{position:fixed;inset:0;z-index:70;display:none;align-items:center;justify-content:center;padding:24px}
+.modal.open{display:flex}
+.mbox{background:var(--bg);width:min(920px,100%);max-height:calc(100dvh - 48px);overflow:auto;position:relative;display:grid;grid-template-columns:1fr 1fr}
+.mbox .ph{min-height:420px}
+.mbox .in{padding:40px 32px 32px;display:flex;flex-direction:column;gap:16px}
+.mbox h2{font-size:40px;margin:0}
+.close{position:absolute;top:8px;right:8px;z-index:2;background:var(--bg)}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:15px;font-weight:600}
+.field input,.field textarea,.field select{width:100%;min-height:48px;padding:12px 14px;border:1.5px solid var(--line);background:var(--card);font-size:16px;border-radius:0}
+.field textarea{min-height:96px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--ink);outline:none}
+.field .hint{font-size:14px;color:var(--soft)}
+.field.err input,.field.err select{border-color:var(--acc)}
+.field .em{font-size:14px;color:var(--acc);display:none}
+.field.err .em{display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+
+/* checkout */
+.co{position:fixed;inset:0;z-index:80;background:var(--bg);overflow:auto;display:none}
+.co.open{display:block}
+.cohead{display:flex;align-items:center;justify-content:space-between;height:72px;border-bottom:1px solid var(--line)}
+.steps{display:flex;gap:24px;list-style:none;font-size:15px;color:var(--soft)}
+.steps li[aria-current=step]{color:var(--ink);font-weight:600}
+.steps li.done{color:var(--brand)}
+.cogrid{display:grid;grid-template-columns:7fr 5fr;gap:64px;padding:48px 0 96px}
+.cogrid h2{font-size:40px;margin-bottom:24px}
+.form{display:flex;flex-direction:column;gap:20px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:12px;align-items:flex-start;border:1.5px solid var(--line);padding:14px 16px;background:var(--card);cursor:pointer}
+.opt:has(input:checked){border-color:var(--ink)}
+.field .opt input{width:20px;height:20px;min-height:0;padding:0;flex:none;margin-top:3px;accent-color:var(--acc)}
+.field .opt{font-weight:500;align-items:center}
+.sum{background:var(--card);border:1px solid var(--line);padding:24px;align-self:start;position:sticky;top:24px;display:flex;flex-direction:column;gap:12px}
+.sum h3{font-size:28px}
+.sum .it{display:flex;justify-content:space-between;gap:12px;font-size:15px}
+.demo{border:1.5px dashed var(--acc);padding:16px;background:#fff5f7}
+.demo b{color:var(--acc)}
+.review dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;font-size:16px}
+.review dt{color:var(--soft)}
+.done-box{max-width:640px;margin:0 auto;padding:96px 0;text-align:center;display:flex;flex-direction:column;gap:16px;align-items:center}
+.done-box h2{font-size:48px}
+.toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,120px);background:var(--ink);color:var(--bg);padding:14px 20px;z-index:90;transition:transform .25s;font-size:15px;display:flex;gap:16px;align-items:center}
+.toast.show{transform:translate(-50%,0)}
+.toast button{background:none;border:0;color:#fff;text-decoration:underline;font-weight:600;cursor:pointer;min-height:32px}
+.mbar{display:none}
+
+@media (max-width:1024px){.grid{grid-template-columns:repeat(3,1fr)}.search{max-width:none}.tel{display:none}}
+@media (max-width:860px){
+ .bar{flex-wrap:wrap;height:auto;padding:12px 0;gap:8px 16px}
+ .search{order:3;flex-basis:100%}
+ .hero{grid-template-columns:1fr;min-height:0;gap:32px}
+ .hero .ph{height:56vw;order:-1}
+ .grid{grid-template-columns:repeat(2,1fr);gap:12px}
+ .how,.quotes,.find{grid-template-columns:1fr;gap:32px}
+ .mbox{grid-template-columns:1fr}.mbox .ph{min-height:0;aspect-ratio:4/3}
+ .cogrid{grid-template-columns:1fr;gap:40px}.sum{position:static}
+ .steps{gap:12px;font-size:14px}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--bg);border-top:1px solid var(--line);padding:10px 16px;gap:10px}
+ .mbar .btn{flex:1}
+ section{padding:72px 0}
+}
+@media (max-width:480px){
+ .wrap{padding:0 16px}
+ .logo{font-size:21px}
+ .card h3{font-size:20px}.card .bd{padding:12px}.card .btn{margin:0 12px 12px;padding:0 8px;font-size:15px}
+ .two{grid-template-columns:1fr}
+ .ctas .btn{width:100%}
+ .tools{flex-direction:column;align-items:stretch}.sel{width:100%}.sel select{flex:1;min-width:0}
+ .steps li:not([aria-current=step]){display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head>
+<body>
+<div class="note">Preview made for Mrs. DeHaven's Flower Shop. Not the official site yet.</div>
+
+<header><div class="wrap bar">
+ <a class="logo" href="#top">Mrs. DeHaven's</a>
+ <div class="shopmenu">
+  <button class="shopbtn" id="shopBtn" aria-expanded="false" aria-controls="shopDD">Shop flowers <svg width="12" height="8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  <div class="dd" id="shopDD" role="menu"></div>
  </div>
- <div class="ph"><img src="https://images.unsplash.com/photo-1589244159943-460088ed5c92?auto=format&fit=crop&q=70&w=1400" alt="" width="1400" height="1100" fetchpriority="high"></div>
-</header>
-<div class="gal"><div class="ph"><img src="https://images.unsplash.com/photo-1639696194673-67b86204b885?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1589243853654-393fcf7c870b?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div><div class="ph"><img src="https://images.unsplash.com/photo-1619707046314-e76ae25d5ab3?auto=format&fit=crop&q=70&w=800" alt="" loading="lazy" width="800" height="800"></div></div>
+ <div class="search" role="search">
+  <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2"/></svg>
+  <input id="q" type="search" placeholder="Search roses, orchids, sympathy..." autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list" aria-label="Search flowers">
+  <ul class="sugg" id="sugg" role="listbox"></ul>
+ </div>
+ <div class="right">
+  <a class="tel" href="tel:+19185830118">(918) 583-0118</a>
+  <button class="iconbtn cartbtn" id="cartBtn" aria-label="Open cart"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.5 12h-11z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 7V5a3 3 0 016 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="count" id="count" hidden>0</span></button>
+ </div>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+ <div>
+  <div class="status"><span class="dot" id="dot"></span><span id="st">Monday to Friday, 8:30am to 4:30pm</span></div>
+  <h1>Tulsa florist since 1905</h1>
+  <p class="sub">Bouquets, roses, plants and sympathy flowers. Order by noon for same-day delivery, Monday to Friday.</p>
+  <div class="ctas"><a class="btn main" href="#shop">Shop flowers</a><a class="btn line" href="tel:+19185830118">Call (918) 583-0118</a></div>
+  <p class="rating"><b>4.8 out of 5</b> from 108 reviews on Google</p>
+ </div>
+ <div class="ph"><img src="https://images.unsplash.com/photo-1639696194673-67b86204b885?w=1400&q=72&auto=format&fit=crop" alt="Flower shop full of fresh flowers" fetchpriority="high"></div>
 </div>
-<section id="prices"><div class="wrap"><h2>Flowers and prices</h2><p class="intro">Everyday bouquets start at $65. A delivery fee is added at checkout, based on the address.</p><div class="tabs" role="group" aria-label="Filter by category"><button class="tab" data-cat="all" aria-pressed="true">All</button><button class="tab" data-cat="Bouquets" aria-pressed="false">Bouquets</button><button class="tab" data-cat="Signature collection" aria-pressed="false">Signature collection</button><button class="tab" data-cat="Plants and sympathy" aria-pressed="false">Plants and sympathy</button></div><div class="cats"><div class="cat" data-cat="Bouquets"><h3>Bouquets</h3><ul class="menu"><li><span>Floral Notes</span><span class="d"></span><span class="p">$65</span></li><li><span>Designer&#x27;s Choice</span><span class="d"></span><span class="p">$75</span></li><li><span>Garden Bouquet</span><span class="d"></span><span class="p">$75</span></li><li><span>Roses and Hydrangeas</span><span class="d"></span><span class="p">$75</span></li><li><span>One dozen roses, traditional</span><span class="d"></span><span class="p">$135</span></li></ul></div><div class="cat" data-cat="Signature collection"><h3>Signature collection</h3><ul class="menu"><li><span>Ms. Gwenn</span><span class="d"></span><span class="p">$200</span></li><li><span>Mrs. Trula</span><span class="d"></span><span class="p">$300</span></li><li><span>Mrs. Josephine</span><span class="d"></span><span class="p">$400</span></li></ul></div><div class="cat" data-cat="Plants and sympathy"><h3>Plants and sympathy</h3><ul class="menu"><li><span>Phalaenopsis orchid plant</span><span class="d"></span><span class="p">$75</span></li><li><span>Modern sympathy vase arrangement</span><span class="d"></span><span class="p">$100</span></li><li><span>Peace and Prayers</span><span class="d"></span><span class="p">$125</span></li></ul></div></div></div></section>
-<section id="reviews" style="padding-top:0"><div class="wrap"><h2>What customers say on Google</h2><p class="intro">4.8 out of 5 from 108 Google reviews. A few of them:</p><ul class="quotes"><li><q>within hours they made the bouquet of my dreams.</q><span>Google review</span></li><li><q>She took my inspiration photos and made something even more beautiful.</q><span>Google review</span></li><li><q>The flowers were absolutely beautiful and my wife was the happiest person</q><span>Google review</span></li></ul></div></section>
-<section id="book" style="padding-top:0"><div class="wrap"><h2>How to order</h2><p class="intro">Three steps, start to finish.</p>
-<ol class="steps"><li><b>Choose or call</b><p>Pick a design online, or call and describe what you want.</p></li><li><b>Order by noon</b><p>Orders in before noon can go out the same day.</p></li><li><b>We deliver</b><p>Across Tulsa, Bixby, Broken Arrow, Jenks, Owasso, Sand Springs and Sapulpa.</p></li></ol><div class="good"><b>Good to know</b><ul><li>Started by Josephine DeHaven in 1905.</li><li>Delivers to Tulsa hospitals and funeral homes.</li><li>Closed Saturday and Sunday.</li></ul></div></div></section>
-<section id="faq" style="padding-top:0"><div class="wrap split"><div><h2>Questions</h2><p class="intro">Quick answers to common questions.</p></div><div><details><summary>Can I get flowers delivered today?</summary><p>Yes, if you order before noon on a weekday. Later orders go out the next business day.</p></details><details><summary>Where do you deliver?</summary><p>Tulsa, Bixby, Broken Arrow, Jenks, Owasso, Sand Springs and Sapulpa, including hospitals and funeral homes.</p></details><details><summary>Do you do wedding flowers?</summary><p>Yes: bridal bouquets, corsages, boutonnieres and centerpieces.</p></details><details><summary>What does delivery cost?</summary><p>It depends on the address and shows at checkout.</p></details></div></div></section>
-<section class="band" id="visit"><div class="wrap split">
- <div><h2>Opening hours and address</h2><p class="addr">106 E 15th St, Tulsa, OK 74119</p>
-  <div class="acts"><a class="btn main" href="https://www.mrsdehavens.com" target="_blank" rel="noopener">Order flowers</a><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Mrs.%20DeHaven%27s%20Flower%20Shop%2C%20106%20E%2015th%20St%2C%20Tulsa%2C%20OK%2074119" target="_blank" rel="noopener">Get directions</a></div><ul class="contact"><li>Phone: <a href="tel:+19185830118">(918) 583-0118</a></li><li>Email: <a href="mailto:info@mrsdehavens.com">info@mrsdehavens.com</a></li></ul></div>
- <div><table><tr data-day="0"><td>Monday</td><td>8:30am to 4:30pm</td></tr><tr data-day="1"><td>Tuesday</td><td>8:30am to 4:30pm</td></tr><tr data-day="2"><td>Wednesday</td><td>8:30am to 4:30pm</td></tr><tr data-day="3"><td>Thursday</td><td>8:30am to 4:30pm</td></tr><tr data-day="4"><td>Friday</td><td>8:30am to 4:30pm</td></tr><tr data-day="5"><td>Saturday</td><td>Closed</td></tr><tr data-day="6"><td>Sunday</td><td>Closed</td></tr></table><iframe class="map" title="Map of Mrs. DeHaven&#x27;s Flower Shop" src="https://maps.google.com/maps?q=Mrs.%20DeHaven%27s%20Flower%20Shop%2C%20106%20E%2015th%20St%2C%20Tulsa%2C%20OK%2074119&output=embed" loading="lazy"></iframe></div>
+
+<section id="shop"><div class="wrap">
+ <h2>Flowers and prices</h2>
+ <p class="intro">Everyday bouquets start at $65. Delivery is priced by address and added at checkout.</p>
+ <div class="tools">
+  <div class="chips" id="chips" aria-label="Filter by category"></div>
+  <div class="sel">
+   <label for="price">Price</label><select id="price"><option value="all">Any price</option><option value="0-75">Under $80</option><option value="76-150">$80 to $150</option><option value="151-9999">Over $150</option></select>
+   <label for="sort">Sort</label><select id="sort"><option value="feat">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="az">Name: A to Z</option></select>
+  </div>
+ </div>
+ <p class="result" id="result" aria-live="polite"></p>
+ <div class="grid" id="grid"></div>
 </div></section>
-<div class="wrap"><footer>
- <p>Mrs. DeHaven&#x27;s Flower Shop, 106 E 15th St, Tulsa, OK 74119. <a href="tel:+19185830118">(918) 583-0118</a></p>
- <p>Photos: stand-in images from Unsplash, to be replaced with the business's own.</p>
-</footer></div>
-<div class="bar"><a class="btn main" href="https://www.mrsdehavens.com" target="_blank" rel="noopener">Order flowers</a></div>
-<script>document.querySelectorAll("form.req").forEach(function(f){f.addEventListener("submit",function(ev){ev.preventDefault();var b=[];f.querySelectorAll("input,textarea").forEach(function(i){if(i.value)b.push(i.name+": "+i.value)});location.href="mailto:"+f.dataset.to+"?subject="+encodeURIComponent(f.dataset.subject)+"&body="+encodeURIComponent(b.join("\n"))})});</script>
+
+<section id="how" style="padding-top:0"><div class="wrap">
+ <h2>Delivery around Tulsa</h2>
+ <p class="intro">Order before noon on a weekday and it can go out the same day. Later orders go out the next business day.</p>
+ <div class="how">
+  <div><h3>Pick your flowers</h3><p>Choose a design online, or call and describe what you want.</p></div>
+  <div><h3>Order by noon</h3><p>Weekday orders placed before noon can be delivered the same day.</p></div>
+  <div><h3>We deliver</h3><p>Homes, offices, Tulsa hospitals and funeral homes.</p></div>
+ </div>
+ <div class="towns"><span>Tulsa</span><span>Bixby</span><span>Broken Arrow</span><span>Jenks</span><span>Owasso</span><span>Sand Springs</span><span>Sapulpa</span></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>What customers say on Google</h2>
+ <p class="intro">Started by Josephine DeHaven in 1905, and still a family-owned shop on East 15th Street.</p>
+ <ul class="quotes">
+  <li>"within hours they made the bouquet of my dreams."<small>Google review</small></li>
+  <li>"She took my inspiration photos and made something even more beautiful."<small>Google review</small></li>
+  <li>"The flowers were absolutely beautiful and my wife was the happiest person"<small>Google review</small></li>
+ </ul>
+</div></section>
+
+<section id="faq"><div class="wrap">
+ <h2>Questions</h2>
+ <div class="faq">
+  <details><summary>Can I get flowers delivered today?</summary><p>Yes, if you order before noon on a weekday. Orders after noon go out the next business day.</p></details>
+  <details><summary>Where do you deliver?</summary><p>Tulsa, Bixby, Broken Arrow, Jenks, Owasso, Sand Springs and Sapulpa, including hospitals and funeral homes.</p></details>
+  <details><summary>Do you do wedding flowers?</summary><p>Yes: bridal bouquets, corsages, boutonnieres and centerpieces. Call to talk it through.</p></details>
+  <details><summary>What does delivery cost?</summary><p>It depends on the address and is added at checkout.</p></details>
+ </div>
+</div></section>
+
+<section id="find" style="padding-top:0"><div class="wrap find">
+ <div><h2>Visit the shop</h2><p class="intro">106 E 15th St, Tulsa, OK 74119</p>
+  <div class="ctas"><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Mrs.+DeHaven%27s+Flower+Shop+106+E+15th+St+Tulsa">Get directions</a></div></div>
+ <ul>
+  <li><span>Monday to Friday</span><span>8:30am to 4:30pm</span></li>
+  <li><span>Saturday and Sunday</span><span>Closed</span></li>
+  <li><span>Phone</span><a href="tel:+19185830118">(918) 583-0118</a></li>
+  <li><span>Email</span><a href="mailto:info@mrsdehavens.com">info@mrsdehavens.com</a></li>
+ </ul>
+</div></section>
+</main>
+
+<footer><div class="wrap">Mrs. DeHaven's Flower Shop, 106 E 15th St, Tulsa, OK 74119. Photos are stand-ins from Unsplash.</div></footer>
+
+<div class="mbar"><a class="btn line" href="tel:+19185830118">Call</a><button class="btn main" id="mCart">Cart (<span id="mCount">0</span>)</button></div>
+
+<div class="scrim" id="scrim"></div>
+
+<aside class="drawer" id="drawer" aria-label="Cart" aria-hidden="true">
+ <div class="dhead"><h2>Your cart</h2><button class="iconbtn" data-close aria-label="Close cart"><svg width="20" height="20" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17" stroke="currentColor" stroke-width="1.8"/></svg></button></div>
+ <div class="dbody" id="lines"></div>
+ <div class="dfoot" id="dfoot"></div>
+</aside>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mName">
+ <div class="mbox">
+  <button class="iconbtn close" data-close aria-label="Close"><svg width="20" height="20" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17" stroke="currentColor" stroke-width="1.8"/></svg></button>
+  <div class="ph"><img id="mImg" alt=""></div>
+  <div class="in">
+   <span class="small" id="mCat"></span>
+   <h2 id="mName"></h2>
+   <p class="lp" id="mPrice" style="font-size:22px"></p>
+   <div class="field"><label for="mMsg">Card message (optional)</label><textarea id="mMsg" maxlength="200" placeholder="Happy birthday, Mom. Love, Sam"></textarea><span class="hint">Up to 200 characters, written on a card with the flowers.</span></div>
+   <div class="row" style="align-items:center"><span style="font-weight:600">Quantity</span><div class="qty"><button id="mMinus" aria-label="Less">&minus;</button><span id="mQty">1</span><button id="mPlus" aria-label="More">+</button></div></div>
+   <button class="btn main block" id="mAdd">Add to cart</button>
+  </div>
+ </div>
+</div>
+
+<div class="co" id="co" role="dialog" aria-modal="true" aria-label="Checkout">
+ <div class="wrap cohead">
+  <span class="logo">Mrs. DeHaven's</span>
+  <ol class="steps" id="steps"><li>1. Delivery</li><li>2. Your details</li><li>3. Review and pay</li></ol>
+  <button class="iconbtn" id="coClose" aria-label="Back to shop"><svg width="20" height="20" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17" stroke="currentColor" stroke-width="1.8"/></svg></button>
+ </div>
+ <div class="wrap" id="coBody"></div>
+</div>
+
+<div class="toast" id="toast" role="status"><span id="toastTxt"></span><button id="toastView">View cart</button></div>
+
 <script>
 (function(){
- var H=[["08:30", "16:30"], ["08:30", "16:30"], ["08:30", "16:30"], ["08:30", "16:30"], ["08:30", "16:30"], null, null],TZ='America/Chicago';
- function nowLondon(){var f=new Intl.DateTimeFormat('en-GB',{timeZone:TZ,weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());var o={};f.forEach(function(p){o[p.type]=p.value});return{d:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(o.weekday),m:(+o.hour%24)*60+(+o.minute)}}
- function mins(t){var a=t.split(':');return a[0]*60+(+a[1])}
- function f12(t){var a=t.split(':'),h=+a[0],m=+a[1],ap=h<12?'am':'pm';h=h%12||12;return h+(m?':'+(m<10?'0':'')+m:'')+ap}
- var names=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
- try{
-  var n=nowLondon(),el=document.getElementById('status');
-  var rows=document.querySelectorAll('[data-day]');if(rows[n.d])rows[n.d].classList.add('today');
-  if(!H||!el)return;
-  var t=H[n.d],txt,open=false;
-  if(t&&n.m>=mins(t[0])&&n.m<mins(t[1])){open=true;txt='Open now, closes at '+f12(t[1])}
-  else{for(var i=0;i<8;i++){var d=(n.d+i)%7,h=H[d];if(!h)continue;if(i===0&&n.m<mins(h[0])){txt='Closed now, opens today at '+f12(h[0]);break}if(i>0){txt='Closed now, opens '+(i===1?'tomorrow':names[d])+' at '+f12(h[0]);break}}}
-  el.innerHTML='<span class="dot'+(open?' open':'')+'"></span>'+txt;
- }catch(x){}
- var tabs=document.querySelectorAll('.tab');
- tabs.forEach(function(b){b.addEventListener('click',function(){var c=b.getAttribute('data-cat');tabs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});document.querySelectorAll('.cat').forEach(function(s){s.hidden=!(c==='all'||s.getAttribute('data-cat')===c)})})});
+var IMG=function(id,w){return "https://images.unsplash.com/photo-"+id+"?w="+(w||700)+"&q=70&auto=format&fit=crop"};
+var P=[
+ {id:"designers-choice",n:"Designer's Choice",c:"Bouquets",p:75,img:"1589244159943-460088ed5c92",k:"florist pick mixed seasonal"},
+ {id:"floral-notes",n:"Floral Notes",c:"Bouquets",p:65,img:"1706796204047-42799881e989",k:"mixed pink"},
+ {id:"garden-bouquet",n:"Garden Bouquet",c:"Bouquets",p:75,img:"1589243853654-393fcf7c870b",k:"mixed garden"},
+ {id:"classic-elegance",n:"Classic Elegance",c:"Bouquets",p:75,img:"1619707046314-e76ae25d5ab3",k:"white elegant"},
+ {id:"flower-purse",n:"Flower Purse",c:"Bouquets",p:75,img:"1706796204047-42799881e989",k:"purse gift"},
+ {id:"how-mad-is-she",n:"How mad is she???",c:"Bouquets",p:135,img:"1589243853654-393fcf7c870b",k:"apology sorry"},
+ {id:"roses-hydrangeas",n:"Roses and Hydrangeas",c:"Roses",p:75,img:"1589244159943-460088ed5c92",k:"rose hydrangea"},
+ {id:"dozen-roses",n:"One Dozen Roses, Traditional",c:"Roses",p:135,img:"1589243853654-393fcf7c870b",k:"12 red roses anniversary valentine love"},
+ {id:"ms-gwenn",n:"Ms. Gwenn",c:"Signature collection",p:200,img:"1639696194673-67b86204b885",k:"signature large"},
+ {id:"mrs-trula",n:"Mrs. Trula",c:"Signature collection",p:300,img:"1619707046314-e76ae25d5ab3",k:"signature large"},
+ {id:"mrs-josephine",n:"Mrs. Josephine",c:"Signature collection",p:400,img:"1639696194673-67b86204b885",k:"signature largest"},
+ {id:"orchid",n:"Phalaenopsis Orchid Plant",c:"Plants",p:75,img:"1619707046314-e76ae25d5ab3",k:"orchid plant"},
+ {id:"orchid-collection",n:"DeHaven's Collection Orchid Plants",c:"Plants",p:150,img:"1619707046314-e76ae25d5ab3",k:"orchids plants"},
+ {id:"sympathy-vase",n:"Modern Sympathy Vase Arrangement",c:"Sympathy",p:100,img:"1619707046314-e76ae25d5ab3",k:"funeral condolence memorial"},
+ {id:"peace-prayers",n:"Peace and Prayers",c:"Sympathy",p:125,img:"1639696194673-67b86204b885",k:"funeral condolence memorial"},
+ {id:"cookie-bouquet",n:"Cookie Bouquet",c:"Gifts",p:27.5,img:"1733501113329-6cf4665d6b9a",k:"cookies treat"}
+];
+var CATS=["All","Bouquets","Roses","Signature collection","Plants","Sympathy","Gifts"];
+var TOWNS=["Tulsa","Bixby","Broken Arrow","Jenks","Owasso","Sand Springs","Sapulpa"];
+var $=function(s){return document.querySelector(s)};
+var money=function(v){return "$"+v.toLocaleString("en-US",{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2})};
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+var byId=function(id){for(var i=0;i<P.length;i++)if(P[i].id===id)return P[i]};
+
+/* state */
+var cart=[];try{cart=JSON.parse(localStorage.getItem("dh_cart")||"[]")}catch(e){cart=[]}
+cart=cart.filter(function(l){return byId(l.id)});
+var save=function(){try{localStorage.setItem("dh_cart",JSON.stringify(cart))}catch(e){}};
+var state={cat:"All",q:"",price:"all",sort:"feat"};
+
+/* Tulsa time + open status */
+function tulsaNow(){var s=new Date().toLocaleString("en-US",{timeZone:"America/Chicago"});return new Date(s)}
+(function(){var n=tulsaNow(),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),open=d>=1&&d<=5&&m>=510&&m<990;
+ $("#dot").className="dot"+(open?" open":"");$("#st").textContent=open?"Open now until 4:30pm":"Closed now. Open Monday to Friday, 8:30am to 4:30pm"})();
+
+/* shop dropdown + chips */
+$("#shopDD").innerHTML=CATS.map(function(c){var n=c==="All"?P.length:P.filter(function(p){return p.c===c}).length;return '<button role="menuitem" data-cat="'+c+'">'+(c==="All"?"All flowers":c)+' <span>'+n+'</span></button>'}).join("");
+$("#chips").innerHTML=CATS.map(function(c){return '<button class="chip" data-cat="'+c+'" aria-pressed="'+(c==="All")+'">'+c+'</button>'}).join("");
+function setCat(c){state.cat=c;state.q="";$("#q").value="";render();document.querySelectorAll(".chip").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.cat===c)})}
+$("#shopBtn").addEventListener("click",function(e){e.stopPropagation();var o=$("#shopDD").classList.toggle("open");this.setAttribute("aria-expanded",o)});
+$("#shopDD").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;setCat(b.dataset.cat);closeDD();$("#shop").scrollIntoView()});
+function closeDD(){$("#shopDD").classList.remove("open");$("#shopBtn").setAttribute("aria-expanded","false")}
+$("#chips").addEventListener("click",function(e){var b=e.target.closest(".chip");if(b)setCat(b.dataset.cat)});
+$("#price").addEventListener("change",function(){state.price=this.value;render()});
+$("#sort").addEventListener("change",function(){state.sort=this.value;render()});
+
+/* search */
+function match(p,q){q=q.toLowerCase().trim();if(!q)return true;var h=(p.n+" "+p.c+" "+p.k).toLowerCase();return q.split(/\s+/).every(function(w){return h.indexOf(w.replace(/s$/,""))>-1})}
+function list(){var r=P.filter(function(p){
+  if(state.cat!=="All"&&p.c!==state.cat)return false;
+  if(!match(p,state.q))return false;
+  if(state.price!=="all"){var a=state.price.split("-");if(p.p<+a[0]||p.p>+a[1])return false}
+  return true});
+ if(state.sort==="low")r.sort(function(a,b){return a.p-b.p});
+ if(state.sort==="high")r.sort(function(a,b){return b.p-a.p});
+ if(state.sort==="az")r.sort(function(a,b){return a.n.localeCompare(b.n)});
+ return r}
+function render(){var r=list();
+ $("#grid").innerHTML=r.length?r.map(function(p){return '<article class="card"><div class="ph" data-open="'+p.id+'"><img loading="lazy" src="'+IMG(p.img)+'" alt="'+esc(p.n)+'"></div><div class="bd"><span class="ct">'+p.c+'</span><h3 data-open="'+p.id+'">'+esc(p.n)+'</h3><span class="pr">'+money(p.p)+'</span></div><button class="btn main" data-add="'+p.id+'">Add to cart</button></article>'}).join(""):'<p class="none" style="grid-column:1/-1">No flowers match that. Try another word, or call (918) 583-0118 and we can make it for you.</p>';
+ var bits=[];if(state.q)bits.push('for "'+esc(state.q)+'"');if(state.cat!=="All")bits.push("in "+state.cat);
+ $("#result").innerHTML=r.length+" design"+(r.length===1?"":"s")+(bits.length?" "+bits.join(" "):"")+((state.q||state.cat!=="All"||state.price!=="all")?' <button id="clr">Clear filters</button>':"");
+ var c=$("#clr");if(c)c.onclick=function(){state={cat:"All",q:"",price:"all",sort:state.sort};$("#q").value="";$("#price").value="all";setCat("All")}}
+var q=$("#q"),sg=$("#sugg"),sel=-1;
+function suggest(){var v=q.value.trim();sel=-1;if(!v){sg.classList.remove("open");q.setAttribute("aria-expanded","false");return}
+ var r=P.filter(function(p){return match(p,v)}).slice(0,6);
+ sg.innerHTML=(r.length?r.map(function(p,i){return '<li role="option" id="s'+i+'" data-id="'+p.id+'"><span class="th"><img src="'+IMG(p.img,120)+'" alt=""></span><span class="nm">'+esc(p.n)+'<br><span class="small">'+p.c+'</span></span><span class="pr">'+money(p.p)+'</span></li>'}).join("")+'<li class="all" data-all="1">See all results for "'+esc(v)+'"</li>':'<li class="empty">No matches. Try "roses", "orchid" or "sympathy".</li>');
+ sg.classList.add("open");q.setAttribute("aria-expanded","true")}
+function runSearch(){state.q=q.value.trim();state.cat="All";document.querySelectorAll(".chip").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.cat==="All")});render();sg.classList.remove("open");q.setAttribute("aria-expanded","false");$("#shop").scrollIntoView()}
+q.addEventListener("input",suggest);q.addEventListener("focus",suggest);
+q.addEventListener("keydown",function(e){var it=sg.querySelectorAll("li[role=option]");
+ if(e.key==="ArrowDown"||e.key==="ArrowUp"){if(!it.length)return;e.preventDefault();sel=(sel+(e.key==="ArrowDown"?1:-1)+it.length)%it.length;it.forEach(function(l,i){l.setAttribute("aria-selected",i===sel)});q.setAttribute("aria-activedescendant","s"+sel)}
+ else if(e.key==="Enter"){e.preventDefault();if(sel>-1&&it[sel]){sg.classList.remove("open");openModal(it[sel].dataset.id)}else runSearch()}
+ else if(e.key==="Escape"){sg.classList.remove("open")}});
+sg.addEventListener("mousedown",function(e){var li=e.target.closest("li");if(!li)return;e.preventDefault();if(li.dataset.all)runSearch();else if(li.dataset.id){sg.classList.remove("open");openModal(li.dataset.id)}});
+document.addEventListener("click",function(e){if(!e.target.closest(".search"))sg.classList.remove("open");if(!e.target.closest(".shopmenu"))closeDD()});
+
+/* overlays */
+var lastFocus=null;
+function lock(on){document.body.classList.toggle("lock",on)}
+function closeAll(){$("#modal").classList.remove("open");$("#drawer").classList.remove("open");$("#drawer").setAttribute("aria-hidden","true");$("#scrim").classList.remove("open");lock(false);if(lastFocus)lastFocus.focus()}
+$("#scrim").addEventListener("click",closeAll);
+document.querySelectorAll("[data-close]").forEach(function(b){b.addEventListener("click",closeAll)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!$("#co").classList.contains("open"))closeAll()});
+
+/* product modal */
+var cur=null,mq=1;
+function openModal(id){var p=byId(id);if(!p)return;cur=p;mq=1;lastFocus=document.activeElement;
+ $("#mImg").src=IMG(p.img,1000);$("#mImg").alt=p.n;$("#mCat").textContent=p.c;$("#mName").textContent=p.n;$("#mPrice").textContent=money(p.p);$("#mQty").textContent=1;$("#mMsg").value="";
+ $("#modal").classList.add("open");$("#scrim").classList.add("open");lock(true);$("#mAdd").focus()}
+$("#mMinus").onclick=function(){mq=Math.max(1,mq-1);$("#mQty").textContent=mq};
+$("#mPlus").onclick=function(){mq=Math.min(20,mq+1);$("#mQty").textContent=mq};
+$("#mAdd").onclick=function(){add(cur.id,mq,$("#mMsg").value.trim());closeAll()};
+$("#grid").addEventListener("click",function(e){var a=e.target.closest("[data-add]"),o=e.target.closest("[data-open]");if(a)add(a.dataset.add,1,"");else if(o)openModal(o.dataset.open)});
+
+/* cart */
+function add(id,n,msg){var l=cart.filter(function(x){return x.id===id&&x.msg===msg})[0];if(l)l.q=Math.min(20,l.q+n);else cart.push({id:id,q:n,msg:msg});save();drawCart();toast(byId(id).n+" added to cart")}
+var tt;function toast(t){$("#toastTxt").textContent=t;$("#toast").classList.add("show");clearTimeout(tt);tt=setTimeout(function(){$("#toast").classList.remove("show")},3200)}
+$("#toastView").onclick=function(){$("#toast").classList.remove("show");openCart()};
+function sub(){return cart.reduce(function(s,l){return s+byId(l.id).p*l.q},0)}
+function items(){return cart.reduce(function(s,l){return s+l.q},0)}
+function drawCart(){var n=items();$("#count").textContent=n;$("#count").hidden=!n;$("#mCount").textContent=n;
+ $("#lines").innerHTML=cart.length?cart.map(function(l,i){var p=byId(l.id);return '<div class="cl"><div class="ph"><img src="'+IMG(p.img,200)+'" alt=""></div><div><h3>'+esc(p.n)+'</h3>'+(l.msg?'<p class="msg">"'+esc(l.msg)+'"</p>':'')+'<div class="qty"><button data-dec="'+i+'" aria-label="Less">&minus;</button><span>'+l.q+'</span><button data-inc="'+i+'" aria-label="More">+</button></div><br><button class="rm" data-rm="'+i+'">Remove</button></div><span class="lp">'+money(p.p*l.q)+'</span></div>'}).join(""):'<div class="none">Your cart is empty.<br><br><button class="btn line" data-close-cart>Shop flowers</button></div>';
+ $("#dfoot").innerHTML=cart.length?'<div class="row tot"><span>Subtotal</span><span>'+money(sub())+'</span></div><p class="small">Delivery is priced by address and added before you pay.</p><button class="btn main block" id="toCo">Checkout</button>':"";
+ var t=$("#toCo");if(t)t.onclick=startCheckout;var cc=document.querySelector("[data-close-cart]");if(cc)cc.onclick=function(){closeAll();$("#shop").scrollIntoView()}}
+$("#lines").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+ if(b.dataset.inc)cart[+b.dataset.inc].q=Math.min(20,cart[+b.dataset.inc].q+1);
+ else if(b.dataset.dec){var l=cart[+b.dataset.dec];l.q--;if(l.q<1)cart.splice(+b.dataset.dec,1)}
+ else if(b.dataset.rm)cart.splice(+b.dataset.rm,1);else return;save();drawCart()});
+function openCart(){$("#toast").classList.remove("show");lastFocus=document.activeElement;$("#drawer").classList.add("open");$("#drawer").setAttribute("aria-hidden","false");$("#scrim").classList.add("open");lock(true);$("#drawer [data-close]").focus()}
+$("#cartBtn").onclick=openCart;$("#mCart").onclick=openCart;
+
+/* checkout */
+var co={step:1,d:{}};
+function dateOpts(){var n=tulsaNow(),out=[],d=new Date(n);var before=n.getHours()<12&&n.getDay()>=1&&n.getDay()<=5;
+ if(!before)d.setDate(d.getDate()+1);
+ while(out.length<10){var w=d.getDay();if(w>=1&&w<=5){var iso=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");var same=d.toDateString()===n.toDateString();out.push({v:iso,t:(same?"Today, ":"")+d.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"})})}d.setDate(d.getDate()+1)}
+ return out}
+function stepsUI(){document.querySelectorAll("#steps li").forEach(function(li,i){li.removeAttribute("aria-current");li.className=i+1<co.step?"done":"";if(i+1===co.step)li.setAttribute("aria-current","step")})}
+function f(id,label,type,val,extra){return '<div class="field" id="f-'+id+'"><label for="'+id+'">'+label+'</label><input id="'+id+'" type="'+type+'" value="'+esc(val||"")+'" '+(extra||"")+'><span class="em">'+(type==="email"?"Enter a valid email.":type==="tel"?"Enter a 10-digit phone number.":"This is required.")+'</span></div>'}
+function summary(){var s=sub();return '<aside class="sum"><h3>Order summary</h3>'+cart.map(function(l){var p=byId(l.id);return '<div class="it"><span>'+l.q+' &times; '+esc(p.n)+'</span><span>'+money(p.p*l.q)+'</span></div>'}).join("")+'<hr style="border:0;border-top:1px solid var(--line)"><div class="it"><span>Subtotal</span><span>'+money(s)+'</span></div><div class="it"><span>Delivery</span><span>'+(co.d.town?"Set by the shop for "+esc(co.d.town):"By address")+'</span></div><div class="row tot"><span>Total before delivery</span><span>'+money(s)+'</span></div><p class="small">Delivery is priced by address. The shop confirms it before your card is charged.</p></aside>'}
+function startCheckout(){if(!cart.length)return;closeAll();co.step=1;$("#co").classList.add("open");lock(true);drawCo()}
+$("#coClose").onclick=function(){$("#co").classList.remove("open");lock(false)};
+function drawCo(){stepsUI();var d=co.d,h="";
+ if(co.step===1){var opts=dateOpts();
+  h='<div class="cogrid"><div><h2>Where should we deliver?</h2><div class="form">'+
+  '<div class="two">'+f("rn","Recipient name","text",d.rn,'autocomplete="name"')+f("rp","Recipient phone","tel",d.rp,'autocomplete="tel" inputmode="tel"')+'</div>'+
+  f("ad","Street address","text",d.ad,'autocomplete="address-line1"')+
+  '<div class="two"><div class="field" id="f-town"><label for="town">Town</label><select id="town"><option value="">Choose a town</option>'+TOWNS.map(function(t){return '<option'+(d.town===t?" selected":"")+'>'+t+'</option>'}).join("")+'</select><span class="em">Choose a town we deliver to.</span></div>'+f("zip","ZIP code","text",d.zip,'inputmode="numeric" maxlength="5" autocomplete="postal-code"')+'</div>'+
+  '<div class="field"><label>Delivering to</label><div class="opts">'+["A home","A business","A hospital","A funeral home"].map(function(o,i){return '<label class="opt"><input type="radio" name="kind" value="'+o+'"'+((d.kind||"A home")===o?" checked":"")+'><span>'+o+'</span></label>'}).join("")+'</div></div>'+
+  '<div class="field" id="f-date"><label for="date">Delivery date</label><select id="date">'+opts.map(function(o){return '<option value="'+o.v+'"'+(d.date===o.v?" selected":"")+'>'+o.t+'</option>'}).join("")+'</select><span class="hint">We deliver Monday to Friday. Order before noon for same-day delivery.</span></div>'+
+  '<div class="field"><label for="ins">Delivery instructions (optional)</label><textarea id="ins" placeholder="Room number, gate code, leave with front desk">'+esc(d.ins||"")+'</textarea></div>'+
+  '<button class="btn main block" id="next">Continue to your details</button></div></div>'+summary()+'</div>'}
+ else if(co.step===2){
+  h='<div class="cogrid"><div><h2>Your details</h2><div class="form">'+f("sn","Your name","text",d.sn,'autocomplete="name"')+'<div class="two">'+f("se","Email","email",d.se,'autocomplete="email"')+f("sp","Phone","tel",d.sp,'autocomplete="tel" inputmode="tel"')+'</div><p class="small">We send your receipt here and call you only if there is a problem with the delivery.</p><div class="two"><button class="btn line" id="back">Back</button><button class="btn main" id="next">Review order</button></div></div></div>'+summary()+'</div>'}
+ else if(co.step===3){var dt=dateOpts().filter(function(o){return o.v===d.date})[0];
+  h='<div class="cogrid"><div class="review"><h2>Review and pay</h2><dl><dt>Recipient</dt><dd>'+esc(d.rn)+', '+esc(d.rp)+'</dd><dt>Address</dt><dd>'+esc(d.ad)+', '+esc(d.town)+', OK '+esc(d.zip)+'</dd><dt>Delivering to</dt><dd>'+esc(d.kind)+'</dd><dt>Date</dt><dd>'+(dt?dt.t:esc(d.date))+'</dd>'+(d.ins?'<dt>Instructions</dt><dd>'+esc(d.ins)+'</dd>':'')+'<dt>From</dt><dd>'+esc(d.sn)+', '+esc(d.se)+'</dd></dl>'+
+  '<div class="demo" style="margin:32px 0 20px"><b>Payment is a demo on this preview.</b><br>No card details are collected here. On the live site this step opens secure card payment (Stripe or the shop\'s own florist checkout), and the delivery fee is added for the address.</div>'+
+  '<div class="two"><button class="btn line" id="back">Back</button><button class="btn main" id="place">Place demo order</button></div></div>'+summary()+'</div>'}
+ else{var ref="DH-"+Math.floor(100000+Math.random()*900000);
+  h='<div class="done-box"><h2>Order received</h2><p>This was a demo order on the preview site, so no payment was taken and nothing was sent to the shop.</p><p class="small">Demo reference '+ref+'. On the live site, '+esc(co.d.se||"the customer")+' would get an email receipt and the shop would get the order.</p><button class="btn main" id="again">Back to the shop</button></div>'}
+ $("#coBody").innerHTML=h;window.scrollTo(0,0);$("#co").scrollTop=0;
+ var nx=$("#next"),bk=$("#back"),pl=$("#place"),ag=$("#again");
+ if(bk)bk.onclick=function(){collect();co.step--;drawCo()};
+ if(nx)nx.onclick=function(){collect();if(valid()){co.step++;drawCo()}};
+ if(pl)pl.onclick=function(){co.step=4;cart=[];save();drawCart();drawCo()};
+ if(ag)ag.onclick=function(){$("#co").classList.remove("open");lock(false);co={step:1,d:{}};$("#shop").scrollIntoView()};
+ var tw=$("#town");if(tw)tw.onchange=function(){collect();$(".sum").outerHTML=summary()};
+ var first=$("#coBody input,#coBody select");if(first&&co.step<3)first.focus()}
+function val(id){var e=$("#"+id);return e?e.value.trim():undefined}
+function collect(){var d=co.d;["rn","rp","ad","zip","sn","se","sp","ins"].forEach(function(k){var v=val(k);if(v!==undefined)d[k]=v});var t=$("#town");if(t)d.town=t.value;var dt=$("#date");if(dt)d.date=dt.value;var k=document.querySelector("input[name=kind]:checked");if(k)d.kind=k.value}
+function bad(id,cond){var el=$("#f-"+id);if(el)el.classList.toggle("err",cond);return cond}
+function digits(s){return (s||"").replace(/\D/g,"")}
+function valid(){var d=co.d,e=0;
+ if(co.step===1){e+=bad("rn",!d.rn);e+=bad("rp",digits(d.rp).length<10);e+=bad("ad",!d.ad);e+=bad("town",!d.town);e+=bad("zip",!/^7\d{4}$/.test(d.zip||""))}
+ if(co.step===2){e+=bad("sn",!d.sn);e+=bad("se",!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.se||""));e+=bad("sp",digits(d.sp).length<10)}
+ if(e){var f=document.querySelector(".field.err input,.field.err select");if(f)f.focus()}return !e}
+
+render();drawCart();
 })();
-</script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
-<script>
-if(window.gsap&&window.ScrollTrigger){gsap.registerPlugin(ScrollTrigger);var mm=gsap.matchMedia();
-mm.add("(prefers-reduced-motion: no-preference)",function(){
-gsap.from(".hero .txt > *",{y:16,opacity:0,duration:.6,stagger:.06,ease:"power2.out"});
-gsap.from(".hero .ph",{opacity:0,scale:.98,duration:.8,ease:"power2.out"});
-gsap.utils.toArray("section h2, .gal .ph, .steps li, .cat").forEach(function(el){
-gsap.from(el,{y:18,opacity:0,duration:.5,ease:"power2.out",scrollTrigger:{trigger:el,start:"top 88%",once:true}})});
-});}
 </script>
 </body></html>
