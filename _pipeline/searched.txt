@@ -57,3 +57,15 @@ Caribbean restaurant|Columbia SC
 bakery cakes|Shreveport LA
 barbershop|Augusta GA
 nail salon|Baton Rouge LA
+barber shop|Toledo OH
+nail salon|Dayton OH
+custom cakes|Knoxville TN
+auto repair|Wichita KS
+alterations tailor|Omaha NE
+bakery cakes|Wichita KS
+barber setmore|Tulsa OK
+nail salon setmore|OH
+barbershop setmore|AL
+dog grooming setmore|TN
+auto repair setmore|TX
+lash studio setmore|FL
