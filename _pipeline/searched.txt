@@ -69,3 +69,9 @@ barbershop setmore|AL
 dog grooming setmore|TN
 auto repair setmore|TX
 lash studio setmore|FL
+barber shop|Fresno CA
+nail salon|Spokane WA
+custom cakes|Little Rock AR
+auto repair|Fort Wayne IN
+alterations tailor|Richmond VA
+tailor alterations|Albuquerque NM
