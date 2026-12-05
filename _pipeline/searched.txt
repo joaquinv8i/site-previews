@@ -75,3 +75,18 @@ custom cakes|Little Rock AR
 auto repair|Fort Wayne IN
 alterations tailor|Richmond VA
 tailor alterations|Albuquerque NM
+barber shop|Mobile AL
+nail salon|Montgomery AL
+braiding salon|Columbia SC
+lash studio|Savannah GA
+hair salon|Pensacola FL
+auto repair|Macon GA
+mobile mechanic|Lakeland FL
+upholstery|Tulsa OK
+appliance repair|Wichita KS
+handyman|Spokane WA
+custom cakes|Pensacola FL
+dog grooming|Springfield MO
+soul food|Augusta GA
+taqueria|Fresno CA
+tailor alterations|Lexington KY
