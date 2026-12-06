@@ -1,0 +1,191 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "nails-plus-barber",
+ "kind": "place",
+ "book_h": "How to visit",
+ "name": "Nails Plus Barber",
+ "h1": "Nail salon on Baseline Street, Cornelius",
+ "sub": "Pedicures, gel manicures, acrylics and dip powder on East Baseline Street. Book online or call.",
+ "cta": [
+  "Book online",
+  "https://nailsplusbarber.setmore.com/"
+ ],
+ "phone": "+15037478566",
+ "phone_disp": "(503) 747-8566",
+ "sms": false,
+ "email": "nailsplusbarber@gmail.com",
+ "instagram": null,
+ "address": "1012 E Baseline St, Cornelius, OR 97113",
+ "area": "Cornelius",
+ "rating": "4.8",
+ "reviews": "30",
+ "hours": null,
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the salon's booking page.",
+ "menu": [
+  [
+   "Pedicures",
+   [
+    [
+     "Regular pedicure",
+     null,
+     "$40"
+    ],
+    [
+     "Deluxe pedicure",
+     null,
+     "$50"
+    ],
+    [
+     "Regular pedicure with gel",
+     null,
+     "$50"
+    ],
+    [
+     "Deluxe pedicure with gel",
+     null,
+     "$60"
+    ],
+    [
+     "Hot stone pedicure with gel",
+     null,
+     "$65"
+    ],
+    [
+     "Dipping powder and gel pedicure",
+     null,
+     "$100"
+    ]
+   ]
+  ],
+  [
+   "Manicures",
+   [
+    [
+     "Regular manicure",
+     null,
+     "$25"
+    ],
+    [
+     "Gel manicure",
+     null,
+     "$40"
+    ]
+   ]
+  ],
+  [
+   "Acrylic and dip",
+   [
+    [
+     "Acrylic full set",
+     null,
+     "$60"
+    ],
+    [
+     "Acrylic fill",
+     null,
+     "$50"
+    ],
+    [
+     "Acrylic fill, long nails",
+     null,
+     "$60"
+    ],
+    [
+     "Acrylic ombre",
+     null,
+     "$65"
+    ],
+    [
+     "Dipping powder",
+     null,
+     "$50"
+    ]
+   ]
+  ],
+  [
+   "Combos",
+   [
+    [
+     "Manicure and pedicure with gel",
+     null,
+     "$90"
+    ],
+    [
+     "Basic manicure and pedicure, no polish",
+     null,
+     "$65"
+    ],
+    [
+     "Pedicure and gel manicure for 2 people",
+     null,
+     "$180"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book or call",
+   "Pick a time online, or call the salon."
+  ],
+  [
+   "Choose your service",
+   "Pedicure, manicure, acrylics or dip."
+  ],
+  [
+   "Relax",
+   "Sit back while your nails are done."
+  ]
+ ],
+ "good": [
+  "Closed Thursdays and Sundays.",
+  "Combo for two people, $180.",
+  "On East Baseline Street in Cornelius."
+ ],
+ "faq": [
+  [
+   "Can I book online?",
+   "Yes. Use the booking page to pick a service and time."
+  ],
+  [
+   "Do you do pedicures for two?",
+   "Yes. The pedicure and gel manicure combo for 2 people is $180."
+  ],
+  [
+   "Which days are you closed?",
+   "Thursdays and Sundays."
+  ],
+  [
+   "Where are you?",
+   "1012 East Baseline Street, Cornelius."
+  ]
+ ],
+ "photos": [
+  "1604654894610-df63bc536371",
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2",
+  "1632345031435-8727f6897d53"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#6B4A5E",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FDF2F8",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Cormorant+Garamond:wght@600;700",
+  "Montserrat:wght@400;500;600"
+ ],
+ "hfont": "Cormorant Garamond",
+ "bfont": "Montserrat",
+ "radius": "0",
+ "quotes": [
+  "She gives the best Pedicure and does an awesome job on nails.",
+  "I'm fairly certain this was the best manicure and pedicure I've ever received.",
+  "looking good"
+ ]
+}

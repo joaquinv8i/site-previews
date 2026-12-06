@@ -1,0 +1,248 @@
+{
+ "tz": "America/New_York",
+ "slug": "chikys-hair-salon",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Chikys Hair Salon",
+ "h1": "Hair salon on Epping Road, Silver Spring",
+ "sub": "Fades, haircuts, color, balayage and keratin for men, women and kids. By appointment, Tuesday to Saturday.",
+ "cta": [
+  "Book online",
+  "https://chikyshairsalon.setmore.com/"
+ ],
+ "phone": "+12409381023",
+ "phone_disp": "(240) 938-1023",
+ "sms": false,
+ "email": "chikyshairsalon2019@gmail.com",
+ "instagram": null,
+ "address": "12628 Epping Rd, Silver Spring, MD 20906",
+ "area": "Silver Spring",
+ "rating": "4.6",
+ "reviews": "20",
+ "hours": [
+  null,
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the salon's booking page. Some services start at the price shown.",
+ "menu": [
+  [
+   "Men",
+   [
+    [
+     "Regular haircut (50 and up)",
+     null,
+     "$30"
+    ],
+    [
+     "Low, mid, high or skin fade",
+     null,
+     "$35"
+    ],
+    [
+     "Haircut and beard trim",
+     null,
+     "$45"
+    ],
+    [
+     "Haircut and eyebrows",
+     null,
+     "$40"
+    ],
+    [
+     "Premium: fade, razor beard, hot towel, eyebrows",
+     null,
+     "$50"
+    ],
+    [
+     "Beard with razor and hot towel",
+     null,
+     "$20"
+    ],
+    [
+     "Hair line design",
+     null,
+     "$10"
+    ],
+    [
+     "Highlights for men",
+     null,
+     "$100"
+    ],
+    [
+     "Perm",
+     null,
+     "$90"
+    ]
+   ]
+  ],
+  [
+   "Women",
+   [
+    [
+     "Haircut only",
+     null,
+     "$35"
+    ],
+    [
+     "Wash, haircut and blow dry",
+     null,
+     "$65"
+    ],
+    [
+     "Wash with blow dry",
+     null,
+     "$45"
+    ],
+    [
+     "Color, short hair",
+     null,
+     "$120"
+    ],
+    [
+     "Color, long or full hair",
+     null,
+     "$180"
+    ],
+    [
+     "Color retouch",
+     null,
+     "$55"
+    ],
+    [
+     "Toner",
+     null,
+     "$55"
+    ],
+    [
+     "Color and highlights, long hair",
+     null,
+     "$220"
+    ],
+    [
+     "Balayage",
+     null,
+     "from $250"
+    ],
+    [
+     "Keratin",
+     null,
+     "from $150"
+    ]
+   ]
+  ],
+  [
+   "Kids",
+   [
+    [
+     "Kids' cut, under 3",
+     null,
+     "$22"
+    ],
+    [
+     "Haircut, under 10",
+     null,
+     "$25"
+    ]
+   ]
+  ],
+  [
+   "Extras",
+   [
+    [
+     "Eyebrow wax",
+     null,
+     "$10"
+    ],
+    [
+     "Hair wash",
+     null,
+     "$5"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Book online or call to pick your slot."
+  ],
+  [
+   "Tell us the style",
+   "Show a photo or describe the cut or color."
+  ],
+  [
+   "Leave fresh",
+   "No waiting around for a chair."
+  ]
+ ],
+ "good": [
+  "By appointment, so no long waits.",
+  "Closed Sundays and Mondays.",
+  "Saturdays 9am to 5pm."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "Yes. Book online or call ahead."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes, including kids under 3."
+  ],
+  [
+   "Do you do color?",
+   "Yes. Color, highlights, toner, balayage and keratin."
+  ],
+  [
+   "Where are you?",
+   "12628 Epping Road, Silver Spring."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f",
+  "1621605815971-fbc98d665033",
+  "1585747860715-2ba37e788b70"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#1E293B",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1D4ED8",
+  "on": "#F8FAFC",
+  "acc": "#C2410C"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "she works by appointment only, so no more waiting around for hours in a crowded barber shop.",
+  "Every time I visit Chikis, I always feel like home"
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "tz": "America/Chicago",
+ "slug": "ocean-nails-spa-ofallon",
+ "kind": "place",
+ "book_h": "How to visit",
+ "name": "Ocean Nails & Spa",
+ "h1": "Nail salon on Highway K, O'Fallon",
+ "sub": "Manicures, pedicures, Gel X, builder gel and dip powder on State Highway K. Book online or call the salon.",
+ "cta": [
+  "Book online",
+  "https://oceannailspa.setmore.com/"
+ ],
+ "phone": "+16363392182",
+ "phone_disp": "(636) 339-2182",
+ "sms": false,
+ "email": "oceannailspa0226@gmail.com",
+ "instagram": null,
+ "address": "1316 State Hwy K, O'Fallon, MO 63366",
+ "area": "O'Fallon",
+ "rating": "4.6",
+ "reviews": "112",
+ "hours": [
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "18:00"
+  ],
+  null
+ ],
+ "menu_h": "Nail services",
+ "menu_intro": "Hands, feet and nail extensions. Ask the salon for current prices.",
+ "menu": [
+  [
+   "Hands",
+   [
+    [
+     "Manicure",
+     null,
+     null
+    ],
+    [
+     "Polish change",
+     null,
+     null
+    ],
+    [
+     "Dipping powder",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Extensions",
+   [
+    [
+     "Full set",
+     null,
+     null
+    ],
+    [
+     "Fill",
+     null,
+     null
+    ],
+    [
+     "Gel X",
+     null,
+     null
+    ],
+    [
+     "Gel builder",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Feet and combos",
+   [
+    [
+     "Pedicure",
+     null,
+     null
+    ],
+    [
+     "Manicure and pedicure",
+     null,
+     null
+    ],
+    [
+     "Full set and pedicure",
+     null,
+     null
+    ],
+    [
+     "Fill and pedicure",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Waxing",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book or call",
+   "Pick a time online, or call the salon."
+  ],
+  [
+   "Bring your idea",
+   "Show a photo of the look you want."
+  ],
+  [
+   "Relax",
+   "Sit back for your nails or pedicure."
+  ]
+ ],
+ "good": [
+  "Closed Sundays.",
+  "Online booking any time of day.",
+  "On State Highway K in O'Fallon."
+ ],
+ "faq": [
+  [
+   "Can I book online?",
+   "Yes. Use the booking page to pick a service and time."
+  ],
+  [
+   "Can you match a photo?",
+   "Yes. Bring a picture of the design you like."
+  ],
+  [
+   "Are you open Sunday?",
+   "No. Monday to Saturday."
+  ],
+  [
+   "Where are you?",
+   "1316 State Highway K, O'Fallon."
+  ]
+ ],
+ "photos": [
+  "1632345031435-8727f6897d53",
+  "1604654894610-df63bc536371",
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#6B4A5E",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FDF2F8",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Playfair+Display:wght@600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Definitely worth the price and are very affordable.",
+  "Love my nails looks just like the inspiration",
+  "they went over and beyond with them."
+ ]
+}

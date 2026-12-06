@@ -90,3 +90,13 @@ dog grooming|Springfield MO
 soul food|Augusta GA
 taqueria|Fresno CA
 tailor alterations|Lexington KY
+barber shop|Rochester NY
+nail salon|Allentown PA
+custom cakes|Norfolk VA
+auto repair|Topeka KS
+dog grooming|Tallahassee FL
+nail salon setmore|US
+barbershop setmore|US
+hair salon setmore|US
+lash braids detailing setmore|US
+alterations detailing setmore|US
