@@ -100,3 +100,30 @@ barbershop setmore|US
 hair salon setmore|US
 lash braids detailing setmore|US
 alterations detailing setmore|US
+barber shop|Lexington KY
+nail salon|Greenville SC
+alterations tailor|Tulsa OK
+auto repair|Lubbock TX
+nail salon setmore|TX
+barber setmore|GA
+hair salon setmore|NC
+barber setmore|OH
+hair salon setmore|TN
+nail salon setmore|VA
+salon setmore|AL
+salon setmore|SC
+barber salon nails setmore|KY
+barber salon nails setmore|IN
+braids setmore|MO
+nail salon setmore|TN
+lash studio setmore|FL
+braiding salon setmore|AL
+dog grooming setmore|KY
+barber shop setmore|LA
+auto repair setmore|MI
+tailor alterations setmore|PA
+lash studio setmore|OH IN KY
+mobile detailing setmore|FL
+custom cakes setmore|OH MI IN MO
+nail salon setmore|FL
+birdeye setmore|barber nails alterations

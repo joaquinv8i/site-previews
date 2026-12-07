@@ -1,0 +1,262 @@
+{
+ "tz": "America/New_York",
+ "slug": "lash-and-brows-by-ia",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Lash and Brows by I & A",
+ "h1": "Lash and brow studio on East Twiggs Street, Tampa",
+ "sub": "Classic, hybrid, volume and Russian volume lash sets, refills, lash lifts and brow lamination. Book online.",
+ "cta": [
+  "Book online",
+  "https://lashandbrowsbyia.setmore.com/"
+ ],
+ "phone": "+18139567790",
+ "phone_disp": "(813) 956-7790",
+ "sms": false,
+ "email": "lashandbrowsbyia@gmail.com",
+ "instagram": null,
+ "address": "620 E Twiggs St, Suite 110A, Tampa, FL 33602",
+ "area": "Downtown Tampa",
+ "rating": "4.9",
+ "reviews": "412",
+ "hours": [
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "09:30",
+   "20:00"
+  ],
+  [
+   "09:30",
+   "20:00"
+  ],
+  [
+   "09:30",
+   "20:00"
+  ],
+  [
+   "09:30",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "17:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the studio's booking page.",
+ "menu": [
+  [
+   "Lash sets",
+   [
+    [
+     "Classic full set",
+     "1 hr 30 min",
+     "$110"
+    ],
+    [
+     "Hybrid (mix) full set",
+     "2 hr",
+     "$135"
+    ],
+    [
+     "Volume full set",
+     "2 hr",
+     "$160"
+    ],
+    [
+     "Russian (mega) volume full set",
+     "2 hr 30 min",
+     "$190"
+    ]
+   ]
+  ],
+  [
+   "Refills",
+   [
+    [
+     "Classic, 2 week",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "Classic, 3 week",
+     "1 hr 30 min",
+     "$70"
+    ],
+    [
+     "Hybrid, 2 week",
+     "1 hr 30 min",
+     "$70"
+    ],
+    [
+     "Hybrid, 3 week",
+     "1 hr 30 min",
+     "$80"
+    ],
+    [
+     "Volume, 2 week",
+     "1 hr 30 min",
+     "$80"
+    ],
+    [
+     "Volume, 3 week",
+     "2 hr",
+     "$90"
+    ],
+    [
+     "Russian volume, 2 week",
+     "2 hr",
+     "$90"
+    ],
+    [
+     "Russian volume, 3 week",
+     "2 hr",
+     "$100"
+    ],
+    [
+     "Transfer from another salon",
+     null,
+     "+$15"
+    ]
+   ]
+  ],
+  [
+   "Lift, tint and removal",
+   [
+    [
+     "Lash lift and tint",
+     "1 hr",
+     "$100"
+    ],
+    [
+     "Lash lift",
+     "1 hr",
+     "$90"
+    ],
+    [
+     "Lash tint",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Lash removal",
+     "30 min",
+     "$30"
+    ]
+   ]
+  ],
+  [
+   "Brows and wax",
+   [
+    [
+     "Brow lamination and tint",
+     "1 hr",
+     "$90"
+    ],
+    [
+     "Brow lamination",
+     "45 min",
+     "$80"
+    ],
+    [
+     "Brow wax and tint",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Brow wax",
+     "15 min",
+     "$30"
+    ],
+    [
+     "Brow tint",
+     "20 min",
+     "$30"
+    ],
+    [
+     "Brow threading",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Lip wax",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Chin wax",
+     "15 min",
+     "$20"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Pick your set",
+   "Classic, hybrid, volume or Russian volume."
+  ],
+  [
+   "Book a time",
+   "Book online or call the studio."
+  ],
+  [
+   "Keep them full",
+   "Come back for a refill at 2 or 3 weeks."
+  ]
+ ],
+ "good": [
+  "Closed Sundays.",
+  "Refills at 2 or 3 weeks.",
+  "Gift cards on the booking page."
+ ],
+ "faq": [
+  [
+   "How long does a full set take?",
+   "From 1 hour 30 minutes for classic to 2 hours 30 minutes for Russian volume."
+  ],
+  [
+   "When should I get a refill?",
+   "At 2 or 3 weeks. Prices are on this page."
+  ],
+  [
+   "Can I get a refill on lashes from another salon?",
+   "Yes. A transfer adds $15 to the refill price."
+  ],
+  [
+   "Where are you?",
+   "620 East Twiggs Street, Suite 110A, Tampa."
+  ]
+ ],
+ "photos": [
+  "1589710751893-f9a6770ad71b",
+  "1772236617396-2f8460293c07",
+  "1770999086860-143f54adf01b",
+  "1639629509821-c54cdd984227"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#6B4A5E",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FDF2F8",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Cormorant+Garamond:wght@600;700",
+  "Montserrat:wght@400;500;600"
+ ],
+ "hfont": "Cormorant Garamond",
+ "bfont": "Montserrat",
+ "radius": "0",
+ "quotes": [
+  "Inna is awesome love my lashes.",
+  "I absolutely love my lashes! Seda was wonderful and did an amazing job.",
+  "The lash technicians are fantastic!"
+ ]
+}

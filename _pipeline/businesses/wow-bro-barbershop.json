@@ -1,0 +1,282 @@
+{
+ "tz": "America/New_York",
+ "slug": "wow-bro-barbershop",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "WOW BRO Barbershop",
+ "h1": "Barbershop on Willets Point Boulevard, Whitestone",
+ "sub": "Haircuts, fades, beard trims, hot towel shaves and the full WOW BRO package. Book online.",
+ "cta": [
+  "Book online",
+  "https://wowbro.setmore.com/"
+ ],
+ "phone": "+17183523346",
+ "phone_disp": "(718) 352-3346",
+ "sms": false,
+ "email": "wowbronyc@gmail.com",
+ "instagram": null,
+ "address": "160-30 Willets Point Blvd, Whitestone, NY 11357",
+ "area": "Whitestone, Queens",
+ "rating": "4.9",
+ "reviews": "124",
+ "hours": [
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "15:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Haircut, 12 and older",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Kids under 12",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Senior, 65 and older",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Crew cut (buzz)",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Flat top",
+     "30 min",
+     "$45"
+    ],
+    [
+     "All scissors cut",
+     "30 min",
+     "$45"
+    ],
+    [
+     "Haircut with razor and hot towel on neck",
+     "30 min",
+     "$45"
+    ],
+    [
+     "Cleanup (no top)",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Shape up (line up)",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Haircut and shampoo",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Shampoo and styling",
+     "15 min",
+     "$10"
+    ]
+   ]
+  ],
+  [
+   "Beard and shave",
+   [
+    [
+     "Beard trim, clippers only",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Beard trim, blade on cheeks",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Beard trim, hot towel",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Beard shave",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Head shave",
+     "30 min",
+     "$40"
+    ],
+    [
+     "All razor, head and face",
+     "1 hr",
+     "$80"
+    ]
+   ]
+  ],
+  [
+   "Combos",
+   [
+    [
+     "Haircut and beard trim",
+     "1 hr",
+     "$70"
+    ],
+    [
+     "Haircut and beard trim with hot towel",
+     "1 hr",
+     "$75"
+    ],
+    [
+     "Head shave and beard trim with hot towel",
+     "1 hr",
+     "$75"
+    ],
+    [
+     "Haircut and beard shave",
+     "1 hr",
+     "$80"
+    ],
+    [
+     "WOW BRO package: cut, beard or shave, steam, mask, massage",
+     "2 hr",
+     "$160"
+    ]
+   ]
+  ],
+  [
+   "Extras",
+   [
+    [
+     "Single process color (call for a consultation first)",
+     "1 hr",
+     "$100"
+    ],
+    [
+     "Facial: steamer, masks, massage",
+     "1 hr",
+     "$90"
+    ],
+    [
+     "Eyebrow wax",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Ear wax",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Nose wax",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Ear and nose wax",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Nose, ears and eyebrows",
+     "30 min",
+     "$35"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Book online or call the shop."
+  ],
+  [
+   "Pick your cut",
+   "Fade, scissors, buzz or the full package."
+  ],
+  [
+   "Walk out fresh",
+   "Hot towel finish if you want it."
+  ]
+ ],
+ "good": [
+  "Kids and senior prices.",
+  "Hot towel shaves and facials.",
+  "Saturdays 9am to 3pm."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "Book online to get your time."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes. Kids under 12 are $35."
+  ],
+  [
+   "What is the WOW BRO package?",
+   "Haircut, beard or shave, steam, mask and massage. 2 hours, $160."
+  ],
+  [
+   "Where are you?",
+   "160-30 Willets Point Boulevard, Whitestone, Queens."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f",
+  "1621605815971-fbc98d665033",
+  "1585747860715-2ba37e788b70"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#1E293B",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1D4ED8",
+  "on": "#F8FAFC",
+  "acc": "#C2410C"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Rubik:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Rubik",
+ "radius": "0",
+ "quotes": [
+  "This is my go to spot for haircuts now!! Ariel is the man!",
+  "Marco always gives an incredible haircut every time while also providing amazing customer service.",
+  "Ariel is low key chill, great barber too."
+ ]
+}

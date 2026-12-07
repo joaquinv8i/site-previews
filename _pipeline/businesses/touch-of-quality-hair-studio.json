@@ -1,0 +1,260 @@
+{
+ "tz": "America/New_York",
+ "slug": "touch-of-quality-hair-studio",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Touch of Quality Hair Studio",
+ "h1": "Hair studio on Pineville-Matthews Road, Charlotte",
+ "sub": "Relaxers, cuts, silk presses, color, sew-ins and braids, with a focus on healthy hair. By appointment.",
+ "cta": [
+  "Book online",
+  "https://touchofqualityhairstudio.setmore.com/"
+ ],
+ "phone": "+19808191553",
+ "phone_disp": "(980) 819-1553",
+ "sms": false,
+ "email": "touchofqualityhairstudio@gmail.com",
+ "instagram": null,
+ "address": "8324-503 Pineville-Matthews Rd #304, Charlotte, NC 28226",
+ "area": "South Charlotte",
+ "rating": "4.8",
+ "reviews": "46",
+ "hours": null,
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the studio's booking page.",
+ "menu": [
+  [
+   "Relaxers",
+   [
+    [
+     "Relaxer touch up",
+     "45 min",
+     "$80"
+    ],
+    [
+     "Virgin relaxer",
+     "2 hr",
+     "$110"
+    ],
+    [
+     "Partial retouch",
+     "1 hr",
+     "$25"
+    ]
+   ]
+  ],
+  [
+   "Cuts",
+   [
+    [
+     "Haircut",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Reshape",
+     "30 min",
+     "$20"
+    ],
+    [
+     "Corrective trim",
+     "30 min",
+     "$25"
+    ]
+   ]
+  ],
+  [
+   "Styles",
+   [
+    [
+     "Shampoo and blow out",
+     "45 min",
+     "$65"
+    ],
+    [
+     "Roller set",
+     "1 hr",
+     "$65"
+    ],
+    [
+     "Rod set",
+     "1 hr",
+     "$75"
+    ],
+    [
+     "Up-do",
+     "1 hr 30 min",
+     "$75"
+    ],
+    [
+     "Kid's style",
+     "50 min",
+     "$55"
+    ]
+   ]
+  ],
+  [
+   "Color, with style",
+   [
+    [
+     "Demi color",
+     "1 hr",
+     "$110"
+    ],
+    [
+     "Single process color",
+     "1 hr 30 min",
+     "$100"
+    ],
+    [
+     "Double process color",
+     "1 hr",
+     "$125"
+    ],
+    [
+     "Partial highlights",
+     "1 hr 30 min",
+     "$90"
+    ],
+    [
+     "Full highlights",
+     "1 hr 30 min",
+     "$105"
+    ]
+   ]
+  ],
+  [
+   "Treatments",
+   [
+    [
+     "Dandruff detox",
+     "30 min",
+     "$20"
+    ],
+    [
+     "Protein treatment",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Thirst quencher",
+     "30 min",
+     "$20"
+    ]
+   ]
+  ],
+  [
+   "Extensions and braids",
+   [
+    [
+     "Sew-in",
+     "2 hr",
+     "$175"
+    ],
+    [
+     "Sew-in with shampoo",
+     "2 hr 30 min",
+     "$200"
+    ],
+    [
+     "Crochet braids (arrive shampooed, or +$25)",
+     "3 hr",
+     "$125"
+    ],
+    [
+     "Goddess braids",
+     "1 hr 30 min",
+     "$75"
+    ],
+    [
+     "Extension removal, done here",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Extension removal, done elsewhere",
+     "30 min",
+     "$40"
+    ]
+   ]
+  ],
+  [
+   "Other",
+   [
+    [
+     "Eyebrow arching",
+     "15 min",
+     "$12"
+    ],
+    [
+     "Consultation",
+     "30 min",
+     "$25"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Book online or call the studio."
+  ],
+  [
+   "Talk it through",
+   "Tell us what you want and how your hair has been."
+  ],
+  [
+   "Leave with healthy hair",
+   "Style, color or cut, done with care."
+  ]
+ ],
+ "good": [
+  "By appointment only.",
+  "Healthy hair is the focus.",
+  "Consultations available."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "Yes. Book online or call ahead."
+  ],
+  [
+   "Do you do relaxers?",
+   "Yes. Touch ups, virgin relaxers and partial retouches."
+  ],
+  [
+   "Do you do sew-ins and braids?",
+   "Yes. Sew-ins, crochet braids and goddess braids."
+  ],
+  [
+   "Where are you?",
+   "8324-503 Pineville-Matthews Road, Suite 304, Charlotte."
+  ]
+ ],
+ "photos": [
+  "1762745103094-6760fab8eb50",
+  "1626383126210-15c15e62d9ba",
+  "1775126251005-09f10848a43c",
+  "1616105996583-f9e3c00bb31f"
+ ],
+ "pal": {
+  "bg": "#F0FDF4",
+  "ink": "#14532D",
+  "soft": "#3F5F4A",
+  "line": "#BBF7D0",
+  "brand": "#15803D",
+  "on": "#FFFFFF",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Playfair+Display:wght@600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "I love this salon and Trina is wonderful. She is concerned with the health of her clients hair.",
+  "Trina's simply amazing!!"
+ ]
+}

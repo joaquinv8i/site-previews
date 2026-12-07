@@ -1,0 +1,166 @@
+{
+ "tz": "America/New_York",
+ "slug": "mass-flow-dominican-hair-style",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Mass Flow Dominican Hair Style",
+ "h1": "Dominican hair salon and barber on East Millbrook Road, Raleigh",
+ "sub": "Dominican blowouts, fades, braids, keratin and color for men, women and kids. Book online or call.",
+ "cta": [
+  "Book online",
+  "https://massflowdominicanhairstyle1148.setmore.com/"
+ ],
+ "phone": "+19195272969",
+ "phone_disp": "(919) 527-2969",
+ "sms": false,
+ "email": "mass.flowdominicanstyle@gmail.com",
+ "instagram": null,
+ "address": "2411 E Millbrook Rd, Suite 110, Raleigh, NC 27604",
+ "area": "Raleigh",
+ "rating": "4.8",
+ "reviews": "224",
+ "hours": null,
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the salon's booking page. Prices marked from depend on hair length and style. Ask for anything not listed.",
+ "menu": [
+  [
+   "Barber",
+   [
+    [
+     "Regular haircut, men",
+     "40 min",
+     "$40"
+    ],
+    [
+     "Regular haircut, kids",
+     "1 hr",
+     "$30"
+    ],
+    [
+     "Mass Flow cut: fade, beard, massage, hot and cold towel",
+     "1 hr",
+     "$50"
+    ]
+   ]
+  ],
+  [
+   "Salon",
+   [
+    [
+     "Dominican blowout, natural hair",
+     "1 hr",
+     "from $45"
+    ],
+    [
+     "Roller set",
+     "1 hr",
+     "from $30"
+    ],
+    [
+     "Up-do",
+     "1 hr 10 min",
+     "from $65"
+    ],
+    [
+     "Keratin treatment",
+     "1 hr 40 min",
+     "from $150"
+    ],
+    [
+     "Color correction",
+     "1 hr",
+     "by consultation"
+    ]
+   ]
+  ],
+  [
+   "Braids",
+   [
+    [
+     "Braids",
+     "40 min",
+     "from $30"
+    ],
+    [
+     "Wash and set with braids",
+     "1 hr",
+     "from $70"
+    ],
+    [
+     "Box braids",
+     "4 hr",
+     "from $130"
+    ]
+   ]
+  ],
+  [
+   "Brows",
+   [
+    [
+     "Eyebrow",
+     "10 min",
+     "$10"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Book online or call the salon."
+  ],
+  [
+   "Tell us the style",
+   "Blowout, fade, braids or color."
+  ],
+  [
+   "Leave looking sharp",
+   "Dominican technique, done right."
+  ]
+ ],
+ "good": [
+  "Barber and beauty salon in one.",
+  "Men, women and kids.",
+  "Open Sundays."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "Book online or call to check the wait."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes. Kids' haircuts are $30."
+  ],
+  [
+   "Do you do Dominican blowouts?",
+   "Yes, from $45 for natural hair."
+  ],
+  [
+   "Where are you?",
+   "2411 East Millbrook Road, Suite 110, Raleigh."
+  ]
+ ],
+ "photos": [
+  "1762745103094-6760fab8eb50",
+  "1503951914875-452162b0f3f1",
+  "1621605815971-fbc98d665033",
+  "1585747860715-2ba37e788b70"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E3A8A",
+  "on": "#F8FAFC",
+  "acc": "#B91C1C"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0"
+}

@@ -1,0 +1,162 @@
+{
+ "tz": "America/Indiana/Indianapolis",
+ "slug": "the-barber-studio-indy",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "The Barber Studio",
+ "h1": "Barbershop on Guilford Avenue, Broad Ripple",
+ "sub": "Haircuts, beard trims, hot towel shaves and line ups in Broad Ripple. Book online.",
+ "cta": [
+  "Book online",
+  "https://thebarberstudio.setmore.com/"
+ ],
+ "phone": "+13175062597",
+ "phone_disp": "(317) 506-2597",
+ "sms": false,
+ "email": "thebarberstudioindy@gmail.com",
+ "instagram": "thebarberstudioindy",
+ "address": "6323 Guilford Ave, Indianapolis, IN 46220",
+ "area": "Broad Ripple, Indianapolis",
+ "rating": "4.7",
+ "reviews": "190",
+ "hours": [
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page.",
+ "menu": [
+  [
+   "Cuts",
+   [
+    [
+     "Haircut",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Senior 65+ haircut",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Line up",
+     "15 min",
+     "$25"
+    ],
+    [
+     "Hair line up and beard line up",
+     "30 min",
+     "$40"
+    ]
+   ]
+  ],
+  [
+   "Beard and shave",
+   [
+    [
+     "Hot towel shave or beard trim",
+     "20 min",
+     "$30"
+    ],
+    [
+     "Haircut and beard shave or trim",
+     "45 min",
+     "$60"
+    ],
+    [
+     "Senior 65+ haircut and beard shave or trim",
+     "45 min",
+     "$50"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Book online or call the shop."
+  ],
+  [
+   "Get your cut",
+   "Cut, beard or hot towel shave."
+  ],
+  [
+   "Book the next one",
+   "Keep the line sharp."
+  ]
+ ],
+ "good": [
+  "Senior prices for 65 and up.",
+  "Closed Sundays.",
+  "Second shop at 435 Virginia Ave, Fletcher Place."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "Book online to get your time."
+  ],
+  [
+   "How much is a haircut?",
+   "$40, or $30 for seniors 65 and up."
+  ],
+  [
+   "Do you do hot towel shaves?",
+   "Yes. $30, or $60 with a haircut."
+  ],
+  [
+   "Where are you?",
+   "6323 Guilford Avenue, Broad Ripple, Indianapolis."
+  ]
+ ],
+ "photos": [
+  "1585747860715-2ba37e788b70",
+  "1621605815971-fbc98d665033",
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#FAF7F2",
+  "ink": "#1C1917",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#14532D",
+  "on": "#FAF7F2",
+  "acc": "#B45309"
+ },
+ "fonts": [
+  "DM+Serif+Display",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "DM Serif Display",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Friendly people inside great haircuts.",
+  "Adrian has been doing my hair since day 1. Ive been happy every time !",
+  "The barber, Moises, was very precise and intentional with my fiancé's hair"
+ ]
+}
