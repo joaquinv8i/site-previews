@@ -2,11 +2,12 @@
 
 Owner: Joaquin (joaquinv8i). Each run: find 5 new US local businesses with no website and a public email,
 build each a preview site, publish it here, write a cold email as a Gmail DRAFT, update the tracker,
-and draft follow-ups for earlier leads. Joaquin sends the drafts himself.
+and send follow-ups for earlier leads. Since 2026-12-08 the pipeline SENDS the emails itself (Joaquin's decision).
 
 ## Hard rules
 - **US businesses only.** Cold email to US businesses is legal under CAN-SPAM with a real sender, physical address and opt-out (all in the template).
-- **Never send email.** Create Gmail drafts only. Never delete or edit sent mail.
+- **Send email, but only when every check passes.** Send each cold email and due follow-up from Gmail. If anything is uncertain (a check failed, a fact can't be confirmed, the address looks wrong), leave that one as a draft instead and flag it in the report. Never email anyone marked "Replied", "Not interested", "Sold", bounced, or with no US address. At most 5 new cold emails per run plus due follow-ups. Never delete or edit sent mail.
+- Only state a Google rating in an email if it came from Google or a source that explicitly labels it as Google reviews (e.g. Birdeye). Otherwise leave the rating out of the email.
 - **Never invent facts.** Prices, hours, services, staff names and menu items come only from the Google listing, Google reviews, the business's own Facebook/booking/delivery pages, or Nextdoor. If unknown, leave it out and note it in the tracker. No invented reviews, quotes or testimonials.
 - **Exactly 5 new businesses per run** (fewer only if not enough qualify; report that).
 - **No duplicates.** Skip any business already in the tracker sheet or in `_pipeline/businesses/`.
@@ -55,7 +56,7 @@ git add -A && git commit -m "Add previews: <names>" && git -c push.negotiate=tru
 ```
 Live URL: `https://joaquinv8i.github.io/site-previews/<slug>.html` (Pages publishes from main in about a minute).
 
-## 8. Gmail drafts (one per business; never send)
+## 8. Cold emails (one per business; send)
 Subject: `website for <business name lowercase>`. Spanish + English version for Hispanic-owned food businesses.
 Body template (plain text, under 160 words):
 ```
@@ -80,8 +81,9 @@ Not interested? Reply "no" and I won't email again.
 
 ## 9. Follow-ups (every run)
 For each tracker row with Status "Messaged" or "Followed up":
-- Gmail search `from:<their email>`. Any reply: set Status "Replied" and list it in the report (don't draft anything).
-- No reply, 3+ days since Date messaged, not yet followed up: create a draft **in the same thread** (create_draft with replyToMessageId = the sent message id from search_threads `to:<email>`): "Hi, just checking you saw the preview I made: <URL>. Happy to change anything on it." Set Status "Followed up" and add "FU1 <date>" to Notes.
+- Gmail search `from:<their email>`. Any reply: set Status "Replied" and list it in the report (don't send anything; Joaquin answers replies himself).
+- First check for bounces: `from:mailer-daemon <email>`. A bounce: note "EMAIL BOUNCED" and never email again.
+- No reply, 3+ days since Date messaged, not yet followed up: send a reply **in the same thread** (Gmail `reply` with messageId = the latest sent message id from get_thread): "Hi, just checking you saw the preview I made: <URL>. Happy to change anything on it." Set Status "Followed up" and add "FU1 <date>" to Notes.
 - 7+ days after FU1 with no reply: second follow-up: "When people search for <trade> in <city>, businesses with websites get the call. Yours is ready whenever you are: <URL>". Add "FU2 <date>".
 - 7+ days after FU2 with no reply: final: "I'll stop emailing after this. The site's here if you ever want it: <URL>. All the best." Add "FU3 <date>", then never contact again.
 - Any "no", "stop" or "unsubscribe" reply: set Status "Not interested" and never contact again.
@@ -89,13 +91,13 @@ For each tracker row with Status "Messaged" or "Followed up":
 ## 10. Tracker
 Claude Sheet "Website outreach tracker": artifact `16844044-0d95-4e66-881d-80c528a5d7a6`, workbook node `684debef-054b`, sheet `Leads`.
 Columns: Business | Status | Phone | Type | Area | Rating | Reviews | Date messaged | Preview file | Notes.
-Add new rows below the last filled row with Status "Not contacted", Preview file = live URL, Notes = email address + "Draft ready" + unknowns to confirm. Extend the Status dropdown to the new rows. (Rows 2-6 are old London leads; ignore them.)
+Add new rows below the last filled row with Status "Messaged" and Date messaged = today once sent ("Not contacted" + "Draft only" if held back), Preview file = live URL, Notes = email address + "Sent <date>" + unknowns to confirm. Extend the Status dropdown to the new rows. (Rows 2-6 are old London leads; ignore them.)
 
 ## 11. Run report (SendUserMessage)
 - The 5 businesses added (name, city, trade, rating, link)
-- Follow-up drafts created; replies received (highlight these)
+- Emails sent and follow-ups sent; anything held back as a draft and why; replies received (highlight these)
 - Problems: rejected candidates and why, missing data, search gaps, anything that failed (push, Pages, Gmail, tracker)
-- Reminder: "Drafts are waiting in Gmail. Send 5-10 a day."
+- Bounces found.
 
 ## What good sites in each trade have (checked against real sites, Nov 2026)
 Fill what you can from real sources; ask the owner for the rest in the email ("What's missing").
