@@ -1,0 +1,137 @@
+{
+ "tz": "America/New_York",
+ "slug": "prestige-barber-shop-clifton",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Prestige Barber Shop",
+ "h1": "Barbershop on Hudson Street, Clifton",
+ "sub": "Fades, Brooklyns, mohawks, Caesars, designs and business cuts for every hair type. Book online.",
+ "cta": [
+  "Book online",
+  "https://mrprestige05.setmore.com/"
+ ],
+ "phone": "+19734183085",
+ "phone_disp": "(973) 418-3085",
+ "sms": false,
+ "email": "mrprestige05@gmail.com",
+ "instagram": null,
+ "address": "3 Hudson St, Clifton, NJ 07011",
+ "area": "Clifton",
+ "rating": "4.9",
+ "reviews": "156",
+ "hours": [
+  [
+   "10:00",
+   "17:00"
+  ],
+  [
+   "10:00",
+   "17:00"
+  ],
+  [
+   "10:00",
+   "17:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "All even haircut: all even, Caesar, regular or business cut",
+     "40 min",
+     "$50"
+    ],
+    [
+     "Style cut, with or without beard",
+     "40 min",
+     "$50"
+    ],
+    [
+     "Kids under 12",
+     "40 min",
+     "$32"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a cut and time online, or call."
+  ],
+  [
+   "Show the style",
+   "Fade, Caesar, mohawk or a design."
+  ],
+  [
+   "Walk out fresh",
+   "Cut to suit your hair type."
+  ]
+ ],
+ "good": [
+  "Thursdays open until 8pm.",
+  "Fridays and Saturdays from 8am.",
+  "Kids cuts $32."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "Book online to get your time, or call the shop."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes. Kids under 12 are $32."
+  ],
+  [
+   "What if I need to cancel?",
+   "Cancel at least 4 hours ahead. Later cancellations and no-shows are charged $15."
+  ],
+  [
+   "Where are you?",
+   "3 Hudson Street, Clifton."
+  ]
+ ],
+ "photos": [
+  "1621605815971-fbc98d665033",
+  "1585747860715-2ba37e788b70",
+  "1647140655214-e4a2d914971f",
+  "1503951914875-452162b0f3f1"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#1C1917",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#14532D",
+  "on": "#FAFAF9",
+  "acc": "#B45309"
+ },
+ "fonts": [
+  "Playfair+Display:wght@600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Comfortable clean professional only place that cuts my hair",
+  "Best barbershop in Clifton",
+  "Amazing service 10/10 my son's haircut came out better than I expected, will definitely bring him back!"
+ ]
+}

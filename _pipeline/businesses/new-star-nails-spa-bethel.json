@@ -1,0 +1,260 @@
+{
+ "tz": "America/New_York",
+ "slug": "new-star-nails-spa-bethel",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "New Star Nails & Spa",
+ "h1": "Nail salon on Greenwood Avenue, Bethel",
+ "sub": "Manicures, spa pedicures, shellac, Gel X, dip powder, waxing and kids nails. Open 7 days. Book online.",
+ "cta": [
+  "Book online",
+  "https://newstarnailsspa.setmore.com/"
+ ],
+ "phone": "+12037981171",
+ "phone_disp": "(203) 798-1171",
+ "sms": false,
+ "email": "xiangyu1080@gmail.com",
+ "instagram": "newstarnailct",
+ "address": "104 Greenwood Ave, Bethel, CT 06801",
+ "area": "Bethel",
+ "rating": "4.5",
+ "reviews": "110",
+ "hours": [
+  [
+   "09:45",
+   "19:00"
+  ],
+  [
+   "09:45",
+   "19:00"
+  ],
+  [
+   "09:45",
+   "19:00"
+  ],
+  [
+   "09:45",
+   "19:00"
+  ],
+  [
+   "09:45",
+   "19:00"
+  ],
+  [
+   "09:45",
+   "18:30"
+  ],
+  [
+   "09:45",
+   "17:30"
+  ]
+ ],
+ "menu_h": "Nail services",
+ "menu_intro": "Services and times from the salon's booking page. Ask the salon for current prices.",
+ "menu": [
+  [
+   "Manicures",
+   [
+    [
+     "Manicure",
+     "30 min",
+     null
+    ],
+    [
+     "French manicure",
+     "30 min",
+     null
+    ],
+    [
+     "Polish change",
+     "15 min",
+     null
+    ],
+    [
+     "Shellac gel",
+     "45 min",
+     null
+    ],
+    [
+     "Shellac French gel",
+     "45 min",
+     null
+    ],
+    [
+     "Dip powder manicure",
+     "1 hr",
+     null
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Basic pedicure",
+     "30 min",
+     null
+    ],
+    [
+     "Hot cream pedicure",
+     "40 min",
+     null
+    ],
+    [
+     "Golden, lemon tree or lavender spa",
+     "40 min",
+     null
+    ],
+    [
+     "Green tea spa",
+     "1 hr",
+     null
+    ],
+    [
+     "Chamomile or pearl spa",
+     "1 hr 10 min",
+     null
+    ],
+    [
+     "Organic spa, with 25 min massage and callus treatment",
+     "1 hr 15 min",
+     null
+    ]
+   ]
+  ],
+  [
+   "Extensions",
+   [
+    [
+     "Gel X full set",
+     "1 hr",
+     null
+    ],
+    [
+     "UV gel full set",
+     "1 hr",
+     null
+    ],
+    [
+     "UV gel fill-in",
+     "1 hr",
+     null
+    ],
+    [
+     "Dip powder tip set",
+     "1 hr",
+     null
+    ],
+    [
+     "Nail design, 10 nails",
+     "30 min",
+     null
+    ]
+   ]
+  ],
+  [
+   "Waxing and massage",
+   [
+    [
+     "Eyebrow, lip or chin wax",
+     "10 min",
+     null
+    ],
+    [
+     "Full face wax",
+     "20 min",
+     null
+    ],
+    [
+     "Back or foot massage",
+     "10 to 30 min",
+     null
+    ]
+   ]
+  ],
+  [
+   "Kids",
+   [
+    [
+     "Kids manicure",
+     "10 min",
+     null
+    ],
+    [
+     "Kids pedicure",
+     "15 min",
+     null
+    ],
+    [
+     "Kids polish change",
+     "10 min",
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book or call",
+   "Pick a service and time online, or call the salon."
+  ],
+  [
+   "Choose your set",
+   "Gel, dip, Gel X or a classic polish."
+  ],
+  [
+   "Relax",
+   "Finish with a spa pedicure or massage."
+  ]
+ ],
+ "good": [
+  "Open 7 days a week.",
+  "Kids manicures and pedicures.",
+  "Spa pedicures up to 75 minutes."
+ ],
+ "faq": [
+  [
+   "Can I book online?",
+   "Yes. Use the booking page to pick a service and time."
+  ],
+  [
+   "Are you open Sunday?",
+   "Yes, 9:45am to 5:30pm."
+  ],
+  [
+   "Do you do kids' nails?",
+   "Yes. Kids manicures, pedicures and polish changes."
+  ],
+  [
+   "Where are you?",
+   "104 Greenwood Avenue, Bethel."
+  ]
+ ],
+ "photos": [
+  "1632345031435-8727f6897d53",
+  "1604654894610-df63bc536371",
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF8F6",
+  "ink": "#1F1A1C",
+  "soft": "#5B5257",
+  "line": "#EDE4E0",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Cormorant+Garamond:wght@600;700",
+  "Montserrat:wght@400;500;600"
+ ],
+ "hfont": "Cormorant Garamond",
+ "bfont": "Montserrat",
+ "radius": "0",
+ "quotes": [
+  "very nice experience, lovely work!",
+  "Christine did an excellent job on my nails.",
+  "This salon is very clean, fair prices and the staff is very friendly."
+ ]
+}

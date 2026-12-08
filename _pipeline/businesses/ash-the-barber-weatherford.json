@@ -1,0 +1,185 @@
+{
+ "tz": "America/Chicago",
+ "slug": "ash-the-barber-weatherford",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Ash The Barber",
+ "h1": "Barbershop on Clear Lake Road, Weatherford",
+ "sub": "Fades, straight razor shaves, beard trims and kids cuts from a barber with over 8 years in the trade. Book online.",
+ "cta": [
+  "Book online",
+  "https://ashthebarber.setmore.com/"
+ ],
+ "phone": "+18176948253",
+ "phone_disp": "(817) 694-8253",
+ "sms": false,
+ "email": "ashthebarberqueen@icloud.com",
+ "instagram": null,
+ "address": "2109 Clear Lake Rd, Weatherford, TX 76087",
+ "area": "Weatherford",
+ "rating": "5.0",
+ "reviews": "49",
+ "hours": null,
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Haircut or fade",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Classic",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Modified classic",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Buzz cut",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Kids cut",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Specialty fades and cuts",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Straight razor skin fade",
+     "30 min",
+     "$30"
+    ]
+   ]
+  ],
+  [
+   "Shaves and beards",
+   [
+    [
+     "Beard trim",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Straight razor shave",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Straight razor face and head shave",
+     "1 hr",
+     "$65"
+    ],
+    [
+     "Edge up",
+     "10 min",
+     "$15"
+    ],
+    [
+     "Edge up and enhance",
+     "15 min",
+     "$30"
+    ]
+   ]
+  ],
+  [
+   "Combos",
+   [
+    [
+     "Fade and beard trim",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Fade and shave",
+     "45 min",
+     "$55"
+    ],
+    [
+     "Haircut and straight razor shave",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "Barber shop experience",
+     "1 hr",
+     "$80"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and time online, or call."
+  ],
+  [
+   "Say what you want",
+   "Fade, classic cut or a full razor shave."
+  ],
+  [
+   "Walk out sharp",
+   "Clean lines and a fresh finish."
+  ]
+ ],
+ "good": [
+  "Straight razor shaves and skin fades.",
+  "Kids cuts $25.",
+  "Over 8 years cutting hair."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "Book online to get your time, or call the shop."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes. Kids cuts are $25."
+  ],
+  [
+   "Do you do straight razor shaves?",
+   "Yes. From $40, or $65 for face and head."
+  ],
+  [
+   "Where are you?",
+   "2109 Clear Lake Road, Weatherford."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f",
+  "1621605815971-fbc98d665033",
+  "1585747860715-2ba37e788b70"
+ ],
+ "pal": {
+  "bg": "#FAF7F2",
+  "ink": "#1C1917",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#7C2D12",
+  "on": "#FAF7F2",
+  "acc": "#9A3412"
+ },
+ "fonts": [
+  "DM+Serif+Display",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "DM Serif Display",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Excellent customer service",
+  "An amazing experience. I never had my hair and beard looks so great."
+ ]
+}

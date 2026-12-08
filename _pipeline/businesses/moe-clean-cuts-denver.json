@@ -1,0 +1,197 @@
+{
+ "tz": "America/Denver",
+ "slug": "moe-clean-cuts-denver",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Moe Clean Cuts Barbershop",
+ "h1": "Barbershop on South Parker Road, Denver",
+ "sub": "Skin fades, tapers, burst fades, beard work and kids cuts. Book online.",
+ "cta": [
+  "Book online",
+  "https://moebarberwpxh.setmore.com/"
+ ],
+ "phone": "+17207099844",
+ "phone_disp": "(720) 709-9844",
+ "sms": false,
+ "email": "simobarber97@gmail.com",
+ "instagram": "clean.cuts.barbershop",
+ "address": "1422 S Parker Rd A-136, Denver, CO 80231",
+ "area": "Denver",
+ "rating": "5.0",
+ "reviews": "61",
+ "hours": [
+  null,
+  [
+   "11:00",
+   "19:00"
+  ],
+  [
+   "11:00",
+   "19:00"
+  ],
+  [
+   "11:00",
+   "19:00"
+  ],
+  [
+   "11:00",
+   "20:00"
+  ],
+  [
+   "11:00",
+   "20:00"
+  ],
+  [
+   "11:00",
+   "17:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Classic haircut",
+     "25 min",
+     "$35"
+    ],
+    [
+     "Skin fade",
+     "25 min",
+     "$35"
+    ],
+    [
+     "Taper fade",
+     "25 min",
+     "$35"
+    ],
+    [
+     "Burst fade",
+     "25 min",
+     "$35"
+    ],
+    [
+     "Buzz cut",
+     "25 min",
+     "$35"
+    ],
+    [
+     "Head shave",
+     "25 min",
+     "$35"
+    ]
+   ]
+  ],
+  [
+   "Beard",
+   [
+    [
+     "Haircut and beard",
+     "29 min",
+     "$45"
+    ],
+    [
+     "Fade beard and line up",
+     "25 min",
+     "$25"
+    ]
+   ]
+  ],
+  [
+   "Kids",
+   [
+    [
+     "Kids fade cut",
+     "25 min",
+     "$30"
+    ],
+    [
+     "Kids regular haircut, no fade",
+     "25 min",
+     "$25"
+    ]
+   ]
+  ],
+  [
+   "Extras",
+   [
+    [
+     "Face cleaning",
+     "5 min",
+     "$10"
+    ],
+    [
+     "Waxing: ears, eyebrows and more",
+     "5 min",
+     "$10"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a cut and time online, or call."
+  ],
+  [
+   "Pick your fade",
+   "Skin, taper, burst or a classic cut."
+  ],
+  [
+   "Leave clean",
+   "Finish with a line up or face cleaning."
+  ]
+ ],
+ "good": [
+  "Open Sundays 11am to 5pm.",
+  "Late evenings Friday and Saturday.",
+  "Kids cuts from $25."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "Book online to get your time, or call the shop."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes. Regular kids cuts are $25, kids fades $30."
+  ],
+  [
+   "Are you open Sunday?",
+   "Yes, 11am to 5pm. Closed Mondays."
+  ],
+  [
+   "Where are you?",
+   "1422 South Parker Road, suite A-136, Denver."
+  ]
+ ],
+ "photos": [
+  "1585747860715-2ba37e788b70",
+  "1621605815971-fbc98d665033",
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#0F766E",
+  "on": "#F8FAFC",
+  "acc": "#C2410C"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Rubik:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Rubik",
+ "radius": "0",
+ "quotes": [
+  "Moe is super welcoming, friendly, and professional.",
+  "Clean work & good vibes Moe is professional",
+  "Affordable, fast and best customers service!!"
+ ]
+}

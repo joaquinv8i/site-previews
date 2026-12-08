@@ -1,0 +1,181 @@
+{
+ "tz": "America/Denver",
+ "slug": "o-the-barber-rio-rancho",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "O the Barber",
+ "h1": "Barber on Southern Boulevard, Rio Rancho",
+ "sub": "NYC barber in Rio Rancho. Regular cuts, fades, tapers, designs, hot towel shaves and kids cuts. Reservations online.",
+ "cta": [
+  "Book online",
+  "https://oscarb.setmore.com/"
+ ],
+ "phone": "+14104408800",
+ "phone_disp": "(410) 440-8800",
+ "sms": false,
+ "email": "aseservicesh2h@gmail.com",
+ "instagram": "ohhh_the_barber",
+ "address": "3301 Southern Blvd SE #303, Rio Rancho, NM 87124",
+ "area": "Rio Rancho",
+ "rating": "4.9",
+ "reviews": "81",
+ "hours": [
+  null,
+  null,
+  null,
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "11:00",
+   "17:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page. A regular cut is one level all around, with no blending.",
+ "menu": [
+  [
+   "Adults",
+   [
+    [
+     "Regular basic, one level, no fade",
+     "25 min",
+     "$25"
+    ],
+    [
+     "Fade, taper or design",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Bald head cut or shave",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Regular cut and hot towel shave",
+     "40 min",
+     "$40"
+    ],
+    [
+     "Shape up, trim up, beard and mustache",
+     "15 min",
+     "$15"
+    ]
+   ]
+  ],
+  [
+   "Teens 13 to 17",
+   [
+    [
+     "Regular, one level",
+     "20 min",
+     "$15"
+    ],
+    [
+     "Taper, fade or style",
+     "30 min",
+     "$20"
+    ],
+    [
+     "Shape up",
+     "15 min",
+     "$10"
+    ]
+   ]
+  ],
+  [
+   "Kids up to 12",
+   [
+    [
+     "Regular, one level",
+     "20 min",
+     "$10"
+    ],
+    [
+     "Taper, fade or style",
+     "30 min",
+     "$15"
+    ],
+    [
+     "Shape up",
+     "10 min",
+     "$5"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Reserve a time",
+   "Appointments are booked online."
+  ],
+  [
+   "Book the right cut",
+   "Want a fade? Book a fade, not a regular."
+  ],
+  [
+   "Be on time",
+   "Ten minutes late can cost your spot."
+  ]
+ ],
+ "good": [
+  "Kids cuts from $10.",
+  "Teen prices for ages 13 to 17.",
+  "Hot towel shaves."
+ ],
+ "faq": [
+  [
+   "Do you take walk-ins?",
+   "Reservations only. Walk-ins are handled by the shop."
+  ],
+  [
+   "What is a regular cut?",
+   "One level all around, with no blending or fade."
+  ],
+  [
+   "What if I can't make it?",
+   "Cancel or reschedule early. Two no-shows blocks online booking."
+  ],
+  [
+   "Where are you?",
+   "Southern Boulevard SE, Rio Rancho."
+  ]
+ ],
+ "photos": [
+  "1647140655214-e4a2d914971f",
+  "1503951914875-452162b0f3f1",
+  "1585747860715-2ba37e788b70",
+  "1621605815971-fbc98d665033"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#1E293B",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E3A8A",
+  "on": "#F8FAFC",
+  "acc": "#B91C1C"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "He is truly amazing great service, price, and conversation.",
+  "I couldn't be more happy with his haircut!",
+  "He is super friendly and efficient, not to mention incredibly patient with my little guys."
+ ]
+}
