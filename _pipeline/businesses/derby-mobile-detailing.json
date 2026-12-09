@@ -1,0 +1,223 @@
+{
+ "tz": "America/Chicago",
+ "slug": "derby-mobile-detailing",
+ "kind": "service",
+ "name": "Derby Mobile Detailing",
+ "h1": "Mobile car detailing in Derby and Wichita",
+ "sub": "Interior, exterior, paint correction and ceramic coating, done at your home or work. Book online.",
+ "cta": [
+  "Book online",
+  "https://derbydetailing.setmore.com/"
+ ],
+ "phone": "+13167946359",
+ "phone_disp": "(316) 794-6359",
+ "sms": false,
+ "email": "derbydetail17@gmail.com",
+ "instagram": "derby_detailing",
+ "address": "Mobile service in Derby, Wichita and nearby",
+ "area": "Derby and Wichita",
+ "rating": "5.0",
+ "reviews": "71",
+ "hours": [
+  [
+   "08:00",
+   "21:00"
+  ],
+  [
+   "08:00",
+   "21:00"
+  ],
+  [
+   "08:00",
+   "21:00"
+  ],
+  [
+   "08:00",
+   "21:00"
+  ],
+  [
+   "08:00",
+   "21:00"
+  ],
+  [
+   "08:00",
+   "21:00"
+  ],
+  [
+   "08:00",
+   "19:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page. Trucks, SUVs and vans cost a little more.",
+ "menu": [
+  [
+   "Basic",
+   [
+    [
+     "Basic exterior, car",
+     "1 hr",
+     "$59.99"
+    ],
+    [
+     "Basic interior, car",
+     "2 hr",
+     "$99.99"
+    ],
+    [
+     "Basic interior and exterior",
+     "3 hr 20 min",
+     "$179.99"
+    ]
+   ]
+  ],
+  [
+   "Full detail",
+   [
+    [
+     "Full interior, car",
+     "5 hr",
+     "$179.99"
+    ],
+    [
+     "Full exterior, car",
+     "3 hr 20 min",
+     "$249.99"
+    ],
+    [
+     "Full interior and exterior, car",
+     "5 hr",
+     "$349.99"
+    ],
+    [
+     "Full interior and exterior, truck/SUV/van",
+     "6 hr 40 min",
+     "$399.99"
+    ],
+    [
+     "Deep cleaning, car",
+     "8 hr 20 min",
+     "$399.99"
+    ]
+   ]
+  ],
+  [
+   "Add-ons",
+   [
+    [
+     "Upholstery shampoo and extraction",
+     "3 hr",
+     "$149.99"
+    ],
+    [
+     "Odor treatment",
+     "3 hr 20 min",
+     "$199.99"
+    ],
+    [
+     "Engine bay cleaning",
+     "2 hr",
+     "$89.99"
+    ],
+    [
+     "Headlight restoration",
+     "3 hr",
+     "$89.99"
+    ],
+    [
+     "Excessive pet hair removal",
+     "2 hr",
+     "$39.99"
+    ]
+   ]
+  ],
+  [
+   "Paint and ceramic",
+   [
+    [
+     "Machine polish and wax",
+     "5 hr",
+     "$249.99"
+    ],
+    [
+     "One-step paint correction",
+     "5 hr",
+     "$349.99"
+    ],
+    [
+     "One-step correction + 1-year ceramic",
+     "6 hr 40 min",
+     "$449.99"
+    ],
+    [
+     "Window ceramic coating",
+     "1 hr",
+     "$79.99"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a package and put your address in the notes."
+  ],
+  [
+   "Pay the deposit",
+   "$50 holds your time and comes off the total."
+  ],
+  [
+   "Detailed where it's parked",
+   "At your home or work."
+  ]
+ ],
+ "good": [
+  "Open every day from 8am.",
+  "$50 deposit counts toward the price."
+ ],
+ "faq": [
+  [
+   "Do you come to me?",
+   "Yes. Add your full address in the booking notes."
+  ],
+  [
+   "Is there a deposit?",
+   "Yes, $50. It is taken off your final total."
+  ],
+  [
+   "Can I reschedule?",
+   "Yes, with at least 24 hours' notice."
+  ],
+  [
+   "Can you get rid of smoke smell?",
+   "There is an odor treatment ($199.99) and a permanent ozone odor removal ($299.99)."
+  ]
+ ],
+ "photos": [
+  "1780558852670-3f49298ecc1f",
+  "1761312834150-4beefff097a7",
+  "1633014041037-f5446fb4ce99",
+  "1708805282683-50a060eba80f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E293B",
+  "on": "#FFFFFF",
+  "acc": "#B91C1C"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "8px",
+ "quotes": [
+  "Jeremy does a great job on my car.It looks like new when I get it back",
+  "Wow! Our vehicle was long overdue for an outside and inside detailing!",
+  "Great overall experience. Vehicle had a horrible smoke odor from previous owner."
+ ]
+}

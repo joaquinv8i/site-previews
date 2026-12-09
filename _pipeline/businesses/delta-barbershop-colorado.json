@@ -1,0 +1,134 @@
+{
+ "tz": "America/Denver",
+ "slug": "delta-barbershop-colorado",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Delta Barbershop",
+ "h1": "Barbershop on Main Street, Delta",
+ "sub": "Haircuts and fades seven days a week in downtown Delta, Colorado. Call or email to book.",
+ "cta": [
+  "Call to book",
+  null
+ ],
+ "phone": "+19702162235",
+ "phone_disp": "(970) 216-2235",
+ "sms": false,
+ "email": "fadedintentionsllc@gmail.com",
+ "instagram": "thedeltabarbershop",
+ "address": "246 Main St, Delta, CO 81416",
+ "area": "Delta",
+ "rating": "4.8",
+ "reviews": "79",
+ "hours": [
+  [
+   "08:30",
+   "19:00"
+  ],
+  [
+   "08:30",
+   "19:00"
+  ],
+  [
+   "08:30",
+   "19:00"
+  ],
+  [
+   "08:30",
+   "19:00"
+  ],
+  [
+   "08:30",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ]
+ ],
+ "menu_h": "Services",
+ "menu_intro": "Prices aren't online yet. Call the shop for a price.",
+ "menu": [
+  [
+   "At the shop",
+   [
+    [
+     "Haircuts",
+     null,
+     null
+    ],
+    [
+     "Fades",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Call or email",
+   "Ask for a time that suits you."
+  ],
+  [
+   "Sit down",
+   "Tell your barber the cut you want."
+  ],
+  [
+   "Walk out fresh",
+   "See you next time."
+  ]
+ ],
+ "good": [
+  "Open seven days a week.",
+  "Weekdays until 7pm."
+ ],
+ "faq": [
+  [
+   "How do I book?",
+   "Call (970) 216-2235 or email the shop. Online booking is paused for now."
+  ],
+  [
+   "Are you open on Sundays?",
+   "Yes, 9am to 5pm."
+  ],
+  [
+   "What if I miss my appointment?",
+   "A missed appointment without notice has to be paid before you book again. Cancel or move it ahead of time."
+  ],
+  [
+   "Where are you?",
+   "246 Main Street, Delta."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f",
+  "1585747860715-2ba37e788b70",
+  "1621605815971-fbc98d665033"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#1E293B",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#2563EB",
+  "on": "#FFFFFF",
+  "acc": "#C2410C"
+ },
+ "fonts": [
+  "Bebas+Neue",
+  "Source+Sans+3:wght@400;500;600"
+ ],
+ "hfont": "Bebas Neue",
+ "bfont": "Source Sans 3",
+ "radius": "0",
+ "quotes": [
+  "I really recommend this barber shop there work speaks for itself and they treat there clients with respect",
+  "Seth is my boii. Cut me up fresh will always be back",
+  "Aidan was great!"
+ ]
+}

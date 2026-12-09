@@ -1,0 +1,135 @@
+{
+ "tz": "America/Chicago",
+ "slug": "tail-spaw-grooming-wheaton",
+ "kind": "service",
+ "name": "Tail Spaw Grooming",
+ "h1": "Dog grooming in Wheaton",
+ "sub": "Baths, trims and full haircuts for dogs in a home grooming studio. Book online.",
+ "cta": [
+  "Book online",
+  "https://doggroomer.setmore.com/"
+ ],
+ "phone": "+16572485311",
+ "phone_disp": "(657) 248-5311",
+ "sms": true,
+ "email": "tailspawgrooming@gmail.com",
+ "instagram": "tailspawgrooming",
+ "address": "Home grooming studio in Wheaton, IL 60187",
+ "area": "Wheaton",
+ "rating": "5.0",
+ "reviews": "75",
+ "hours": [
+  [
+   "09:00",
+   "11:30"
+  ],
+  [
+   "09:00",
+   "11:30"
+  ],
+  [
+   "09:00",
+   "12:00"
+  ],
+  [
+   "09:00",
+   "11:30"
+  ],
+  [
+   "09:00",
+   "14:45"
+  ],
+  [
+   "09:00",
+   "14:45"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Price depends on your dog's size and coat. From the booking page.",
+ "menu": [
+  [
+   "Grooming",
+   [
+    [
+     "Mini groom: bath, dry, paws, sanitary, nails, face trim (no body haircut)",
+     "2 hr 10 min",
+     "$40 to $70"
+    ],
+    [
+     "Full groom: two-step bath, dry, paws, sanitary, ears, haircut or shave, nails",
+     "3 hr 10 min",
+     "$60 to $100"
+    ],
+    [
+     "Full groom with deshed, short or double coats",
+     "3 hr 10 min",
+     "$70 to $130"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Add your dog's breed and weight in the notes."
+  ],
+  [
+   "Drop off",
+   "Bring your dog at the booked time."
+  ],
+  [
+   "Pick up",
+   "Clean, trimmed and smelling fresh."
+  ]
+ ],
+ "good": [
+  "Mini groom from $40.",
+  "Not sure about your dog's coat? Call or text first."
+ ],
+ "faq": [
+  [
+   "Which groom is right for my dog?",
+   "The mini groom has no body haircut and isn't for shedding breeds. If unsure, call or text."
+  ],
+  [
+   "Can I bring more than one dog?",
+   "Yes. Call or text to book more than one."
+  ],
+  [
+   "What should I put in the booking?",
+   "Your dog's breed and weight."
+  ],
+  [
+   "How long does a groom take?",
+   "About 2 hours 10 minutes for a mini groom and 3 hours 10 minutes for a full groom."
+  ]
+ ],
+ "photos": [
+  "1772437883387-8076cf660c65",
+  "1561037404-61cd46aa615b",
+  "1534361960057-19889db9621e",
+  "1588943211346-0908a1fb0b01"
+ ],
+ "pal": {
+  "bg": "#FFF7ED",
+  "ink": "#7C2D12",
+  "soft": "#57534E",
+  "line": "#FED7AA",
+  "brand": "#1D4ED8",
+  "on": "#FFFFFF",
+  "acc": "#C2410C"
+ },
+ "fonts": [
+  "Varela+Round",
+  "Nunito+Sans:wght@400;600;700"
+ ],
+ "hfont": "Varela Round",
+ "bfont": "Nunito Sans",
+ "radius": "8px",
+ "quotes": [
+  "She does great work and they look just beautiful after their grooming visit.",
+  "Dog came home happy and looking good",
+  "My dog looked beautiful and smelled fresh and clean."
+ ]
+}

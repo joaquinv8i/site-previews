@@ -1,0 +1,201 @@
+{
+ "tz": "America/Chicago",
+ "slug": "sams-styles-barbershop-antioch",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Sam's Styles Barbershop",
+ "h1": "Barbershop and fragrance bar on Bell Road, Antioch",
+ "sub": "Fades, beard work, hot towel shaves, facials and custom fragrance in Nashville. Book online.",
+ "cta": [
+  "Book online",
+  "https://samsstylesbarbershop.setmore.com/"
+ ],
+ "phone": "+16153332000",
+ "phone_disp": "(615) 333-2000",
+ "sms": false,
+ "email": "samsbarber.styles@gmail.com",
+ "instagram": null,
+ "address": "1309 Bell Rd #215, Antioch, TN 37013",
+ "area": "Antioch, Nashville",
+ "rating": "4.9",
+ "reviews": "800+",
+ "hours": [
+  null,
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "11:00",
+   "18:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Haircut and beard, with hot towel and straight razor",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Haircut, full or fade, with razor lineup",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Taper only (sides and back)",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Kids haircut",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Razor head shave",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Head lineup",
+     "15 min",
+     "$15"
+    ]
+   ]
+  ],
+  [
+   "Beard and color",
+   [
+    [
+     "Head lineup and full beard trim",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Beard trim",
+     "20 min",
+     "$20"
+    ],
+    [
+     "Beard color (black or brown)",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Hair color, labor",
+     "30 min",
+     "$35"
+    ]
+   ]
+  ],
+  [
+   "Face and fragrance",
+   [
+    [
+     "Express facial",
+     "30 min",
+     "$60"
+    ],
+    [
+     "Steam deep facial",
+     "1 hr",
+     "$120"
+    ],
+    [
+     "Threading, face and eyebrows",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Make your own fragrance bottle",
+     "30 min",
+     "$40"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and time online, or call."
+  ],
+  [
+   "Get your cut",
+   "Fade, taper, beard or shave, finished with a razor lineup."
+  ],
+  [
+   "Pick a scent",
+   "Try the colognes or build a bottle of your own."
+  ]
+ ],
+ "good": [
+  "Open Sundays 11am to 6pm.",
+  "Fridays and Saturdays until 8pm.",
+  "Kids cuts $30."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "Book online to get your time, or call the shop."
+  ],
+  [
+   "Can I bring my own hair color?",
+   "Yes. Color is $35 labor with your own color. Bleach and highlights need a consultation first."
+  ],
+  [
+   "What is the fragrance bottle?",
+   "You choose the scents and the shop makes a bottle for you. It takes about 30 minutes."
+  ],
+  [
+   "Where are you?",
+   "1309 Bell Road, suite 215, Antioch."
+  ]
+ ],
+ "photos": [
+  "1621605815971-fbc98d665033",
+  "1585747860715-2ba37e788b70",
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#0F172A",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Cormorant:wght@600;700",
+  "Montserrat:wght@400;500;600"
+ ],
+ "hfont": "Cormorant",
+ "bfont": "Montserrat",
+ "radius": "0",
+ "quotes": [
+  "Very nice selection of colognes and perfumes.",
+  "Great customer service and great scents!"
+ ]
+}

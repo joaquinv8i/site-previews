@@ -197,3 +197,18 @@ braids lashes setmore|Phoenix Las Vegas Sacramento
 barber setmore|Bakersfield Visalia Modesto CA
 barbershop setmore|Spokane Kennewick Everett WA
 birdeye setmore|barber nails beauty CA AZ NV CO UT WA OR ID
+barber setmore|Columbus Cincinnati Cleveland OH
+nail salon setmore|VA MD DE
+barbershop setmore|Louisville Memphis Nashville
+nail salon setmore from google|KY TN AR MO
+barber setmore|Chicago Milwaukee Detroit Indianapolis
+salon setmore|OK KS NE IA
+barber setmore from google|GA NC SC VA
+nail spa setmore|PA NY MA OH
+barbershop setmore from google|OH MI IN KY
+hair salon setmore from google|TX OK LA
+nail salon setmore from google|IL WI MN MO
+setmore from google|barber salon AZ NV UT CO
+setmore from google|dog grooming auto repair detailing US
+setmore from google|lash braids nails barber PA WV DE
+setmore from google|tailor alterations shoe repair upholstery pet grooming US
