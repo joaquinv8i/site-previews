@@ -1,0 +1,157 @@
+{
+ "tz": "America/New_York",
+ "slug": "nail-room-by-saule-charlotte",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Nail Room by Saule",
+ "h1": "Russian manicure studio in Ballantyne, Charlotte",
+ "sub": "Russian manicures, hard gel, dry manicures and pedicures with non-toxic, hypoallergenic materials. Book online.",
+ "cta": [
+  "Book online",
+  "https://nailroombysaule.setmore.com/"
+ ],
+ "phone": "+17045206512",
+ "phone_disp": "(704) 520-6512",
+ "sms": true,
+ "email": "saule.nailroom@gmail.com",
+ "instagram": "nail_room_by_saule",
+ "address": "10722 Carmel Commons Blvd, Suite 440 (inside RH Beauty Permanent Makeup), Charlotte, NC 28226",
+ "area": "Ballantyne, Charlotte",
+ "rating": "5.0",
+ "reviews": "46",
+ "hours": [
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  null,
+  [
+   "09:00",
+   "17:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the studio's booking page.",
+ "menu": [
+  [
+   "Manicure",
+   [
+    [
+     "Manicure with hard gel and polish",
+     "2 hr",
+     "$90"
+    ],
+    [
+     "Hard gel extensions, short",
+     "2 hr",
+     "$110"
+    ],
+    [
+     "Hard gel extensions, medium",
+     "2 hr",
+     "$120"
+    ],
+    [
+     "Classic dry manicure, no polish",
+     "1 hr",
+     "$60"
+    ]
+   ]
+  ],
+  [
+   "Pedicure",
+   [
+    [
+     "Pedicure with hard gel and polish",
+     "1 hr 30 min",
+     "$100"
+    ],
+    [
+     "Classic pedicure, no polish",
+     "1 hr",
+     "$75"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Online, by text or in person. Slots fill quickly."
+  ],
+  [
+   "Russian manicure",
+   "Careful cuticle work and an e-file shape each nail to the cuticle edge."
+  ],
+  [
+   "Hard gel finish",
+   "Polish over hard gel, or a classic dry manicure."
+  ]
+ ],
+ "good": [
+  "Non-toxic, hypoallergenic materials, good for sensitive skin.",
+  "Open Sundays.",
+  "24 hours notice to cancel or reschedule."
+ ],
+ "faq": [
+  [
+   "What is a Russian manicure?",
+   "A dry manicure with careful cuticle treatment, where an electronic file shapes each nail to the cuticle edge."
+  ],
+  [
+   "How do I book?",
+   "Online, by text or in person. Book ahead, slots fill quickly."
+  ],
+  [
+   "Can I cancel?",
+   "Yes, with at least 24 hours notice."
+  ],
+  [
+   "Where are you?",
+   "Inside RH Beauty Permanent Makeup, Suite 440, 10722 Carmel Commons Boulevard."
+  ]
+ ],
+ "photos": [
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2",
+  "1632345031435-8727f6897d53",
+  "1604654894610-df63bc536371"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#0C0A09",
+  "soft": "#57534E",
+  "line": "#D6D3D1",
+  "brand": "#1C1917",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Cormorant:wght@600;700",
+  "Montserrat:wght@400;500;600"
+ ],
+ "hfont": "Cormorant",
+ "bfont": "Montserrat",
+ "radius": "0",
+ "quotes": [
+  "I had such a wonderful experience getting my nails done!",
+  "Saule does beautiful work - the best in Charlotte!",
+  "Saule is the best and is so talented and professional!"
+ ]
+}

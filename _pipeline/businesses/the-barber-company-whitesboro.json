@@ -1,0 +1,172 @@
+{
+ "tz": "America/New_York",
+ "slug": "the-barber-company-whitesboro",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "The Barber Company",
+ "h1": "Barbershop on Oriskany Boulevard, Whitesboro",
+ "sub": "Specialty fades, regular cuts, hot towel head shaves, beard work, kids and seniors. Book online.",
+ "cta": [
+  "Book online",
+  "https://thebarbercompany.setmore.com/"
+ ],
+ "phone": "+13158648456",
+ "phone_disp": "(315) 864-8456",
+ "sms": false,
+ "email": "thebarbercompanyny@gmail.com",
+ "instagram": null,
+ "address": "157 Oriskany Blvd, Whitesboro, NY 13492",
+ "area": "Whitesboro",
+ "rating": "4.9",
+ "reviews": "208",
+ "hours": [
+  null,
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "08:00",
+   "14:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "The Works: haircut, hot towel beard service and eyebrows",
+     "1 hr",
+     "$46"
+    ],
+    [
+     "Specialty haircut (skin fade, taper, burst fade)",
+     "30 min",
+     "$28"
+    ],
+    [
+     "Specialty haircut with beard",
+     "1 hr",
+     "$33"
+    ],
+    [
+     "Regular haircut (buzz cuts, gentleman's cuts)",
+     "30 min",
+     "$26"
+    ],
+    [
+     "Regular haircut with beard",
+     "45 min",
+     "$31"
+    ]
+   ]
+  ],
+  [
+   "Shaves",
+   [
+    [
+     "Hot towel head shave",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Hot towel head shave with beard",
+     "1 hr",
+     "$35"
+    ]
+   ]
+  ],
+  [
+   "Kids and seniors",
+   [
+    [
+     "Kids haircut, 8 and under",
+     "30 min",
+     "$21"
+    ],
+    [
+     "Senior haircut, 62 and over",
+     "30 min",
+     "$21"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and time online. Enter your first and last name."
+  ],
+  [
+   "Get your cut",
+   "Fade, regular cut, head shave or the works."
+  ],
+  [
+   "Come back",
+   "Kids and seniors cuts are $21."
+  ]
+ ],
+ "good": [
+  "Saturdays from 8am.",
+  "Kids and senior cuts $21.",
+  "Hot towel head shaves."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "Book online to get your time."
+  ],
+  [
+   "What if I can't make it?",
+   "A no call, no show is charged the cost of the service booked."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes. Kids 8 and under are $21."
+  ],
+  [
+   "Where are you?",
+   "157 Oriskany Boulevard, Whitesboro."
+  ]
+ ],
+ "photos": [
+  "1621605815971-fbc98d665033",
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f",
+  "1585747860715-2ba37e788b70"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E293B",
+  "on": "#FFFFFF",
+  "acc": "#B91C1C"
+ },
+ "fonts": [
+  "Syncopate:wght@700",
+  "Space+Mono:wght@400;700"
+ ],
+ "hfont": "Syncopate",
+ "bfont": "Space Mono",
+ "radius": "0",
+ "quotes": [
+  "Been using The Barber Company exclusively for my hair cuts for 3x years."
+ ]
+}

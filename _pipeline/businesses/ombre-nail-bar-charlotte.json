@@ -1,0 +1,225 @@
+{
+ "tz": "America/New_York",
+ "slug": "ombre-nail-bar-charlotte",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Ombre Nail Bar",
+ "h1": "Nail salon on South Boulevard, Charlotte",
+ "sub": "Ombre powder, acrylic gel, SNS dip, gel manicures, organic pedicures and waxing. Open 7 days. Book online.",
+ "cta": [
+  "Book online",
+  "https://ombrenailbar.setmore.com/"
+ ],
+ "phone": "+17045953621",
+ "phone_disp": "(704) 595-3621",
+ "sms": false,
+ "email": "markvu@icloud.com",
+ "instagram": null,
+ "address": "5125 South Blvd, Charlotte, NC 28217",
+ "area": "South Boulevard, Charlotte",
+ "rating": "4.5",
+ "reviews": "2,300+",
+ "hours": [
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "12:00",
+   "18:00"
+  ]
+ ],
+ "menu_h": "Services",
+ "menu_intro": "Services from the salon's booking page. Ask the salon for current prices.",
+ "menu": [
+  [
+   "Nails",
+   [
+    [
+     "Acrylic gel full set",
+     null,
+     null
+    ],
+    [
+     "Acrylic gel fill",
+     null,
+     null
+    ],
+    [
+     "Ombre powder set",
+     null,
+     null
+    ],
+    [
+     "Ombre powder fill, 1 or 2 colors",
+     null,
+     null
+    ],
+    [
+     "SNS dipping set",
+     null,
+     null
+    ],
+    [
+     "SNS dipping ombre or pink and white",
+     null,
+     null
+    ],
+    [
+     "Gel manicure",
+     null,
+     null
+    ],
+    [
+     "Deluxe manicure",
+     null,
+     null
+    ],
+    [
+     "Gel polish on nails or toes",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Classic pedicure",
+     null,
+     null
+    ],
+    [
+     "Deluxe pedicure",
+     null,
+     null
+    ],
+    [
+     "Pearl pedicure",
+     null,
+     null
+    ],
+    [
+     "Organic pedicure",
+     null,
+     null
+    ],
+    [
+     "Heavenly pedicure",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Eyebrows, chin, cheeks or full face",
+     null,
+     null
+    ],
+    [
+     "Underarms, half or full arms",
+     null,
+     null
+    ],
+    [
+     "Bikini or Brazilian",
+     null,
+     null
+    ],
+    [
+     "Half or full legs",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick your services online."
+  ],
+  [
+   "Want a favorite tech?",
+   "Call (704) 595-3621 to ask for them."
+  ],
+  [
+   "Relax",
+   "Finish with an organic, pearl or heavenly pedicure."
+  ]
+ ],
+ "good": [
+  "Open 7 days, Sundays 12pm to 6pm.",
+  "Over 2,300 Google reviews.",
+  "Waxing as well as nails."
+ ],
+ "faq": [
+  [
+   "Can I choose my nail tech?",
+   "Yes. Call the salon to request a favorite tech. Online bookings are assigned a tech."
+  ],
+  [
+   "Are you open Sunday?",
+   "Yes, 12pm to 6pm."
+  ],
+  [
+   "Do you do waxing?",
+   "Yes, from eyebrows to full legs."
+  ],
+  [
+   "Where are you?",
+   "5125 South Boulevard, Charlotte."
+  ]
+ ],
+ "photos": [
+  "1775500835259-d3b3f6d6e2f2",
+  "1604654894610-df63bc536371",
+  "1610992015762-45dca7fa3a85",
+  "1632345031435-8727f6897d53"
+ ],
+ "pal": {
+  "bg": "#FDF8F6",
+  "ink": "#1F1A1C",
+  "soft": "#5B5257",
+  "line": "#EDE4E0",
+  "brand": "#BE185D",
+  "on": "#FFFFFF",
+  "acc": "#BE185D"
+ },
+ "fonts": [
+  "Playfair+Display:wght@600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Very respectful everyone has smiles and they do very great",
+  "Awesome service! I use regular polish and she did amazing!",
+  "Very nice place to get mani pedi. Kim is the best for pedicures and Tam is best for manicures."
+ ]
+}

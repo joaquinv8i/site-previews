@@ -1,0 +1,158 @@
+{
+ "tz": "America/New_York",
+ "slug": "straight-ahead-barbershop-greensburg",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Straight Ahead Barbershop",
+ "h1": "Barbershop on Arch Avenue, Greensburg",
+ "sub": "Fades, tapers, basic cuts and beard work. Cash only. Book online.",
+ "cta": [
+  "Book online",
+  "https://straightahead.setmore.com/"
+ ],
+ "phone": "+17246104116",
+ "phone_disp": "(724) 610-4116",
+ "sms": false,
+ "email": "straightaheadbarber@gmail.com",
+ "instagram": "the_straight_ahead_barbershop",
+ "address": "204 Arch Ave, Greensburg, PA 15601",
+ "area": "Greensburg",
+ "rating": "5.0",
+ "reviews": "429",
+ "hours": [
+  null,
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "15:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page. Cash only.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "First time service",
+     "45 min",
+     "$20"
+    ],
+    [
+     "Basic haircut",
+     "30 min",
+     "$20"
+    ],
+    [
+     "Taper fade",
+     "40 min",
+     "$25"
+    ],
+    [
+     "Skin fade",
+     "40 min",
+     "$25"
+    ]
+   ]
+  ],
+  [
+   "Beard",
+   [
+    [
+     "Beard service",
+     "25 min",
+     "$20"
+    ],
+    [
+     "Basic haircut and beard",
+     "45 min",
+     "$30"
+    ],
+    [
+     "Skin or taper fade and beard",
+     "55 min",
+     "$35"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and time online."
+  ],
+  [
+   "Get your cut",
+   "Fade, taper, basic cut or beard work."
+  ],
+  [
+   "Pay cash",
+   "The shop takes cash only."
+  ]
+ ],
+ "good": [
+  "First visit is $20.",
+  "Open Saturdays 9am to 3pm.",
+  "Cash only."
+ ],
+ "faq": [
+  [
+   "Do you take cards?",
+   "No. Payment is cash only."
+  ],
+  [
+   "What if I miss my appointment?",
+   "A no call, no show is charged half the service price at your next visit."
+  ],
+  [
+   "Are you open Saturday?",
+   "Yes, 9am to 3pm. Closed Sunday and Monday."
+  ],
+  [
+   "Where are you?",
+   "204 Arch Avenue, Greensburg."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1585747860715-2ba37e788b70",
+  "1621605815971-fbc98d665033",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#FEF2F2",
+  "ink": "#7F1D1D",
+  "soft": "#475569",
+  "line": "#FECACA",
+  "brand": "#B91C1C",
+  "on": "#FFFFFF",
+  "acc": "#B91C1C"
+ },
+ "fonts": [
+  "Bebas+Neue",
+  "Source+Sans+3:wght@400;600;700"
+ ],
+ "hfont": "Bebas Neue",
+ "bfont": "Source Sans 3",
+ "radius": "0",
+ "quotes": [
+  "Excellent hair haircut! It was done exactly the way I wanted it.",
+  "Top notch barber"
+ ]
+}

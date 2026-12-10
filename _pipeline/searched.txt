@@ -212,3 +212,14 @@ setmore from google|barber salon AZ NV UT CO
 setmore from google|dog grooming auto repair detailing US
 setmore from google|lash braids nails barber PA WV DE
 setmore from google|tailor alterations shoe repair upholstery pet grooming US
+barbershop setmore from google|MA
+nail salon setmore|MN IA
+hair salon setmore|LA MS
+barber shop setmore from google|VA
+barbershop setmore from google|MI WI
+nail salon setmore from google|SC GA NC
+dog grooming setmore from google|OH PA MI
+barbershop setmore from google|TN KY AL
+lash brow setmore from google|TX AZ
+hair salon braids setmore from google|OH IN IL
+barber setmore from google|NY NJ CT

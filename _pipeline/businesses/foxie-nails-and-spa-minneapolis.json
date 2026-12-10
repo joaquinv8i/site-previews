@@ -1,0 +1,273 @@
+{
+ "tz": "America/Chicago",
+ "slug": "foxie-nails-and-spa-minneapolis",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Foxie Nails and Spa",
+ "h1": "Nail salon on Riverdale Boulevard, Minneapolis",
+ "sub": "Gel-X, acrylic, dip, liquid gel, gel manicures and spa pedicures. Open 7 days. Book online.",
+ "cta": [
+  "Book online",
+  "https://foxienailsandspa.setmore.com/"
+ ],
+ "phone": "+19527697975",
+ "phone_disp": "(952) 769-7975",
+ "sms": true,
+ "email": "foxie_nails_spa@icloud.com",
+ "instagram": null,
+ "address": "12784 Riverdale Blvd, Minneapolis, MN 55448",
+ "area": "Minneapolis",
+ "rating": "4.8",
+ "reviews": "152",
+ "hours": [
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "11:00",
+   "17:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the salon's booking page.",
+ "menu": [
+  [
+   "Gel-X",
+   [
+    [
+     "Gel-X set",
+     null,
+     "$75"
+    ],
+    [
+     "Gel-X fill",
+     null,
+     "$65"
+    ],
+    [
+     "Gel-X with French, chrome or cat-eye",
+     null,
+     "$90"
+    ],
+    [
+     "Gel-X with ombre",
+     null,
+     "$95"
+    ]
+   ]
+  ],
+  [
+   "Acrylic and dip",
+   [
+    [
+     "Acrylic full set",
+     null,
+     "$65"
+    ],
+    [
+     "Acrylic fill",
+     null,
+     "$55"
+    ],
+    [
+     "Dip overlay set",
+     null,
+     "$55"
+    ],
+    [
+     "Dip extension set",
+     null,
+     "$65"
+    ]
+   ]
+  ],
+  [
+   "Liquid gel",
+   [
+    [
+     "Liquid gel overlay set",
+     null,
+     "$70"
+    ],
+    [
+     "Liquid gel extension",
+     null,
+     "$80"
+    ],
+    [
+     "Liquid gel fill",
+     null,
+     "$65"
+    ]
+   ]
+  ],
+  [
+   "Manicures",
+   [
+    [
+     "Gel manicure",
+     null,
+     "$40"
+    ],
+    [
+     "French, cat-eye or chrome gel manicure",
+     null,
+     "$55"
+    ],
+    [
+     "Ombre gel manicure",
+     null,
+     "$60"
+    ]
+   ]
+  ],
+  [
+   "Pedicures (regular polish / gel)",
+   [
+    [
+     "Basic",
+     null,
+     "$40 / $55"
+    ],
+    [
+     "Cosmo",
+     null,
+     "$50 / $65"
+    ],
+    [
+     "Lavender",
+     null,
+     "$60 / $75"
+    ],
+    [
+     "Citrus",
+     null,
+     "$75 / $90"
+    ],
+    [
+     "Milk and honey",
+     null,
+     "$95 / $110"
+    ],
+    [
+     "Coffee",
+     null,
+     "$115 / $130"
+    ],
+    [
+     "Foxie's Rose",
+     null,
+     "$135 / $150"
+    ]
+   ]
+  ],
+  [
+   "Combos",
+   [
+    [
+     "Mani and pedi, regular polish",
+     null,
+     "$70"
+    ],
+    [
+     "Gel mani and gel pedi",
+     null,
+     "$95"
+    ],
+    [
+     "Acrylic full set and basic pedi",
+     null,
+     "$100"
+    ],
+    [
+     "Gel-X and basic pedi",
+     null,
+     "$110"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick your service online, or call or text the salon."
+  ],
+  [
+   "Choose your set",
+   "Gel-X, acrylic, dip, liquid gel or a gel manicure."
+  ],
+  [
+   "Add a pedicure",
+   "Seven pedicures, from basic to Foxie's Rose."
+  ]
+ ],
+ "good": [
+  "Open 7 days, until 8pm Monday to Saturday.",
+  "Running late? Call or text (952) 769-7975.",
+  "Combo deals for nails and pedicure."
+ ],
+ "faq": [
+  [
+   "What if I'm running late?",
+   "Call or text the salon. With no call or text within 10 minutes, you are taken as a walk-in."
+  ],
+  [
+   "Are you open Sunday?",
+   "Yes, 11am to 5pm."
+  ],
+  [
+   "Which pedicures do you have?",
+   "Basic, Cosmo, Lavender, Citrus, Milk and honey, Coffee and Foxie's Rose, with regular polish or gel."
+  ],
+  [
+   "Where are you?",
+   "12784 Riverdale Boulevard, Minneapolis."
+  ]
+ ],
+ "photos": [
+  "1604654894610-df63bc536371",
+  "1632345031435-8727f6897d53",
+  "1775500835259-d3b3f6d6e2f2",
+  "1610992015762-45dca7fa3a85"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#6B4A5E",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Playfair+Display:wght@600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Amazing experience, very friendly and helpful! Accommodated my needs, highly recommend!"
+ ]
+}
