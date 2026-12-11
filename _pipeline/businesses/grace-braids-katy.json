@@ -1,0 +1,277 @@
+{
+ "tz": "America/Chicago",
+ "slug": "grace-braids-katy",
+ "kind": "service",
+ "book_h": "How to book",
+ "name": "Grace Braids Katy",
+ "h1": "Braiding studio in Katy",
+ "sub": "Knotless, box braids, boho, twists, feed-ins and kids braids in a home studio. Book online.",
+ "cta": [
+  "Book online",
+  "https://gracebraidskaty.setmore.com/"
+ ],
+ "phone": "+12819409287",
+ "phone_disp": "(281) 940-9287",
+ "sms": true,
+ "email": "braidedbygracey@gmail.com",
+ "instagram": "gracebraidskaty",
+ "address": "Home braiding studio near Park Row Dr, Katy, TX 77449",
+ "area": "Katy",
+ "rating": "4.9",
+ "reviews": "83",
+ "hours": [
+  [
+   "07:00",
+   "19:00"
+  ],
+  [
+   "07:00",
+   "16:00"
+  ],
+  [
+   "07:00",
+   "19:00"
+  ],
+  [
+   "07:00",
+   "16:00"
+  ],
+  [
+   "07:00",
+   "19:00"
+  ],
+  [
+   "07:00",
+   "19:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page. Hair is not provided.",
+ "menu": [
+  [
+   "Knotless",
+   [
+    [
+     "Large, shoulder length",
+     "3 hr 20 min",
+     "$130"
+    ],
+    [
+     "Large, mid-back",
+     "3 hr 20 min",
+     "$150"
+    ],
+    [
+     "Medium, shoulder length",
+     "4 hr 30 min",
+     "$180"
+    ],
+    [
+     "Medium, mid-back",
+     "5 hr",
+     "$200"
+    ],
+    [
+     "Medium, waist length",
+     "6 hr",
+     "$220"
+    ],
+    [
+     "Small knotless",
+     "9 hr 20 min",
+     "$250"
+    ],
+    [
+     "Knotless pixie cut",
+     "4 hr",
+     "$120"
+    ]
+   ]
+  ],
+  [
+   "Box braids",
+   [
+    [
+     "Large, mid-back",
+     "5 hr",
+     "$130"
+    ],
+    [
+     "Large, waist length",
+     "6 hr",
+     "$160"
+    ],
+    [
+     "Medium, shoulder length",
+     "5 hr 30 min",
+     "$160"
+    ],
+    [
+     "Medium, waist length",
+     "6 hr",
+     "$220"
+    ]
+   ]
+  ],
+  [
+   "Boho",
+   [
+    [
+     "Medium boho bob",
+     "5 hr",
+     "$200"
+    ],
+    [
+     "Medium boho knotless, mid-back",
+     "6 hr",
+     "$230"
+    ]
+   ]
+  ],
+  [
+   "Twists, cornrows and feed-ins",
+   [
+    [
+     "Natural cornrows",
+     "1 hr 30 min",
+     "$50"
+    ],
+    [
+     "2 feed-in braids",
+     "2 hr",
+     "$60"
+    ],
+    [
+     "Stitch braids (6 to 8)",
+     "4 hr",
+     "$100"
+    ],
+    [
+     "Medium feed-in braids",
+     "4 hr",
+     "$150"
+    ],
+    [
+     "Natural two strand twists",
+     "4 hr",
+     "$120"
+    ],
+    [
+     "Large Senegalese twists, mid-back",
+     "4 hr",
+     "$180"
+    ],
+    [
+     "Medium knotless Senegalese twists",
+     "6 hr",
+     "$200"
+    ]
+   ]
+  ],
+  [
+   "Kids (7 to 11)",
+   [
+    [
+     "Kids feed-in",
+     "4 hr",
+     "$85"
+    ],
+    [
+     "Kids box braids",
+     "4 hr",
+     "$130"
+    ],
+    [
+     "Kids knotless",
+     "5 hr",
+     "$130"
+    ],
+    [
+     "Kids boho",
+     "4 hr",
+     "$150"
+    ]
+   ]
+  ],
+  [
+   "Braiding classes",
+   [
+    [
+     "Beginner one-on-one class ($75 deposit)",
+     "3 hr",
+     "$150"
+    ],
+    [
+     "Advanced masterclass ($100 deposit)",
+     "3 hr",
+     "$200"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a style and length."
+  ],
+  [
+   "Pay the deposit",
+   "$20 by Zelle confirms your spot."
+  ],
+  [
+   "Bring your hair",
+   "Hair is not provided. Come alone."
+  ]
+ ],
+ "good": [
+  "A $20 non-refundable deposit by Zelle confirms your appointment.",
+  "Hair is not provided.",
+  "No extra guests: it's a home studio."
+ ],
+ "faq": [
+  [
+   "Is hair included?",
+   "No. Bring your own braiding hair."
+  ],
+  [
+   "How do I confirm my appointment?",
+   "With a $20 non-refundable deposit by Zelle."
+  ],
+  [
+   "Do you braid kids' hair?",
+   "Yes, ages 7 to 11: box braids, knotless, boho and feed-ins."
+  ],
+  [
+   "Can I bring someone with me?",
+   "No extra guests. It's a home-based studio."
+  ]
+ ],
+ "photos": [
+  "1757866332992-723bf8d6169c",
+  "1757866332661-d82bb649dbb8",
+  "1757866332729-c04470c57a43",
+  "1614173968962-0e61c5ed196f"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#831843",
+  "on": "#FFFFFF",
+  "acc": "#BE185D"
+ },
+ "fonts": [
+  "Playfair+Display:wght@400;500;600;700",
+  "Inter:wght@400;600;700"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "8px",
+ "quotes": [
+  "Braid by Grace was a great experience.",
+  "My hair came out perfect.",
+  "My hair came out beautifully and did not take long at all."
+ ]
+}

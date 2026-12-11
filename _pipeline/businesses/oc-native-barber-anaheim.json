@@ -1,0 +1,159 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "oc-native-barber-anaheim",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "OC Native Barbershop",
+ "h1": "Barbershop on South Anaheim Boulevard, Anaheim",
+ "sub": "Haircuts, scissor cuts, beard work and hot towel shaves. Book online.",
+ "cta": [
+  "Book online",
+  "https://ocnativebarber.setmore.com/"
+ ],
+ "phone": "+17143105735",
+ "phone_disp": "(714) 310-5735",
+ "sms": false,
+ "email": "ocnativebarber@gmail.com",
+ "instagram": "ocnativebarbershop",
+ "address": "50 S Anaheim Blvd, Ste 90, Anaheim, CA 92805",
+ "area": "Anaheim",
+ "rating": "5.0",
+ "reviews": "203",
+ "hours": [
+  null,
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "15:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Haircut (returning clients, same cut, beard not included)",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Scissor cut and style (first visit or detailed scissor work)",
+     "45 min",
+     "$55"
+    ],
+    [
+     "Haircut and beard",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "Haircut with hot towel shave",
+     "1 hr",
+     "$80"
+    ]
+   ]
+  ],
+  [
+   "Beard and extras",
+   [
+    [
+     "Beard line-up and trim",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Enhancements, added to a beard service",
+     null,
+     "$5"
+    ],
+    [
+     "VIP: haircut, beard, hot towel, enhancements or designs, facial massage, blackhead extraction, mini exfoliation",
+     "1 hr 15 min",
+     "$150"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Get your cut",
+   "Cut, beard work or a hot towel shave."
+  ],
+  [
+   "Leave fresh",
+   "Book your next visit before you go."
+  ]
+ ],
+ "good": [
+  "Open Tuesday to Saturday.",
+  "First visit or a detailed scissor cut: book the scissor cut and style.",
+  "A no-show or late cancel is charged $20."
+ ],
+ "faq": [
+  [
+   "Are you open Mondays?",
+   "No. The shop is open Tuesday to Friday 10am to 7pm and Saturday 9am to 3pm."
+  ],
+  [
+   "Which service should I book on my first visit?",
+   "The scissor cut and style. The regular haircut is for returning clients getting the same cut."
+  ],
+  [
+   "What if I can't make it?",
+   "Cancel ahead. A no-show or missed appointment is charged $20."
+  ],
+  [
+   "Where are you?",
+   "50 South Anaheim Boulevard, Suite 90, Anaheim."
+  ]
+ ],
+ "photos": [
+  "1792523227995-9ac04cf1d94d",
+  "1759134198561-e2041049419c",
+  "1775494165568-42c0fbb4c782",
+  "1585747860715-2ba37e788b70"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#0C0A09",
+  "soft": "#475569",
+  "line": "#D6D3D1",
+  "brand": "#1C1917",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Playfair+Display:wght@400;500;600;700",
+  "Inter:wght@400;600;700"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "This is by far the cleanest shops he's worked out of.",
+  "I drive over 25 mins just to come here since they are so good.",
+  "Kevin took really good care of me. Definitely recommend!!"
+ ]
+}

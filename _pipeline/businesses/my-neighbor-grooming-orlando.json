@@ -1,0 +1,193 @@
+{
+ "tz": "America/New_York",
+ "slug": "my-neighbor-grooming-orlando",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "My Neighbor Grooming",
+ "h1": "Dog grooming on Americana Boulevard, Orlando",
+ "sub": "Baths, mini grooms, full grooms and nail filing for small, medium and large dogs. Book online.",
+ "cta": [
+  "Book online",
+  "https://myneighborgrooming.setmore.com/"
+ ],
+ "phone": "+17074891383",
+ "phone_disp": "(707) 489-1383",
+ "sms": true,
+ "email": "luvithservices@gmail.com",
+ "instagram": null,
+ "address": "2433 Americana Blvd, Orlando, FL 32839",
+ "area": "Orlando",
+ "rating": "5.0",
+ "reviews": "25",
+ "hours": [
+  [
+   "08:30",
+   "17:00"
+  ],
+  [
+   "08:30",
+   "17:00"
+  ],
+  [
+   "08:30",
+   "17:00"
+  ],
+  null,
+  null,
+  null,
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page, by dog size.",
+ "menu": [
+  [
+   "Full grooming",
+   [
+    [
+     "Small",
+     "1 hr 30 min",
+     "$75"
+    ],
+    [
+     "Medium",
+     "2 hr",
+     "$85"
+    ],
+    [
+     "Large",
+     "2 hr 30 min",
+     "$95"
+    ]
+   ]
+  ],
+  [
+   "Mini grooming",
+   [
+    [
+     "Small",
+     "45 min",
+     "$65"
+    ],
+    [
+     "Medium",
+     "1 hr",
+     "$75"
+    ],
+    [
+     "Large",
+     "1 hr 30 min",
+     "$85"
+    ]
+   ]
+  ],
+  [
+   "Bath",
+   [
+    [
+     "Small",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Medium",
+     "45 min",
+     "$65"
+    ],
+    [
+     "Large",
+     "1 hr",
+     "$75"
+    ],
+    [
+     "Special bath for Nordic or double-coated dogs (price depends on size and coat)",
+     "2 hr",
+     "from $120"
+    ]
+   ]
+  ],
+  [
+   "Nail filing",
+   [
+    [
+     "Small",
+     "15 min",
+     "$10"
+    ],
+    [
+     "Medium",
+     "20 min",
+     "$15"
+    ],
+    [
+     "Large",
+     "25 min",
+     "$20"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick the service and your dog's size."
+  ],
+  [
+   "Drop off",
+   "Bring your dog to Americana Boulevard."
+  ],
+  [
+   "Pick up",
+   "Take home a clean, happy dog."
+  ]
+ ],
+ "good": [
+  "Open Monday to Wednesday, 8:30am to 5pm.",
+  "Prices by dog size: small, medium and large.",
+  "Special bath for Nordic and double-coated dogs."
+ ],
+ "faq": [
+  [
+   "How much is a full groom?",
+   "$75 for a small dog, $85 medium, $95 large."
+  ],
+  [
+   "Do you groom huskies and other double-coated dogs?",
+   "Yes, with the special bath, from $120. The final price depends on size and coat."
+  ],
+  [
+   "What days are you open?",
+   "Monday to Wednesday, 8:30am to 5pm."
+  ],
+  [
+   "Where are you?",
+   "2433 Americana Boulevard, Orlando."
+  ]
+ ],
+ "photos": [
+  "1772437883387-8076cf660c65",
+  "1561037404-61cd46aa615b",
+  "1534361960057-19889db9621e",
+  "1588943211346-0908a1fb0b01"
+ ],
+ "pal": {
+  "bg": "#FFF7ED",
+  "ink": "#9A3412",
+  "soft": "#475569",
+  "line": "#FED7AA",
+  "brand": "#9A3412",
+  "on": "#FFFFFF",
+  "acc": "#C2410C"
+ },
+ "fonts": [
+  "Varela+Round",
+  "Nunito+Sans:wght@400;600;700"
+ ],
+ "hfont": "Varela Round",
+ "bfont": "Nunito Sans",
+ "radius": "0",
+ "quotes": [
+  "Very professional",
+  "This was a great experience. She did a wonderful job on my dog Benji.",
+  "Beth hace un Gran Trabajo con mucho amor 🧡 la Recomiendo 100%"
+ ]
+}

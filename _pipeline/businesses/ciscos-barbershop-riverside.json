@@ -1,0 +1,155 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "ciscos-barbershop-riverside",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Cisco's Barbershop",
+ "h1": "Barbershop on Adams Street, Riverside",
+ "sub": "Haircuts, beard line-ups and hot towel shaves, seven days a week. Book online.",
+ "cta": [
+  "Book online",
+  "https://ciscosbarbershop.setmore.com/"
+ ],
+ "phone": "+19512998725",
+ "phone_disp": "(951) 299-8725",
+ "sms": false,
+ "email": "jessicafrancisco08@gmail.com",
+ "instagram": null,
+ "address": "3501 Adams St, Ste 300, Riverside, CA 92504",
+ "area": "Riverside",
+ "rating": "4.9",
+ "reviews": "255",
+ "hours": [
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "10:00",
+   "16:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Haircut",
+     "40 min",
+     "$35"
+    ],
+    [
+     "Haircut and beard",
+     "1 hr",
+     "$45"
+    ],
+    [
+     "Haircut and hot towel shave",
+     "1 hr",
+     "$50"
+    ]
+   ]
+  ],
+  [
+   "Beard and shave",
+   [
+    [
+     "Beard line-up and trim",
+     "30 min",
+     "$20"
+    ],
+    [
+     "Hot towel shave",
+     "30 min",
+     "$25"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Get your cut",
+   "Haircut, beard line-up or a hot towel shave."
+  ],
+  [
+   "Come back",
+   "Book your next cut before you leave."
+  ]
+ ],
+ "good": [
+  "Open seven days a week.",
+  "Haircuts from $35.",
+  "Friday open until 7pm."
+ ],
+ "faq": [
+  [
+   "Are you open on Sunday?",
+   "Yes, 10am to 4pm."
+  ],
+  [
+   "How much is a haircut?",
+   "$35. Haircut and beard is $45."
+  ],
+  [
+   "How long does a haircut take?",
+   "Book 40 minutes for a haircut, an hour with beard or a hot towel shave."
+  ],
+  [
+   "Where are you?",
+   "3501 Adams Street, Suite 300, Riverside."
+  ]
+ ],
+ "photos": [
+  "1761064039763-0d9aa5124510",
+  "1503951914875-452162b0f3f1",
+  "1621605815971-fbc98d665033",
+  "1792735207154-5af8a6e4d1a9"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#1E3A8A",
+  "soft": "#475569",
+  "line": "#BFDBFE",
+  "brand": "#1E3A8A",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Abril+Fatface",
+  "Merriweather:wght@400;700"
+ ],
+ "hfont": "Abril Fatface",
+ "bfont": "Merriweather",
+ "radius": "0",
+ "quotes": [
+  "10/10 recommend",
+  "Amazing place 10/10 would recommend!",
+  "Been going to Cisco's for over 5 years, Great barber very punctual and consistent."
+ ]
+}

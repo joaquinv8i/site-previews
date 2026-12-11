@@ -1,0 +1,137 @@
+{
+ "tz": "America/Chicago",
+ "slug": "revived-reflections-hudson-oaks",
+ "kind": "service",
+ "book_h": "How to book",
+ "name": "Revived Reflections",
+ "h1": "Mobile car detailing in Parker County",
+ "sub": "Exterior, interior and full details at your home or work. Based in Hudson Oaks. Book online.",
+ "cta": [
+  "Book online",
+  "https://revivedreflections.setmore.com/"
+ ],
+ "phone": "+18173745628",
+ "phone_disp": "(817) 374-5628",
+ "sms": true,
+ "email": "revivedreflectionsteam@gmail.com",
+ "instagram": "revivedreflectionsdetails",
+ "address": "Mobile service across Parker County, based in Hudson Oaks, TX 76087",
+ "area": "Parker County",
+ "rating": "5.0",
+ "reviews": "62",
+ "hours": [
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  null
+ ],
+ "menu_h": "Packages",
+ "menu_intro": "Three kinds of detail. Ask for a price for your vehicle.",
+ "menu": [
+  [
+   "Detail packages",
+   [
+    [
+     "Exterior detail",
+     null,
+     null
+    ],
+    [
+     "Interior detail",
+     null,
+     null
+    ],
+    [
+     "Full detail, inside and out",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a day and time online."
+  ],
+  [
+   "We come to you",
+   "Your driveway or your work parking lot."
+  ],
+  [
+   "Drive a clean car",
+   "Inside, outside or both."
+  ]
+ ],
+ "good": [
+  "We come to you anywhere in Parker County.",
+  "Open Monday to Saturday, 9am to 6pm.",
+  "Interior, exterior and full detail packages."
+ ],
+ "faq": [
+  [
+   "Do I need to bring my car somewhere?",
+   "No. Revived Reflections comes to you."
+  ],
+  [
+   "Where do you work?",
+   "Parker County, Texas. Based in Hudson Oaks."
+  ],
+  [
+   "When are you open?",
+   "Monday to Saturday, 9am to 6pm. Closed Sunday."
+  ],
+  [
+   "How much is a detail?",
+   "It depends on the package and your vehicle. Call or text for a price."
+  ]
+ ],
+ "photos": [
+  "1780558852670-3f49298ecc1f",
+  "1761312834150-4beefff097a7",
+  "1633014041037-f5446fb4ce99",
+  "1708805282683-50a060eba80f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E293B",
+  "on": "#FFFFFF",
+  "acc": "#DC2626"
+ },
+ "fonts": [
+  "Outfit:wght@400;500;600;700",
+  "Rubik:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Rubik",
+ "radius": "8px",
+ "quotes": [
+  "Did a great job cleaning my Honda!",
+  "Very professional service. Arrived on time. Provided a great interior detail for a fair price.",
+  "made the inside of my truck look better than new."
+ ]
+}
