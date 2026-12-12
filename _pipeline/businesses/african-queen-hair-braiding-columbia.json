@@ -1,0 +1,231 @@
+{
+ "tz": "America/New_York",
+ "slug": "african-queen-hair-braiding-columbia",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "African Queen Hair Braiding",
+ "h1": "Hair braiding on Metze Road, Columbia",
+ "sub": "Box braids, knotless, boho, Senegalese and kinky twists, Fulani braids, crochet and sew-ins. Book online.",
+ "cta": [
+  "Book online",
+  "https://aqueenhair.setmore.com/"
+ ],
+ "phone": "+18035679594",
+ "phone_disp": "(803) 567-9594",
+ "sms": true,
+ "email": "africanhaircolumbia@gmail.com",
+ "instagram": null,
+ "address": "1212 Metze Rd, Columbia, SC 29210",
+ "area": "Columbia",
+ "rating": "4.5",
+ "reviews": "107",
+ "hours": null,
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the booking page, by size and length.",
+ "menu": [
+  [
+   "Box braids",
+   [
+    [
+     "Large, shoulder / bra / waist",
+     null,
+     "$180 / $200 / $230"
+    ],
+    [
+     "Medium, shoulder / bra / waist",
+     null,
+     "$200 / $230 / $250"
+    ],
+    [
+     "Small, shoulder / bra / waist",
+     null,
+     "$230 / $260 / $300"
+    ],
+    [
+     "Boho medium, shoulder / bra / waist",
+     null,
+     "$200 / $250 / $300"
+    ],
+    [
+     "Boho small, shoulder / bra / waist",
+     null,
+     "$250 / $300 / $350"
+    ]
+   ]
+  ],
+  [
+   "Knotless braids",
+   [
+    [
+     "Medium, shoulder / bra / waist",
+     null,
+     "$180 / $200 / $250"
+    ],
+    [
+     "Small, shoulder / bra / waist",
+     null,
+     "$250 / $300 / $350"
+    ],
+    [
+     "Boho medium, shoulder / bra / waist",
+     null,
+     "$200 / $300 / $350"
+    ],
+    [
+     "Boho small, bra length",
+     null,
+     "$300"
+    ]
+   ]
+  ],
+  [
+   "Twists",
+   [
+    [
+     "Senegalese large, shoulder / bra / waist",
+     null,
+     "$160 / $180 / $200"
+    ],
+    [
+     "Senegalese medium, shoulder / bra / waist",
+     null,
+     "$180 / $200 / $250"
+    ],
+    [
+     "Senegalese small, shoulder / bra / waist",
+     null,
+     "$230 / $260 / $280"
+    ],
+    [
+     "Boho Senegalese medium, shoulder / bra / waist",
+     null,
+     "$200 / $230 / $260"
+    ],
+    [
+     "Boho Senegalese small, shoulder / bra / waist",
+     null,
+     "$260 / $280 / $300"
+    ],
+    [
+     "Kinky twist large",
+     null,
+     "$180"
+    ],
+    [
+     "Kinky twist medium",
+     null,
+     "$200"
+    ],
+    [
+     "Kinky twist small",
+     null,
+     "$230"
+    ]
+   ]
+  ],
+  [
+   "Crochet, cornrows and sew-in",
+   [
+    [
+     "Fulani braids / cornrows, shoulder / bra / waist",
+     null,
+     "$180 / $200 / $230"
+    ],
+    [
+     "Crochet normal (hair not included)",
+     null,
+     "$100"
+    ],
+    [
+     "Crochet full",
+     null,
+     "$120"
+    ],
+    [
+     "Crochet curly",
+     null,
+     "$140"
+    ],
+    [
+     "Crochet invisible",
+     null,
+     "$180"
+    ],
+    [
+     "Crochet individual medium",
+     null,
+     "$200"
+    ],
+    [
+     "Sew-in, hair out (hair not included)",
+     null,
+     "$100"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Check the date",
+   "Contact the salon first to confirm availability."
+  ],
+  [
+   "Book and pay the deposit",
+   "$30 by cash or Zelle holds your appointment."
+  ],
+  [
+   "Get your braids",
+   "Pick your style, size and length."
+  ]
+ ],
+ "good": [
+  "A $30 non-refundable deposit, cash or Zelle, holds your appointment.",
+  "Contact the salon before booking to confirm availability. Unconfirmed bookings may be canceled.",
+  "Hair is not included for crochet and sew-ins."
+ ],
+ "faq": [
+  [
+   "How much are knotless braids?",
+   "Medium knotless are $180 shoulder length, $200 bra length, $250 waist length."
+  ],
+  [
+   "Is there a deposit?",
+   "Yes, $30, non-refundable, by cash or Zelle."
+  ],
+  [
+   "Is hair included?",
+   "Not for crochet or sew-ins. Ask about other styles when you book."
+  ],
+  [
+   "Where are you?",
+   "1212 Metze Road, Columbia."
+  ]
+ ],
+ "photos": [
+  "1757866332992-723bf8d6169c",
+  "1757866332661-d82bb649dbb8",
+  "1757866332729-c04470c57a43",
+  "1614173968962-0e61c5ed196f"
+ ],
+ "pal": {
+  "bg": "#FFFBEB",
+  "ink": "#78350F",
+  "soft": "#57534E",
+  "line": "#FDE68A",
+  "brand": "#92400E",
+  "on": "#FFFFFF",
+  "acc": "#B45309"
+ },
+ "fonts": [
+  "Outfit:wght@500;600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Amy is so amazing.",
+  "This African Queen saved the day after I was scammed out of $200.",
+  "I Love Amy's work!"
+ ]
+}

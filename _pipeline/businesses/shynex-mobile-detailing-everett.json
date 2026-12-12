@@ -1,0 +1,244 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "shynex-mobile-detailing-everett",
+ "kind": "service",
+ "book_h": "How to book",
+ "name": "Shynex Mobile Detailing",
+ "h1": "Mobile car detailing in Everett and Snohomish County",
+ "sub": "Full details, interiors, paint correction and ceramic coating at your home, apartment or work. Water and power brought along. Book online.",
+ "cta": [
+  "Book online",
+  "https://shynexmobiledetailing.setmore.com/"
+ ],
+ "phone": "+12536538937",
+ "phone_disp": "(253) 653-8937",
+ "sms": true,
+ "email": "shynexdetail.wa@gmail.com",
+ "instagram": "shynex_detail",
+ "address": "Mobile service across Snohomish and King counties, based in Everett, WA 98201",
+ "area": "Everett",
+ "rating": "5.0",
+ "reviews": "92",
+ "hours": [
+  [
+   "07:00",
+   "21:00"
+  ],
+  [
+   "07:00",
+   "21:00"
+  ],
+  [
+   "07:00",
+   "21:00"
+  ],
+  [
+   "07:00",
+   "21:00"
+  ],
+  [
+   "07:00",
+   "21:00"
+  ],
+  [
+   "07:00",
+   "21:00"
+  ],
+  [
+   "07:00",
+   "21:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Details",
+   [
+    [
+     "Full detail, interior and exterior",
+     "3 hr 20 min",
+     "$199"
+    ],
+    [
+     "Basic mini detail, interior and exterior",
+     "2 hr",
+     "$129"
+    ],
+    [
+     "Premium interior detail",
+     "2 hr 15 min",
+     "$149"
+    ],
+    [
+     "Monthly detail, in and out",
+     "2 hr",
+     "$80"
+    ],
+    [
+     "Clay and sealant",
+     "1 hr",
+     "$129"
+    ]
+   ]
+  ],
+  [
+   "Ceramic coating",
+   [
+    [
+     "1-year ceramic coating",
+     "5 hr",
+     "$349"
+    ],
+    [
+     "3-year ceramic coating",
+     "6 hr",
+     "$549"
+    ],
+    [
+     "5-year ceramic coating",
+     "8 hr 40 min",
+     "$949"
+    ],
+    [
+     "Wheels-off ceramic coating",
+     "4 hr",
+     "$399"
+    ],
+    [
+     "Windshield ceramic coating ($69 as an add-on)",
+     "35 min",
+     "$89"
+    ],
+    [
+     "Leather ceramic protection",
+     "40 min",
+     "$119"
+    ],
+    [
+     "Fabric protection",
+     "30 min",
+     "$89"
+    ],
+    [
+     "Complete interior protection",
+     "1 hr",
+     "$169"
+    ]
+   ]
+  ],
+  [
+   "Paint correction",
+   [
+    [
+     "1-step paint correction",
+     "4 hr 20 min",
+     "$299"
+    ],
+    [
+     "2-step paint correction",
+     "8 hr",
+     "$599"
+    ]
+   ]
+  ],
+  [
+   "Add-ons",
+   [
+    [
+     "Headlight restoration",
+     "1 hr",
+     "$79"
+    ],
+    [
+     "Water spot removal",
+     "1 hr",
+     "$79"
+    ],
+    [
+     "Pet hair removal",
+     "30 min",
+     "$49"
+    ],
+    [
+     "Seat shampoo and stain removal",
+     "30 min",
+     "$29"
+    ],
+    [
+     "Carpet shampoo and stain removal",
+     "30 min",
+     "$29"
+    ],
+    [
+     "Engine bay cleaning",
+     "30 min",
+     "$59"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "We come to you",
+   "Home, apartment or work. Water and power included."
+  ],
+  [
+   "Drive a clean car",
+   "Inside, outside, or coated and protected."
+  ]
+ ],
+ "good": [
+  "Shynex brings its own water and power.",
+  "Serves Snohomish and King counties.",
+  "Gift certificates: a $100 certificate costs $75."
+ ],
+ "faq": [
+  [
+   "Do I need a hose or power outlet?",
+   "No. Shynex brings its own water and power."
+  ],
+  [
+   "How much is a full detail?",
+   "$199 for interior and exterior, about 3 hours 20 minutes."
+  ],
+  [
+   "Do you do ceramic coating?",
+   "Yes: 1-year $349, 3-year $549, 5-year $949."
+  ],
+  [
+   "Where do you work?",
+   "Everett and the surrounding area in Snohomish and King counties."
+  ]
+ ],
+ "photos": [
+  "1780558852670-3f49298ecc1f",
+  "1761312834150-4beefff097a7",
+  "1633014041037-f5446fb4ce99",
+  "1708805282683-50a060eba80f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E293B",
+  "on": "#FFFFFF",
+  "acc": "#DC2626"
+ },
+ "fonts": [
+  "Inter:wght@400;500;600;700;800"
+ ],
+ "hfont": "Inter",
+ "bfont": "Inter",
+ "radius": "8px",
+ "quotes": [
+  "Serhii did an absolutely amazing job detailing both of my cars!",
+  "Could not have been more impressed by his work ethic or the results themselves!!",
+  "We were THRILLED with the spotless end results and could not be happier."
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "tz": "America/New_York",
+ "slug": "dark-parlor-barbershop-sugar-hill",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Dark Parlor Barber Shop",
+ "h1": "Barbershop on Nelson Brogdon Boulevard, Sugar Hill",
+ "sub": "Haircuts, beard work, designs, kids and senior cuts, plus the Golden service. Open seven days. Book online.",
+ "cta": [
+  "Book online",
+  "https://darkparlorbarbershop.setmore.com/"
+ ],
+ "phone": "+16782707083",
+ "phone_disp": "(678) 270-7083",
+ "sms": true,
+ "email": "darkparlorshop@gmail.com",
+ "instagram": "darkparlorshop",
+ "address": "5192 Nelson Brogdon Blvd, Suite 300, Sugar Hill, GA 30518",
+ "area": "Sugar Hill",
+ "rating": "5.0",
+ "reviews": "531",
+ "hours": [
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "09:00",
+   "13:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Haircut",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Haircut and beard",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Haircut and design",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Kids haircut (under 10)",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Senior haircut (65+)",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Line up",
+     "15 min",
+     "$20"
+    ]
+   ]
+  ],
+  [
+   "Golden service",
+   [
+    [
+     "Golden service haircut",
+     "1 hr",
+     "$85"
+    ],
+    [
+     "Golden service haircut and beard",
+     "1 hr",
+     "$100"
+    ],
+    [
+     "Signature shampoo experience",
+     "15 min",
+     "$15"
+    ]
+   ]
+  ],
+  [
+   "Beard and extras",
+   [
+    [
+     "Beard work",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Eyebrow design",
+     "15 min",
+     "$6"
+    ],
+    [
+     "Wax sticks (nose and ears together $15)",
+     "5 min",
+     "$10"
+    ],
+    [
+     "Color enhancement",
+     "5 min",
+     "$10"
+    ],
+    [
+     "Deep facial cleansing",
+     "1 hr",
+     "$70"
+    ]
+   ]
+  ],
+  [
+   "Color and perm",
+   [
+    [
+     "Men's hair color",
+     "3 hr",
+     "$150"
+    ],
+    [
+     "Perm",
+     "3 hr",
+     "$150"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Get your cut",
+   "Cut, beard, design or the Golden service."
+  ],
+  [
+   "Leave fresh",
+   "Book your next visit before you go."
+  ]
+ ],
+ "good": [
+  "Open every day: Sunday mornings too.",
+  "Kids under 10 and seniors 65+ get their own prices.",
+  "Facials, eyebrow design and wax sticks as well as cuts."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "$35. A haircut and beard is $50."
+  ],
+  [
+   "Are you open on Sundays?",
+   "Yes, 9am to 1pm. Monday to Friday 10am to 8pm, Saturday 9am to 8pm."
+  ],
+  [
+   "What is the Golden service?",
+   "A one-hour haircut, $85, or $100 with the beard."
+  ],
+  [
+   "Where are you?",
+   "5192 Nelson Brogdon Boulevard, Suite 300, Sugar Hill."
+  ]
+ ],
+ "photos": [
+  "1792523227995-9ac04cf1d94d",
+  "1759134198561-e2041049419c",
+  "1775494165568-42c0fbb4c782",
+  "1585747860715-2ba37e788b70"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#0C0A09",
+  "soft": "#475569",
+  "line": "#D6D3D1",
+  "brand": "#1C1917",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Cormorant:wght@500;600;700",
+  "Montserrat:wght@400;500;600"
+ ],
+ "hfont": "Cormorant",
+ "bfont": "Montserrat",
+ "radius": "0",
+ "quotes": [
+  "Michael was great!"
+ ]
+}

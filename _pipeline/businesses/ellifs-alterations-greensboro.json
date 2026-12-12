@@ -1,0 +1,152 @@
+{
+ "tz": "America/New_York",
+ "slug": "ellifs-alterations-greensboro",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Ellif's Alterations",
+ "h1": "Wedding and prom dress alterations on North Church Street, Greensboro",
+ "sub": "Bridal, bridesmaid, mother of the bride, prom and special occasion dress fittings, alterations and repair. Book a free fitting online.",
+ "cta": [
+  "Book a fitting",
+  "https://ellifs-alterations.setmore.com/"
+ ],
+ "phone": "+13368759376",
+ "phone_disp": "(336) 875-9376",
+ "sms": true,
+ "email": "elka79usa@gmail.com",
+ "instagram": null,
+ "address": "5270 N Church St, Greensboro, NC 27455",
+ "area": "Greensboro",
+ "rating": "4.9",
+ "reviews": "232",
+ "hours": [
+  [
+   "16:00",
+   "19:00"
+  ],
+  [
+   "17:30",
+   "19:00"
+  ],
+  [
+   "17:30",
+   "19:00"
+  ],
+  [
+   "17:30",
+   "19:00"
+  ],
+  [
+   "17:30",
+   "19:00"
+  ],
+  null,
+  [
+   "12:00",
+   "15:00"
+  ]
+ ],
+ "menu_h": "Fittings",
+ "menu_intro": "Fittings are free to book. Alteration prices aren't listed online yet.",
+ "menu": [
+  [
+   "Fittings",
+   [
+    [
+     "Bridal dress fitting",
+     "1 hr",
+     "Free"
+    ],
+    [
+     "Mother of the bride or groom dress fitting",
+     "30 min",
+     "Free"
+    ],
+    [
+     "Bridesmaid dress fitting",
+     "30 min",
+     "Free"
+    ],
+    [
+     "Prom or special occasion dress fitting",
+     "30 min",
+     "Free"
+    ],
+    [
+     "Follow-up fitting or finished dress pick-up",
+     "30 min",
+     "Free"
+    ],
+    [
+     "Dress steaming (drop off and pick up)",
+     "15 min",
+     "Free"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a fitting",
+   "Pick the fitting for your dress online."
+  ],
+  [
+   "Bring shoes and undergarments",
+   "Wear what you'll wear on the day."
+  ],
+  [
+   "Pick up your dress",
+   "Book a follow-up or pick-up time."
+  ]
+ ],
+ "good": [
+  "Fittings are free to book.",
+  "Bring your event shoes and undergarments to every fitting.",
+  "Evening and Sunday appointments."
+ ],
+ "faq": [
+  [
+   "Is the fitting free?",
+   "Yes, every fitting is free to book online."
+  ],
+  [
+   "What should I bring?",
+   "Your event shoes and the undergarments you'll wear."
+  ],
+  [
+   "When are you open?",
+   "Sunday 12 to 3pm, Monday 4 to 7pm, Tuesday to Friday 5:30 to 7pm. Closed Saturday."
+  ],
+  [
+   "Where are you?",
+   "5270 North Church Street, Greensboro."
+  ]
+ ],
+ "photos": [
+  "1633655442356-ab2dbc69c772",
+  "1536867520774-5b4f2628a69b",
+  "1625479142928-c2f2914318f2",
+  "1497997092403-f091fcf5b6c4"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Cormorant+Infant:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Cormorant Infant",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "I have nothing but amazing things to say.",
+  "The work was very well done and quick, I could not be more satisfied!!",
+  "Elena is so knowledgeable, professional and so very kind."
+ ]
+}

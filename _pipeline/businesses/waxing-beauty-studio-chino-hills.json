@@ -1,0 +1,332 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "waxing-beauty-studio-chino-hills",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Waxing Beauty Studio",
+ "h1": "Waxing studio on Chino Hills Parkway, Chino Hills",
+ "sub": "Brazilians, eyebrow design and full body waxing with hypoallergenic hard wax. Book online.",
+ "cta": [
+  "Book online",
+  "https://waxingbeautystudio.setmore.com/"
+ ],
+ "phone": "+15624542687",
+ "phone_disp": "(562) 454-2687",
+ "sms": true,
+ "email": "waxingbeeutystudio@gmail.com",
+ "instagram": "waxingbeautystudio",
+ "address": "Phenix Salon Suites, Suite 108, 4200 Chino Hills Pkwy, Chino Hills, CA 91709",
+ "area": "Chino Hills",
+ "rating": "5.0",
+ "reviews": "212",
+ "hours": [
+  null,
+  [
+   "09:30",
+   "20:00"
+  ],
+  [
+   "09:30",
+   "14:00"
+  ],
+  [
+   "09:30",
+   "20:00"
+  ],
+  [
+   "09:30",
+   "14:30"
+  ],
+  [
+   "07:00",
+   "14:00"
+  ],
+  [
+   "08:00",
+   "12:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the studio's booking page.",
+ "menu": [
+  [
+   "Brazilian",
+   [
+    [
+     "Brazilian",
+     "30 min",
+     "$55"
+    ],
+    [
+     "Brazilian and vajacial",
+     "30 min",
+     "$80"
+    ],
+    [
+     "Brazilian and inner thigh",
+     "30 min",
+     "$75"
+    ],
+    [
+     "Brazilian and underarms",
+     "30 min",
+     "$80"
+    ],
+    [
+     "Brazilian and lower back",
+     "30 min",
+     "$80"
+    ],
+    [
+     "Brazilian and full butt",
+     "30 min",
+     "$86"
+    ],
+    [
+     "Brazilian and stomach strip",
+     "30 min",
+     "$70"
+    ],
+    [
+     "Brazilian and full stomach",
+     "30 min",
+     "$93"
+    ]
+   ]
+  ],
+  [
+   "Brows and face",
+   [
+    [
+     "Eyebrow",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Full face",
+     "30 min",
+     "$55"
+    ],
+    [
+     "Upper lip",
+     "15 min",
+     "$10"
+    ],
+    [
+     "Lower lip",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Nose",
+     "15 min",
+     "$12"
+    ],
+    [
+     "Chin",
+     "15 min",
+     "$14"
+    ],
+    [
+     "Sideburn",
+     "15 min",
+     "$14"
+    ],
+    [
+     "Cheeks",
+     "15 min",
+     "$13"
+    ],
+    [
+     "Hair line",
+     "15 min",
+     "$13"
+    ],
+    [
+     "Neck",
+     "15 min",
+     "$13"
+    ],
+    [
+     "Ear",
+     "15 min",
+     "$15"
+    ]
+   ]
+  ],
+  [
+   "Body",
+   [
+    [
+     "Underarm",
+     "15 min",
+     "$25"
+    ],
+    [
+     "Bikini line",
+     "15 min",
+     "$45"
+    ],
+    [
+     "Full bikini",
+     "15 min",
+     "$50"
+    ],
+    [
+     "Full legs",
+     "45 min",
+     "$80"
+    ],
+    [
+     "Upper leg",
+     "30 min",
+     "$60"
+    ],
+    [
+     "Lower leg",
+     "30 min",
+     "$55"
+    ],
+    [
+     "Inner thigh",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Knee",
+     "15 min",
+     "$21"
+    ],
+    [
+     "Full arms",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Half arm",
+     "15 min",
+     "$40"
+    ],
+    [
+     "Full back",
+     "30 min",
+     "$80"
+    ],
+    [
+     "Lower back",
+     "15 min",
+     "$25"
+    ],
+    [
+     "Full stomach",
+     "15 min",
+     "$38"
+    ],
+    [
+     "Stomach strip",
+     "10 min",
+     "$15"
+    ],
+    [
+     "Chest",
+     "15 min",
+     "$30"
+    ],
+    [
+     "Shoulders",
+     "15 min",
+     "$27"
+    ],
+    [
+     "Full butt",
+     "30 min",
+     "$31"
+    ],
+    [
+     "Butt strip",
+     "10 min",
+     "$20"
+    ],
+    [
+     "Nipples",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Hands",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Toes",
+     "15 min",
+     "$15"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick your wax and a time."
+  ],
+  [
+   "Come to Suite 108",
+   "Inside Phenix Salon Suites on Chino Hills Parkway."
+  ],
+  [
+   "Leave smooth",
+   "Hypoallergenic hard wax for every service."
+  ]
+ ],
+ "good": [
+  "Hypoallergenic hard wax for all waxing services.",
+  "Cancel at least 24 hours ahead, or a $20 fee applies.",
+  "Open from 7am on Saturdays."
+ ],
+ "faq": [
+  [
+   "How much is a Brazilian?",
+   "$55."
+  ],
+  [
+   "What wax do you use?",
+   "A hypoallergenic hard wax, for every service."
+  ],
+  [
+   "What if I need to cancel?",
+   "Cancel at least 24 hours ahead. Later cancellations have a $20 fee."
+  ],
+  [
+   "Where are you?",
+   "Phenix Salon Suites, Suite 108, 4200 Chino Hills Parkway, Chino Hills."
+  ]
+ ],
+ "photos": [
+  "1589710751893-f9a6770ad71b",
+  "1772236617396-2f8460293c07",
+  "1770999086860-143f54adf01b",
+  "1639629509821-c54cdd984227"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#831843",
+  "on": "#FFFFFF",
+  "acc": "#BE185D"
+ },
+ "fonts": [
+  "Playfair+Display:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Sandy is the best - wax goddess!",
+  "Best first time experience walked in so nervous and left feeling so glad I booked an appointment.",
+  "Sandy is such an amazing wax specialist!"
+ ]
+}
