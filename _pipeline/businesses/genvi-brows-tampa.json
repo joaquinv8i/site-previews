@@ -1,0 +1,127 @@
+{
+ "tz": "America/New_York",
+ "slug": "genvi-brows-tampa",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Genvi Brows and Beauty",
+ "h1": "Brow studio on West Hillsborough Avenue, Tampa",
+ "sub": "Eyebrow shaping and beauty services in Tampa. Call to book your appointment.",
+ "cta": [
+  "Call to book",
+  null
+ ],
+ "phone": "+18136992119",
+ "phone_disp": "(813) 699-2119",
+ "sms": true,
+ "email": "genvibrows@gmail.com",
+ "instagram": "genvibrows",
+ "address": "4410 W Hillsborough Ave, Suite L, Tampa, FL 33614",
+ "area": "Tampa",
+ "rating": "4.9",
+ "reviews": "229",
+ "hours": [
+  [
+   "09:00",
+   "18:30"
+  ],
+  [
+   "09:00",
+   "18:30"
+  ],
+  [
+   "09:00",
+   "18:30"
+  ],
+  [
+   "09:00",
+   "18:30"
+  ],
+  [
+   "09:00",
+   "18:30"
+  ],
+  [
+   "09:00",
+   "16:00"
+  ],
+  null
+ ],
+ "menu_h": "Services",
+ "menu_intro": "Brows and beauty services. Call for prices and times.",
+ "menu": [
+  [
+   "Services",
+   [
+    [
+     "Eyebrows",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Call to book",
+   "Call (813) 699-2119 to pick a time."
+  ],
+  [
+   "Arrive on time",
+   "Appointments are held for 10 minutes."
+  ],
+  [
+   "Love your brows",
+   "Shaped with care in our Tampa studio."
+  ]
+ ],
+ "good": [
+  "Please come alone: no companions in the studio.",
+  "Appointments are cancelled after a 10-minute grace period and the deposit is lost.",
+  "Changes up to 24 hours before, not on the same day."
+ ],
+ "faq": [
+  [
+   "How do I book?",
+   "Call (813) 699-2119. Online booking is not available right now."
+  ],
+  [
+   "When are you open?",
+   "Monday to Friday 9am to 6:30pm, Saturday 9am to 4pm. Closed Sunday."
+  ],
+  [
+   "Can I change my appointment?",
+   "Yes, up to 24 hours before. Same-day changes aren't possible."
+  ],
+  [
+   "Where are you?",
+   "4410 West Hillsborough Avenue, Suite L, Tampa."
+  ]
+ ],
+ "photos": [
+  "1589710751893-f9a6770ad71b",
+  "1772236617396-2f8460293c07",
+  "1770999086860-143f54adf01b",
+  "1639629509821-c54cdd984227"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#18181B",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#18181B",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Archivo:wght@500;600;700",
+  "Space+Grotesk:wght@400;500;600"
+ ],
+ "hfont": "Archivo",
+ "bfont": "Space Grotesk",
+ "radius": "0",
+ "quotes": [
+  "I absolutely love how my eyebrows turned out!",
+  "The best brow specialist in town and other services too!!",
+  "Todo perfecto, la atención, el lugar bellísimo todo ❤️🙌 10000/10"
+ ]
+}

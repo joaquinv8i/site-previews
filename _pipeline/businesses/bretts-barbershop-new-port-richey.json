@@ -1,0 +1,144 @@
+{
+ "tz": "America/New_York",
+ "slug": "bretts-barbershop-new-port-richey",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Brett's Barbershop",
+ "h1": "Barbershop on State Road 54, New Port Richey",
+ "sub": "Haircuts with a straight razor finish, beard work, kids and senior cuts with Brett. Book online.",
+ "cta": [
+  "Book online",
+  "https://brettsbarbershop.setmore.com/"
+ ],
+ "phone": "+17278073632",
+ "phone_disp": "(727) 807-3632",
+ "sms": true,
+ "email": "brettbarbershop@gmail.com",
+ "instagram": "bretts_barbershop_",
+ "address": "7262 FL-54, New Port Richey, FL 34653",
+ "area": "New Port Richey",
+ "rating": "4.8",
+ "reviews": "128",
+ "hours": [
+  [
+   "09:00",
+   "17:00"
+  ],
+  null,
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Men's haircut with straight razor finish",
+     "40 min",
+     "$25"
+    ],
+    [
+     "Haircut without razor",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Men's haircut and beard with straight razor",
+     "50 min",
+     "$31"
+    ],
+    [
+     "Kids haircut (under 12, booster seat provided)",
+     "40 min",
+     "$25"
+    ],
+    [
+     "Senior haircut (65+)",
+     "40 min",
+     "$20"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Get your cut",
+   "Haircut, beard and a straight razor finish."
+  ],
+  [
+   "Leave fresh",
+   "Book your next visit before you go."
+  ]
+ ],
+ "good": [
+  "Late appointments until 7pm on Thursday and Friday.",
+  "Kids under 12 get a booster seat.",
+  "Seniors 65+ pay $20."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "$25. A haircut and beard with a straight razor is $31."
+  ],
+  [
+   "When are you open?",
+   "Monday, Wednesday and Saturday 9am to 5pm. Thursday and Friday 9am to 7pm. Closed Tuesday and Sunday."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes, kids under 12 are $25 and there's a booster seat."
+  ],
+  [
+   "Where are you?",
+   "7262 State Road 54, New Port Richey."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f",
+  "1621605815971-fbc98d665033",
+  "1585747860715-2ba37e788b70"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#1E293B",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1D4ED8",
+  "on": "#FFFFFF",
+  "acc": "#C2410C"
+ },
+ "fonts": [
+  "Outfit:wght@500;600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Brett is the best barber in town!",
+  "Brett is an amazing barber and has great customer service!",
+  "Best around!"
+ ]
+}
