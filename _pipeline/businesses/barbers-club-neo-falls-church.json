@@ -1,0 +1,220 @@
+{
+ "tz": "America/New_York",
+ "slug": "barbers-club-neo-falls-church",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Barbers Club Neo",
+ "h1": "Barbershop on East Broad Street, Falls Church",
+ "sub": "Haircuts, straight razor shaves, beard trims and color, open seven days. Book online.",
+ "cta": [
+  "Book online",
+  "https://barbersclubneo.setmore.com/"
+ ],
+ "phone": "+15713954422",
+ "phone_disp": "(571) 395-4422",
+ "sms": false,
+ "email": "barbersclubneo@gmail.com",
+ "instagram": "",
+ "address": "116 E Broad St, Unit A, Falls Church, VA 22046",
+ "area": "Falls Church",
+ "rating": "4.9",
+ "reviews": "1,056",
+ "hours": [
+  [
+   "10:00",
+   "19:30"
+  ],
+  [
+   "10:00",
+   "19:30"
+  ],
+  [
+   "10:00",
+   "19:30"
+  ],
+  [
+   "10:00",
+   "19:30"
+  ],
+  [
+   "10:00",
+   "19:30"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "17:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Haircut",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Haircut and shampoo",
+     "30 min",
+     "$37"
+    ],
+    [
+     "Custom haircut",
+     "30 min",
+     "$35 to $50"
+    ],
+    [
+     "Longer style cut, all ages",
+     "30 min",
+     "$38 to $50"
+    ],
+    [
+     "Buzz cut",
+     "15 min",
+     "$23"
+    ],
+    [
+     "Head shave with razor",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Shape up and neck trim",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Kids under 10, regular haircut",
+     "15 min",
+     "$23"
+    ],
+    [
+     "Kids under 10, skin fade",
+     "30 min",
+     "$30"
+    ]
+   ]
+  ],
+  [
+   "Beard and shave",
+   [
+    [
+     "Beard trim with clipper",
+     "15 min",
+     "$23 to $27"
+    ],
+    [
+     "Haircut and beard trim with clipper",
+     "45 min",
+     "$45 to $50"
+    ],
+    [
+     "Haircut and beard shave with straight razor",
+     "45 min",
+     "$55"
+    ],
+    [
+     "Haircut, beard trim or shave and shampoo",
+     "45 min",
+     "$52 to $60"
+    ],
+    [
+     "Beard trim and shave with straight razor",
+     "30 min",
+     "$30"
+    ]
+   ]
+  ],
+  [
+   "Color",
+   [
+    [
+     "Hair coloring",
+     "45 min",
+     "from $50"
+    ],
+    [
+     "Beard coloring",
+     "30 min",
+     "from $40"
+    ],
+    [
+     "Highlights",
+     "1 hr",
+     "from $100"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Get your cut",
+   "Haircut, shave, beard or color."
+  ],
+  [
+   "Leave fresh",
+   "Book your next visit before you go."
+  ]
+ ],
+ "good": [
+  "Open seven days, until 7:30pm on weekdays.",
+  "Free parking at the back and side of the building.",
+  "Please give 2 hours' notice to cancel. No-shows and late cancellations are charged the full price."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "$30. Haircut and shampoo is $37."
+  ],
+  [
+   "When are you open?",
+   "Monday to Friday 10am to 7:30pm. Saturday 9am to 6pm. Sunday 10am to 5pm."
+  ],
+  [
+   "Where do I park?",
+   "There's free parking at the back and side of the building, across from Whole Foods Market."
+  ],
+  [
+   "Where are you?",
+   "116 East Broad Street, Unit A, Falls Church."
+  ]
+ ],
+ "photos": [
+  "1585747860715-2ba37e788b70",
+  "1775494165568-42c0fbb4c782",
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E8ECF1",
+  "brand": "#0F172A",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Playfair+Display:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "the service is exceptional every single time.",
+  "Very kind & Friendly with kids",
+  "Excellent experience."
+ ]
+}

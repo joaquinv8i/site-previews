@@ -1,0 +1,159 @@
+{
+ "tz": "America/New_York",
+ "slug": "jay-the-barber-atlanta",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Jay The Barber",
+ "h1": "Barber on Buford Highway, Atlanta",
+ "sub": "Fades, beard work, scissor styling and kids' cuts with Jay. Book online.",
+ "cta": [
+  "Book online",
+  "https://jaythebarber6788.setmore.com/"
+ ],
+ "phone": "+16784957004",
+ "phone_disp": "(678) 495-7004",
+ "sms": false,
+ "email": "gsalesllc267@gmail.com",
+ "instagram": "jay2sharp_",
+ "address": "4186 Buford Hwy NE, Suite B, Atlanta, GA 30345",
+ "area": "Atlanta",
+ "rating": "5.0",
+ "reviews": "58",
+ "hours": [
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:30",
+   "18:00"
+  ],
+  [
+   "10:30",
+   "18:00"
+  ],
+  null,
+  [
+   "10:30",
+   "20:00"
+  ],
+  [
+   "10:30",
+   "20:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from Jay's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Haircut (fade, no scissor styling)",
+     "40 min",
+     "$35"
+    ],
+    [
+     "Haircut and beard",
+     "40 min",
+     "$65"
+    ],
+    [
+     "Haircut, beard and scissor styling (skin fade, scissor cut, blow dry)",
+     "50 min",
+     "$65"
+    ],
+    [
+     "Kids under 12",
+     "30 min",
+     "$30"
+    ]
+   ]
+  ],
+  [
+   "Add-ons",
+   [
+    [
+     "Hair wash",
+     "5 min",
+     "$5"
+    ],
+    [
+     "Eyebrows",
+     "10 min",
+     "$5"
+    ],
+    [
+     "Enhancements (temporary, fades within two days)",
+     "10 min",
+     "$5"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Get your cut",
+   "Fade, beard and styling the way you want it."
+  ],
+  [
+   "Leave sharp",
+   "Book your next visit before you go."
+  ]
+ ],
+ "good": [
+  "Open until 8pm Monday, Friday and Saturday.",
+  "Kids under 12 are $30.",
+  "Closed Thursday and Sunday."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "$35 for a fade haircut. Haircut and beard is $65."
+  ],
+  [
+   "When are you open?",
+   "Monday 10am to 8pm. Tuesday and Wednesday 10:30am to 6pm. Friday and Saturday 10:30am to 8pm. Closed Thursday and Sunday."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes, kids under 12 are $30."
+  ],
+  [
+   "Where are you?",
+   "4186 Buford Highway NE, Suite B, Atlanta."
+  ]
+ ],
+ "photos": [
+  "1621605815971-fbc98d665033",
+  "1647140655214-e4a2d914971f",
+  "1759134198561-e2041049419c",
+  "1503951914875-452162b0f3f1"
+ ],
+ "pal": {
+  "bg": "#FEF2F2",
+  "ink": "#1C1917",
+  "soft": "#475569",
+  "line": "#FECACA",
+  "brand": "#B91C1C",
+  "on": "#FFFFFF",
+  "acc": "#B91C1C"
+ },
+ "fonts": [
+  "Barlow+Condensed:wght@500;600;700",
+  "Barlow:wght@400;500;600"
+ ],
+ "hfont": "Barlow Condensed",
+ "bfont": "Barlow",
+ "radius": "0",
+ "quotes": [
+  "He respects his clients and is dependable.",
+  "Great service, prompt, communicative, clean and respectful.",
+  "Jay was on time, he took his time"
+ ]
+}

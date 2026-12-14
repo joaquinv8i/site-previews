@@ -1,0 +1,212 @@
+{
+ "tz": "America/Chicago",
+ "slug": "victory-barbershop-victoria",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Victory Barbershop",
+ "h1": "Barbershop on East Mockingbird, Victoria",
+ "sub": "Haircuts, hot towel razor shaves, beard grooming and the full Victory service. Book online.",
+ "cta": [
+  "Book online",
+  "https://victorybarber.setmore.com/"
+ ],
+ "phone": "+19794761540",
+ "phone_disp": "(979) 476-1540",
+ "sms": false,
+ "email": "barbergenes@gmail.com",
+ "instagram": "",
+ "address": "1214 E Mockingbird, Ste A, Victoria, TX 77901",
+ "area": "Victoria",
+ "rating": "4.8",
+ "reviews": "179",
+ "hours": [
+  [
+   "10:00",
+   "15:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "08:00",
+   "19:00"
+  ],
+  [
+   "08:00",
+   "14:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Haircut with Javier (novice)",
+     "1 hr",
+     "$25"
+    ],
+    [
+     "Haircut with Ryder",
+     "1 hr",
+     "$30"
+    ],
+    [
+     "Haircut with Izzy",
+     "45 min",
+     "$40"
+    ],
+    [
+     "Haircut with Tony",
+     "45 min",
+     "$40"
+    ],
+    [
+     "Design",
+     "10 min",
+     "from $5"
+    ],
+    [
+     "Men's one color",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "Perm",
+     "1 hr",
+     "$60"
+    ]
+   ]
+  ],
+  [
+   "Shave and beard",
+   [
+    [
+     "Hot towel razor shave",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Beard grooming with razor",
+     "10 min",
+     "$15"
+    ],
+    [
+     "Razor edge up, hairline only",
+     "15 min",
+     "$10"
+    ],
+    [
+     "Shaver",
+     "10 min",
+     "$5"
+    ]
+   ]
+  ],
+  [
+   "Extras",
+   [
+    [
+     "Hot towel with treatment",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Black mask pore cleanser",
+     "20 min",
+     "$15"
+    ],
+    [
+     "Eyebrow",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Ear or nostril wax",
+     "10 min",
+     "$15"
+    ],
+    [
+     "Victory full service: haircut, steam shave, black mask, facial scrub, wax",
+     "1 hr 30 min",
+     "$135"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick your barber and a time online."
+  ],
+  [
+   "Get your cut",
+   "Haircut, shave and any extras you want."
+  ],
+  [
+   "Leave fresh",
+   "Book your next visit before you go."
+  ]
+ ],
+ "good": [
+  "Opens at 8am on Friday and Saturday.",
+  "Four barbers to choose from.",
+  "Cancel at least 24 hours ahead to avoid a $25 missed appointment fee."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "$25 to $40 depending on the barber."
+  ],
+  [
+   "When are you open?",
+   "Monday 10am to 3pm. Tuesday to Thursday 10am to 7pm. Friday 8am to 7pm. Saturday 8am to 2pm. Closed Sunday."
+  ],
+  [
+   "What is the Victory full service?",
+   "Haircut, steam shave, black mask, facial scrub and wax, about 90 minutes, $135."
+  ],
+  [
+   "Where are you?",
+   "1214 East Mockingbird, Suite A, Victoria."
+  ]
+ ],
+ "photos": [
+  "1647140655214-e4a2d914971f",
+  "1503951914875-452162b0f3f1",
+  "1621605815971-fbc98d665033",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FEF2F2",
+  "ink": "#450A0A",
+  "soft": "#475569",
+  "line": "#FECACA",
+  "brand": "#7C2D12",
+  "on": "#FFFFFF",
+  "acc": "#92400E"
+ },
+ "fonts": [
+  "Poppins:wght@500;600;700",
+  "Open+Sans:wght@400;500;600"
+ ],
+ "hfont": "Poppins",
+ "bfont": "Open Sans",
+ "radius": "0",
+ "quotes": [
+  "Good vibes, music, and Izzy was awesome!",
+  "Izzy did a great job on my son’s hair",
+  "Fantastic! Autistic friendly"
+ ]
+}

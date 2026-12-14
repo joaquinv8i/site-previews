@@ -1,0 +1,154 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "detraidcuts-portland",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Detraidcuts The Barber",
+ "h1": "Barber on SE 122nd Avenue, Portland",
+ "sub": "Haircuts, beard work with a razor line-up and eyebrows, with early and late appointments. Book online.",
+ "cta": [
+  "Book online",
+  "https://detraidcuts.setmore.com/"
+ ],
+ "phone": "+19713731667",
+ "phone_disp": "(971) 373-1667",
+ "sms": false,
+ "email": "detraidcuts@gmail.com",
+ "instagram": "detraidcuts",
+ "address": "2605 SE 122nd Ave, Portland, OR 97236",
+ "area": "Portland",
+ "rating": "5.0",
+ "reviews": "232",
+ "hours": [
+  [
+   "10:00",
+   "17:00"
+  ],
+  null,
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "08:00",
+   "20:00"
+  ],
+  [
+   "07:00",
+   "20:00"
+  ],
+  [
+   "07:00",
+   "19:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Haircut",
+     "30 min",
+     "$55"
+    ],
+    [
+     "Haircut and beard (razor line-up)",
+     "1 hr",
+     "$70"
+    ],
+    [
+     "Haircut and eyebrows",
+     "30 min",
+     "$65"
+    ],
+    [
+     "Haircut, beard and eyebrows",
+     "1 hr",
+     "$75"
+    ]
+   ]
+  ],
+  [
+   "Early and late",
+   [
+    [
+     "Haircut before hours (7 or 7:30am)",
+     "30 min",
+     "$100"
+    ],
+    [
+     "Haircut after hours (7pm or later)",
+     "30 min",
+     "$100"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Get your cut",
+   "Haircut, beard and eyebrows the way you want them."
+  ],
+  [
+   "Leave fresh",
+   "Book your next visit before you go."
+  ]
+ ],
+ "good": [
+  "Open from 7am on Friday and Saturday.",
+  "Please give 24 hours' notice to cancel or reschedule. A no-show or late change costs $50.",
+  "Appointments more than 10 minutes late are cancelled."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "$55. Haircut and beard is $70."
+  ],
+  [
+   "When are you open?",
+   "Monday 10am to 5pm. Wednesday 9am to 6pm. Thursday 8am to 8pm. Friday 7am to 8pm. Saturday 7am to 7pm. Closed Sunday and Tuesday."
+  ],
+  [
+   "Can I come before or after hours?",
+   "Yes, 7am and 7:30am or after 7pm, for $100."
+  ],
+  [
+   "Where are you?",
+   "2605 SE 122nd Avenue, Portland."
+  ]
+ ],
+ "photos": [
+  "1621605815971-fbc98d665033",
+  "1585747860715-2ba37e788b70",
+  "1792735207154-5af8a6e4d1a9",
+  "1503951914875-452162b0f3f1"
+ ],
+ "pal": {
+  "bg": "#FFF7ED",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#FCEAE1",
+  "brand": "#C2410C",
+  "on": "#FFFFFF",
+  "acc": "#B45309"
+ },
+ "fonts": [
+  "Plus+Jakarta+Sans:wght@500;600;700",
+  "Plus+Jakarta+Sans:wght@400;500;600"
+ ],
+ "hfont": "Plus Jakarta Sans",
+ "bfont": "Plus Jakarta Sans",
+ "radius": "0",
+ "quotes": [
+  "Diego does a fantastic job on my son’s hair.",
+  "always consistent and attentive to the haircut you want",
+  "There’s a reason why detraid gets constant 5’s"
+ ]
+}

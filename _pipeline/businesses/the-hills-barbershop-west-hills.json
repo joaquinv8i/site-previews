@@ -1,0 +1,134 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "the-hills-barbershop-west-hills",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "The Hills Barbershop",
+ "h1": "Barbershop on Roscoe Boulevard, West Hills",
+ "sub": "A family friendly barbershop for gentlemen's cuts, kids' cuts, fades, tapers and shaves. Book online.",
+ "cta": [
+  "Book online",
+  "https://thehillsbarbershop.setmore.com/"
+ ],
+ "phone": "+17474449120",
+ "phone_disp": "(747) 444-9120",
+ "sms": false,
+ "email": "barbershopthehills@gmail.com",
+ "instagram": "",
+ "address": "22726 Roscoe Blvd, West Hills, CA 91304",
+ "area": "West Hills",
+ "rating": "4.9",
+ "reviews": "225",
+ "hours": [
+  null,
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "08:00",
+   "15:30"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Haircut",
+     "40 min",
+     "$40"
+    ],
+    [
+     "Haircut and beard",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "Beard trim and line up",
+     "30 min",
+     "$35"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Get your cut",
+   "Haircut, fade, taper or shave."
+  ],
+  [
+   "Leave fresh",
+   "Book your next visit before you go."
+  ]
+ ],
+ "good": [
+  "Family friendly: kids' haircuts too.",
+  "Open Saturday from 8am.",
+  "Closed Sunday and Monday."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "$40. A haircut and beard is $60."
+  ],
+  [
+   "When are you open?",
+   "Tuesday to Friday 9am to 6pm. Saturday 8am to 3:30pm. Closed Sunday and Monday."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes, kids' haircuts are one of the things the shop does every day."
+  ],
+  [
+   "Where are you?",
+   "22726 Roscoe Boulevard, West Hills."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1585747860715-2ba37e788b70",
+  "1792523227995-9ac04cf1d94d",
+  "1621605815971-fbc98d665033"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E4ECFC",
+  "brand": "#2563EB",
+  "on": "#FFFFFF",
+  "acc": "#B45309"
+ },
+ "fonts": [
+  "Outfit:wght@500;600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Freddy is absolutely amazing!",
+  "Everyone was punctual, very nice attitude, very clean, pleasant place.",
+  "Drew made my overdue mess look great"
+ ]
+}
