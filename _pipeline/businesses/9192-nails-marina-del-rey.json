@@ -1,0 +1,310 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "9192-nails-marina-del-rey",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "9192 Nails",
+ "h1": "Nail studio on Washington Boulevard, Marina del Rey",
+ "sub": "Manicures, gel, acrylic, Gel X and builder gel, pedicures and waxing. Open seven days. Book online.",
+ "cta": [
+  "Book online",
+  "https://9192nails.setmore.com/"
+ ],
+ "phone": "+19492576179",
+ "phone_disp": "(949) 257-6179",
+ "sms": false,
+ "email": "9192nails@gmail.com",
+ "instagram": "9192nails",
+ "address": "744 Washington Blvd, Marina Del Rey, CA 90292",
+ "area": "Marina del Rey",
+ "rating": "4.6",
+ "reviews": "100",
+ "hours": [
+  [
+   "09:30",
+   "19:30"
+  ],
+  [
+   "09:30",
+   "19:30"
+  ],
+  [
+   "09:30",
+   "19:30"
+  ],
+  [
+   "09:30",
+   "19:30"
+  ],
+  [
+   "09:30",
+   "19:30"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the studio's booking page. A plus sign means the price can go up with length or design.",
+ "menu": [
+  [
+   "Hands",
+   [
+    [
+     "Manicure, regular polish",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Gel manicure",
+     "30 min",
+     "$45"
+    ],
+    [
+     "Gel polish change",
+     "30 min",
+     "$33"
+    ],
+    [
+     "Polish change",
+     "10 min",
+     "$18"
+    ],
+    [
+     "Full set acrylic, gel polish",
+     "1 hr",
+     "$65+"
+    ],
+    [
+     "Full set Gel X",
+     "1 hr",
+     "$72+"
+    ],
+    [
+     "Full set builder gel",
+     "1 hr",
+     "$70"
+    ],
+    [
+     "Dip with gel polish",
+     "1 hr",
+     "$70+"
+    ],
+    [
+     "Fill acrylic, regular polish",
+     "1 hr",
+     "$50+"
+    ],
+    [
+     "Fill acrylic, gel polish",
+     "1 hr",
+     "$60+"
+    ],
+    [
+     "Fill builder gel",
+     "1 hr",
+     "$65+"
+    ],
+    [
+     "Fill Gel X",
+     "1 hr",
+     "$65"
+    ]
+   ]
+  ],
+  [
+   "Feet",
+   [
+    [
+     "Basic pedicure",
+     "1 hr",
+     "$32"
+    ],
+    [
+     "Basic pedicure with gel",
+     "45 min",
+     "$52"
+    ],
+    [
+     "Spa pedicure",
+     "1 hr",
+     "$47"
+    ],
+    [
+     "Deluxe pedicure",
+     "1 hr",
+     "$58"
+    ],
+    [
+     "Full set acrylic toes with gel",
+     "45 min",
+     "$55"
+    ]
+   ]
+  ],
+  [
+   "Add-ons",
+   [
+    [
+     "French tip, hands",
+     null,
+     "$20"
+    ],
+    [
+     "French tip, toes",
+     null,
+     "$15"
+    ],
+    [
+     "Ombré airbrush",
+     "30 min",
+     "$20"
+    ],
+    [
+     "Paraffin",
+     null,
+     "$10"
+    ],
+    [
+     "Callus removal",
+     null,
+     "$8"
+    ],
+    [
+     "Nail repair",
+     null,
+     "$5+"
+    ],
+    [
+     "Gel removal",
+     null,
+     "$10"
+    ],
+    [
+     "Acrylic, Gel X or dip removal",
+     null,
+     "$20"
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Eyebrows",
+     "30 min",
+     "$15"
+    ],
+    [
+     "Lip",
+     null,
+     "$10"
+    ],
+    [
+     "Chin",
+     null,
+     "$15"
+    ],
+    [
+     "Full face",
+     "30 min",
+     "$35+"
+    ],
+    [
+     "Underarm",
+     null,
+     "$20"
+    ],
+    [
+     "Half arm",
+     null,
+     "$25+"
+    ],
+    [
+     "Full arm",
+     null,
+     "$50+"
+    ],
+    [
+     "Half leg",
+     null,
+     "$35+"
+    ],
+    [
+     "Full leg",
+     "30 min",
+     "$60+"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick your service and a time online."
+  ],
+  [
+   "Choose your look",
+   "Gel, acrylic, Gel X, builder gel or dip."
+  ],
+  [
+   "Leave polished",
+   "Add a pedicure or waxing in the same visit."
+  ]
+ ],
+ "good": [
+  "Open seven days a week.",
+  "A $10 deposit is kept if you cancel less than 24 hours ahead or miss the appointment.",
+  "Waxing done in the same studio."
+ ],
+ "faq": [
+  [
+   "How much is a gel manicure?",
+   "$45, about 30 minutes."
+  ],
+  [
+   "When are you open?",
+   "Monday to Friday 9:30am to 7:30pm. Saturday and Sunday 9am to 7pm."
+  ],
+  [
+   "Is there a deposit?",
+   "Yes, $10. It's kept if you cancel less than 24 hours ahead or don't show."
+  ],
+  [
+   "Where are you?",
+   "744 Washington Boulevard, Marina del Rey."
+  ]
+ ],
+ "photos": [
+  "1604654894610-df63bc536371",
+  "1632345031435-8727f6897d53",
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Playfair+Display:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "9192 Nails is a local gem!",
+  "Love this new salon I’ve been going to!",
+  "I’m always happy with how my nails look after my gel manicure."
+ ]
+}

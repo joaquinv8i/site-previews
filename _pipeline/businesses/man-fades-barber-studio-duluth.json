@@ -1,0 +1,162 @@
+{
+ "tz": "America/New_York",
+ "slug": "man-fades-barber-studio-duluth",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "MAN Fades Barber Studio",
+ "h1": "Barber studio on Duluth Highway, Duluth",
+ "sub": "Detailed haircuts, facial hair shaping, hot towel and line-ups. Appointments only, book online.",
+ "cta": [
+  "Book online",
+  "https://manfades.setmore.com/"
+ ],
+ "phone": "+14049892536",
+ "phone_disp": "(404) 989-2536",
+ "sms": false,
+ "email": "manfades00@gmail.com",
+ "instagram": "_elibaksh",
+ "address": "2434 Duluth Hwy, Suite 209, Duluth, GA 30097",
+ "area": "Duluth",
+ "rating": "5.0",
+ "reviews": "154",
+ "hours": [
+  null,
+  [
+   "08:30",
+   "20:30"
+  ],
+  [
+   "08:30",
+   "20:30"
+  ],
+  [
+   "08:30",
+   "20:30"
+  ],
+  [
+   "08:30",
+   "20:30"
+  ],
+  [
+   "08:30",
+   "19:30"
+  ],
+  [
+   "10:30",
+   "17:30"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the studio's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Detailed haircut",
+     null,
+     "$50"
+    ],
+    [
+     "Detailed haircut and hot towel",
+     null,
+     "$55"
+    ],
+    [
+     "Detailed haircut and facial hair",
+     null,
+     "$60"
+    ],
+    [
+     "Detailed haircut, facial hair shaping and hot towel",
+     null,
+     "$65"
+    ]
+   ]
+  ],
+  [
+   "Line-ups",
+   [
+    [
+     "Line-up, no fade or taper",
+     null,
+     "$40"
+    ],
+    [
+     "Facial hair line-up",
+     null,
+     "$30"
+    ],
+    [
+     "Eyebrows, added to a haircut",
+     null,
+     "$5"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Book up to a week ahead online."
+  ],
+  [
+   "Get your cut",
+   "Detailed haircut, beard shaping and hot towel."
+  ],
+  [
+   "Be on time",
+   "More than 15 minutes late cancels the appointment."
+  ]
+ ],
+ "good": [
+  "Suite 209, on the second floor.",
+  "Open until 8:30pm Tuesday to Friday.",
+  "Appointments more than 15 minutes late are cancelled."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "$50 for a detailed haircut. $65 with facial hair shaping and hot towel."
+  ],
+  [
+   "When are you open?",
+   "Tuesday to Friday 8:30am to 8:30pm. Saturday 8:30am to 7:30pm. Sunday 10:30am to 5:30pm. Closed Monday."
+  ],
+  [
+   "How far ahead should I book?",
+   "Up to a week ahead is best."
+  ],
+  [
+   "Where are you?",
+   "2434 Duluth Highway, Suite 209, second floor, Duluth."
+  ]
+ ],
+ "photos": [
+  "1621605815971-fbc98d665033",
+  "1503951914875-452162b0f3f1",
+  "1585747860715-2ba37e788b70",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#F5F5F4",
+  "ink": "#0C0A09",
+  "soft": "#57534E",
+  "line": "#D6D3D1",
+  "brand": "#1C1917",
+  "on": "#FFFFFF",
+  "acc": "#B91C1C"
+ },
+ "fonts": [
+  "Bebas+Neue",
+  "Source+Sans+3:wght@400;500;600"
+ ],
+ "hfont": "Bebas Neue",
+ "bfont": "Source Sans 3",
+ "radius": "0",
+ "quotes": [
+  "Eli knows what he's doing. Definitely got another customer coming back for him.",
+  "Great Friendly barber, Eli. Highly recommended.",
+  "Super detailed. Super friendly.. A little out of my way as far as travel but it was worth it.."
+ ]
+}

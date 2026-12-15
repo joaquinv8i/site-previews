@@ -1,0 +1,277 @@
+{
+ "tz": "America/Chicago",
+ "slug": "bless-your-brows-greenfield",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Bless Your Brows",
+ "h1": "Brow and lash studio in Greenfield",
+ "sub": "Eyebrow threading, henna and tint, brow lamination, lash lifts and lash extensions. Book online.",
+ "cta": [
+  "Book online",
+  "https://blessyourbrows.setmore.com/"
+ ],
+ "phone": "+12244330215",
+ "phone_disp": "(224) 433-0215",
+ "sms": true,
+ "email": "mahveshansaree@gmail.com",
+ "instagram": "blessyourbrows",
+ "address": "10901 W Sunset Ln, Greenfield, WI 53228",
+ "area": "Greenfield",
+ "rating": "5.0",
+ "reviews": "29",
+ "hours": [
+  null,
+  [
+   "09:30",
+   "15:30"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  null,
+  null,
+  null,
+  [
+   "10:00",
+   "15:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the studio's booking page.",
+ "menu": [
+  [
+   "Threading",
+   [
+    [
+     "Eyebrow threading",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Eyebrow and lip",
+     "20 min",
+     "$26"
+    ],
+    [
+     "Eyebrow, lip and chin",
+     "20 min",
+     "$33"
+    ],
+    [
+     "Full face",
+     "30 min",
+     "$43"
+    ],
+    [
+     "Both sides of face",
+     "10 min",
+     "$18"
+    ],
+    [
+     "Lip",
+     "5 min",
+     "$9"
+    ],
+    [
+     "Chin",
+     "3 min",
+     "$9"
+    ]
+   ]
+  ],
+  [
+   "Brow color",
+   [
+    [
+     "Eyebrow threading and stain",
+     "20 min",
+     "$38"
+    ],
+    [
+     "Eyebrow threading and tint",
+     "20 min",
+     "$38"
+    ],
+    [
+     "Eyebrow threading and henna",
+     "25 min",
+     "$38"
+    ],
+    [
+     "Threading, henna and upper lip",
+     "30 min",
+     "$44"
+    ],
+    [
+     "Eyebrow henna",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Brow stain",
+     "10 min",
+     "$20"
+    ],
+    [
+     "Airbrush hybrid brows, with threading and mapping",
+     "45 min",
+     "$55"
+    ]
+   ]
+  ],
+  [
+   "Lamination and lifts",
+   [
+    [
+     "Lamination",
+     "20 min",
+     "$78"
+    ],
+    [
+     "Lamination and threading",
+     "30 min",
+     "$88"
+    ],
+    [
+     "Lamination, threading and tint",
+     "1 hr",
+     "$98"
+    ],
+    [
+     "Lash lift",
+     "40 min",
+     "$78"
+    ],
+    [
+     "Lash lift and tint",
+     "1 hr",
+     "$98"
+    ],
+    [
+     "Korean lash lift and tint",
+     "1 hr 15 min",
+     "$125"
+    ],
+    [
+     "Lash tint",
+     "15 min",
+     "$28"
+    ]
+   ]
+  ],
+  [
+   "Lash extensions",
+   [
+    [
+     "Cluster lashes",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Wet set",
+     "1 hr 30 min",
+     "$120"
+    ],
+    [
+     "Wet set fill",
+     "1 hr",
+     "$70"
+    ],
+    [
+     "Hybrid set",
+     "2 hr",
+     "$140"
+    ],
+    [
+     "Hybrid fill",
+     "1 hr",
+     "$80"
+    ],
+    [
+     "Volume set",
+     "2 hr",
+     "$160"
+    ],
+    [
+     "Volume fill",
+     "1 hr",
+     "$90"
+    ],
+    [
+     "Mega volume set",
+     "2 hr 30 min",
+     "$170"
+    ],
+    [
+     "Mega volume fill",
+     "1 hr",
+     "$100"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick your service and a time online."
+  ],
+  [
+   "Brows mapped to your face",
+   "Threading first, then henna, tint or lamination if you want it."
+  ],
+  [
+   "Lashes done",
+   "Lifts, tints or a full set of extensions."
+  ]
+ ],
+ "good": [
+  "More than 21 years of brow experience.",
+  "Need to cancel? Text (224) 433-0215 at least 48 hours ahead for a refund.",
+  "Open Sunday, Tuesday and Wednesday."
+ ],
+ "faq": [
+  [
+   "How much is eyebrow threading?",
+   "$20, about 15 minutes."
+  ],
+  [
+   "When are you open?",
+   "Tuesday 9:30am to 3:30pm. Wednesday 9:30am to 7pm. Sunday 10am to 3pm."
+  ],
+  [
+   "Can I cancel?",
+   "Text (224) 433-0215 at least 48 hours ahead for a refund."
+  ],
+  [
+   "Do you do lash extensions?",
+   "Yes: wet, hybrid, volume and mega volume sets and fills."
+  ]
+ ],
+ "photos": [
+  "1770999086860-143f54adf01b",
+  "1589710751893-f9a6770ad71b",
+  "1772236617396-2f8460293c07",
+  "1639629509821-c54cdd984227"
+ ],
+ "pal": {
+  "bg": "#FAF7F2",
+  "ink": "#1C1917",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#44403C",
+  "on": "#FFFFFF",
+  "acc": "#9A3412"
+ },
+ "fonts": [
+  "Cormorant:wght@500;600;700",
+  "Montserrat:wght@400;500;600"
+ ],
+ "hfont": "Cormorant",
+ "bfont": "Montserrat",
+ "radius": "0",
+ "quotes": [
+  "I been receiving service with bless your brows for 19 years and it has always been great",
+  "I've been going to Mahvesh for almost 10 years. I would not trust anyone else for my eyebrows.."
+ ]
+}

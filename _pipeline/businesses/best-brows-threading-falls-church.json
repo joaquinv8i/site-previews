@@ -1,0 +1,220 @@
+{
+ "tz": "America/New_York",
+ "slug": "best-brows-threading-falls-church",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Best Brows Threading",
+ "h1": "Eyebrow bar on Patrick Henry Drive, Falls Church",
+ "sub": "Eyebrow threading, face and body waxing, tinting and facials by a certified esthetician. Book online.",
+ "cta": [
+  "Book online",
+  "https://bestbrowsthreading.setmore.com/"
+ ],
+ "phone": "+17036491833",
+ "phone_disp": "(703) 649-1833",
+ "sms": false,
+ "email": "bestbrows07@gmail.com",
+ "instagram": "bestbrowsthreading",
+ "address": "2944 Patrick Henry Dr, Ste 43, Falls Church, VA 22044",
+ "area": "Falls Church",
+ "rating": "5.0",
+ "reviews": "56",
+ "hours": [
+  [
+   "11:00",
+   "19:00"
+  ],
+  [
+   "11:00",
+   "19:00"
+  ],
+  [
+   "11:00",
+   "19:00"
+  ],
+  [
+   "11:00",
+   "19:00"
+  ],
+  [
+   "11:00",
+   "19:00"
+  ],
+  [
+   "11:00",
+   "19:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the studio's booking page.",
+ "menu": [
+  [
+   "Threading",
+   [
+    [
+     "Eyebrows",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Upper lip",
+     "5 min",
+     "$7"
+    ],
+    [
+     "Eyebrows and upper lip",
+     "15 min",
+     "$17"
+    ],
+    [
+     "Full face",
+     "20 min",
+     "$30"
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Under arm",
+     "10 min",
+     "$15"
+    ],
+    [
+     "Lower back",
+     "10 min",
+     "$15"
+    ],
+    [
+     "Half arm",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Abdomen",
+     "15 min",
+     "$25"
+    ],
+    [
+     "Full face",
+     "20 min",
+     "$35"
+    ],
+    [
+     "Full arm",
+     "20 min",
+     "$35"
+    ],
+    [
+     "Half leg",
+     "20 min",
+     "$35"
+    ],
+    [
+     "Bikini",
+     "20 min",
+     "$40"
+    ],
+    [
+     "Brazilian",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Full leg",
+     "30 min",
+     "$60"
+    ],
+    [
+     "Full body, below the neck, no Brazilian",
+     "2 hr",
+     "$210"
+    ]
+   ]
+  ],
+  [
+   "Tint, facial and hair",
+   [
+    [
+     "Eyebrow tinting",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Basic herbal facial",
+     "45 min",
+     "$60"
+    ],
+    [
+     "Haircut",
+     "40 min",
+     "$50"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Shape and clean up",
+   "Threading or waxing by a certified esthetician."
+  ],
+  [
+   "Finish the look",
+   "Add a brow tint or a herbal facial."
+  ]
+ ],
+ "good": [
+  "Eyebrow threading from $10.",
+  "Run by a certified esthetician with more than 10 years of experience.",
+  "Open since July 2023."
+ ],
+ "faq": [
+  [
+   "How much is eyebrow threading?",
+   "$10, about 10 minutes."
+  ],
+  [
+   "When are you open?",
+   "Monday to Saturday 11am to 7pm. Closed Sunday."
+  ],
+  [
+   "Do you do body waxing?",
+   "Yes, from underarms and arms to legs, Brazilian and full body."
+  ],
+  [
+   "Where are you?",
+   "2944 Patrick Henry Drive, Suite 43, Falls Church."
+  ]
+ ],
+ "photos": [
+  "1772236617396-2f8460293c07",
+  "1589710751893-f9a6770ad71b",
+  "1639629509821-c54cdd984227",
+  "1770999086860-143f54adf01b"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#18181B",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#18181B",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Archivo:wght@500;600;700",
+  "Space+Grotesk:wght@400;500;600"
+ ],
+ "hfont": "Archivo",
+ "bfont": "Space Grotesk",
+ "radius": "0",
+ "quotes": [
+  "Dipa is so sweet and does such a thorough job on each client!"
+ ]
+}

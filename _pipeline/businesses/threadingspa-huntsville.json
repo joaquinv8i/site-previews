@@ -1,0 +1,215 @@
+{
+ "tz": "America/Chicago",
+ "slug": "threadingspa-huntsville",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "ThreadingSpa",
+ "h1": "Threading and waxing studio on Memorial Parkway, Huntsville",
+ "sub": "Eyebrow threading and waxing, tinting, lash extensions and facials. Walk-ins welcome, or book online.",
+ "cta": [
+  "Book online",
+  "https://threadingspa.setmore.com/"
+ ],
+ "phone": "+19382974325",
+ "phone_disp": "(938) 297-4325",
+ "sms": false,
+ "email": "threadingspa2025@gmail.com",
+ "instagram": "threadingspahsv",
+ "address": "1407 Memorial Pkwy NW, Ste 17, Huntsville, AL 35801",
+ "area": "Huntsville",
+ "rating": "4.9",
+ "reviews": "67",
+ "hours": [
+  [
+   "10:30",
+   "19:00"
+  ],
+  [
+   "10:30",
+   "19:00"
+  ],
+  [
+   "10:30",
+   "19:00"
+  ],
+  [
+   "10:30",
+   "19:00"
+  ],
+  [
+   "10:30",
+   "19:00"
+  ],
+  [
+   "10:30",
+   "19:00"
+  ],
+  [
+   "11:00",
+   "19:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the studio's booking page.",
+ "menu": [
+  [
+   "Waxing",
+   [
+    [
+     "Eyebrow wax",
+     "30 min",
+     "$15"
+    ],
+    [
+     "Ear wax",
+     "20 min",
+     "$15"
+    ],
+    [
+     "Hand wax",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Bikini line",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Back wax",
+     "15 min",
+     "$35"
+    ],
+    [
+     "Brazilian wax",
+     "45 min",
+     "$55"
+    ]
+   ]
+  ],
+  [
+   "Threading and tint",
+   [
+    [
+     "Full arms threading",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Eyebrow tint",
+     "30 min",
+     "$20"
+    ],
+    [
+     "Eyelash tint",
+     "30 min",
+     "$25"
+    ]
+   ]
+  ],
+  [
+   "Facials",
+   [
+    [
+     "10-minute face massage",
+     "10 min",
+     "$20"
+    ],
+    [
+     "Bleach",
+     "30 min",
+     "$20"
+    ],
+    [
+     "Classic facial",
+     "1 hr",
+     "$50"
+    ],
+    [
+     "Anti-aging facial",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "Acne facial",
+     "1 hr",
+     "$55"
+    ]
+   ]
+  ],
+  [
+   "Lashes",
+   [
+    [
+     "Eyelash extension",
+     "20 min",
+     "$32"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Walk in or book",
+   "Come by, call, or book a time online."
+  ],
+  [
+   "Quick, careful work",
+   "Threading, waxing or tinting, done to your shape."
+  ],
+  [
+   "Add a facial",
+   "Classic, anti-aging or acne facials in the same visit."
+  ]
+ ],
+ "good": [
+  "Walk-ins, appointments and calls all welcome.",
+  "Open seven days, including Sunday from 11am.",
+  "Women-owned studio."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "No. Walk-ins are welcome, or book online to save a spot."
+  ],
+  [
+   "How much is an eyebrow wax?",
+   "$15."
+  ],
+  [
+   "When are you open?",
+   "Monday to Saturday 10:30am to 7pm. Sunday 11am to 7pm."
+  ],
+  [
+   "Where are you?",
+   "1407 Memorial Parkway NW, Suite 17, Huntsville."
+  ]
+ ],
+ "photos": [
+  "1589710751893-f9a6770ad71b",
+  "1772236617396-2f8460293c07",
+  "1770999086860-143f54adf01b",
+  "1639629509821-c54cdd984227"
+ ],
+ "pal": {
+  "bg": "#F0FDFA",
+  "ink": "#134E4A",
+  "soft": "#475569",
+  "line": "#CCFBF1",
+  "brand": "#0F766E",
+  "on": "#FFFFFF",
+  "acc": "#0E7490"
+ },
+ "fonts": [
+  "Playfair+Display:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Great price and service. Will be back.",
+  "Found my new threading salon!!",
+  "Had such a good experience!! My eyebrows look amazing!!"
+ ]
+}
