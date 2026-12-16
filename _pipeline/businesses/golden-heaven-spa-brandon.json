@@ -1,0 +1,105 @@
+{
+ "tz": "America/New_York",
+ "slug": "golden-heaven-spa-brandon",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Golden Heaven Spa",
+ "h1": "Massage and facials on Lithia Pinecrest Road, Brandon",
+ "sub": "Customized massage and facial treatments from a licensed massage therapist and esthetician. Call to book.",
+ "cta": [
+  "Call to book",
+  null
+ ],
+ "phone": "+18134214324",
+ "phone_disp": "(813) 421-4324",
+ "sms": false,
+ "email": "goldenheavenbrandon@gmail.com",
+ "instagram": "",
+ "address": "411 Lithia Pinecrest Rd, Brandon, FL 33511",
+ "area": "Brandon",
+ "rating": "4.9",
+ "reviews": "98",
+ "hours": null,
+ "menu_h": "Treatments",
+ "menu_intro": "Each treatment is customized. Call for times and prices.",
+ "menu": [
+  [
+   "Treatments",
+   [
+    [
+     "Custom massage",
+     null,
+     null
+    ],
+    [
+     "Facial treatment",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Call",
+   "Online booking is paused, so call to book."
+  ],
+  [
+   "Tell us what hurts",
+   "Treatments are customized to what you need."
+  ],
+  [
+   "Come in",
+   "411 Lithia Pinecrest Road, Brandon."
+  ]
+ ],
+ "good": [
+  "Licensed massage therapist and esthetician.",
+  "Help with chronic pain, daily stress and mobility."
+ ],
+ "faq": [
+  [
+   "How do I book?",
+   "Call (813) 421-4324. Online booking is paused right now."
+  ],
+  [
+   "What do you offer?",
+   "Customized massage and facial treatments."
+  ],
+  [
+   "What can massage help with?",
+   "The focus is chronic pain, daily stress and mobility."
+  ],
+  [
+   "Where are you?",
+   "411 Lithia Pinecrest Road, Brandon, FL 33511."
+  ]
+ ],
+ "photos": [
+  "1741522509438-a120c0bb5e88",
+  "1745327883508-b6cd32e5dde5",
+  "1757689314932-bec6e9c39e51",
+  "1515377905703-c4788e51af15"
+ ],
+ "pal": {
+  "bg": "#FAFAF5",
+  "ink": "#1C1917",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#3F6212",
+  "on": "#FFFFFF",
+  "acc": "#3F6212"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "Excellent massage and very easy to schedule will definitely return.",
+  "Amazing massage and the atmosphere was also very relaxing.",
+  "Ana did an amazing job, strong hands and exceptional service."
+ ]
+}

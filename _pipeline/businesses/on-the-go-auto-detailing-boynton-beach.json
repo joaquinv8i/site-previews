@@ -1,0 +1,269 @@
+{
+ "tz": "America/New_York",
+ "slug": "on-the-go-auto-detailing-boynton-beach",
+ "kind": "service",
+ "book_h": "How to book",
+ "name": "On the Go Auto Detailing",
+ "h1": "Mobile car detailing in South Florida",
+ "sub": "Interior and exterior detailing, paint correction and add-ons, done where your car is parked. Book online.",
+ "cta": [
+  "Book online",
+  "https://onthegodetailing.setmore.com/"
+ ],
+ "phone": "+15616145507",
+ "phone_disp": "(561) 614-5507",
+ "sms": false,
+ "email": "otgdetailing.support@gmail.com",
+ "instagram": "onthegodetailingfl",
+ "address": "Mobile service in South Florida",
+ "area": "South Florida",
+ "rating": "5.0",
+ "reviews": "67",
+ "hours": [
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  null,
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page. Larger vehicles cost a little more.",
+ "menu": [
+  [
+   "Sedan",
+   [
+    [
+     "Mini interior detail",
+     "2 hr",
+     "$90"
+    ],
+    [
+     "Mini exterior detail",
+     "2 hr",
+     "$70"
+    ],
+    [
+     "Luxury interior detail",
+     "4 hr",
+     "$220"
+    ],
+    [
+     "Luxury exterior detail",
+     "3 hr",
+     "$180"
+    ]
+   ]
+  ],
+  [
+   "SUV",
+   [
+    [
+     "Mini interior detail",
+     "2 hr",
+     "$100"
+    ],
+    [
+     "Mini exterior detail",
+     "2 hr",
+     "$80"
+    ],
+    [
+     "Luxury interior detail",
+     "4 hr",
+     "$230"
+    ],
+    [
+     "Luxury exterior detail",
+     "3 hr",
+     "$200"
+    ]
+   ]
+  ],
+  [
+   "Truck",
+   [
+    [
+     "Mini interior detail",
+     "2 hr",
+     "$110"
+    ],
+    [
+     "Mini exterior detail",
+     "2 hr",
+     "$100"
+    ],
+    [
+     "Luxury interior detail",
+     "4 hr",
+     "$240"
+    ],
+    [
+     "Luxury exterior detail",
+     "3 hr",
+     "$220"
+    ]
+   ]
+  ],
+  [
+   "Add-ons",
+   [
+    [
+     "Leather cleaning and conditioning",
+     "20 min",
+     "$45"
+    ],
+    [
+     "Pet hair removal",
+     "30 min",
+     "$50 to $110"
+    ],
+    [
+     "Engine bay cleaning",
+     "30 min",
+     "$70"
+    ],
+    [
+     "Carpet shampoo",
+     "1 hr",
+     "$100 to $160"
+    ],
+    [
+     "Seat shampoo",
+     "1 hr",
+     "$120 to $180"
+    ],
+    [
+     "Headlight restoration",
+     "30 min",
+     "$100"
+    ],
+    [
+     "Child car seat detail",
+     "20 min",
+     "$20"
+    ],
+    [
+     "Odor removal",
+     "30 min",
+     "$50 to $150"
+    ],
+    [
+     "Motorcycle detailing",
+     "1 hr",
+     "$80"
+    ]
+   ]
+  ],
+  [
+   "Paint",
+   [
+    [
+     "Hard paste wax, sedan",
+     "30 min",
+     "$60"
+    ],
+    [
+     "Clay bar and iron removal, sedan",
+     "1 hr",
+     "$90"
+    ],
+    [
+     "Polymer ceramic protection, sedan",
+     "40 min",
+     "$120"
+    ],
+    [
+     "Paint correction level 1, sedan",
+     "2 hr",
+     "$250"
+    ],
+    [
+     "Paint correction level 2, sedan",
+     "3 hr",
+     "$600"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time on the booking page."
+  ],
+  [
+   "We come to you",
+   "Your car gets detailed where it is parked."
+  ],
+  [
+   "Pay online",
+   "Payment can be made online."
+  ]
+ ],
+ "good": [
+  "Open Monday to Friday, 8am to 5pm.",
+  "Luxury exterior detail includes paste wax that lasts about 3 to 4 months.",
+  "Polymer ceramic protection is not a permanent coating."
+ ],
+ "faq": [
+  [
+   "How much is a detail?",
+   "A mini exterior detail for a sedan is $70. A luxury interior detail for a sedan is $220."
+  ],
+  [
+   "Do you come to me?",
+   "Yes. It is a mobile service in South Florida."
+  ],
+  [
+   "When are you open?",
+   "Monday to Friday, 8am to 5pm. Closed on weekends."
+  ],
+  [
+   "Do you do paint correction?",
+   "Yes. Level 1 starts at $250 for a sedan and level 2 at $600."
+  ]
+ ],
+ "photos": [
+  "1780558852670-3f49298ecc1f",
+  "1761312834150-4beefff097a7",
+  "1633014041037-f5446fb4ce99",
+  "1708805282683-50a060eba80f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#0C4A6E",
+  "on": "#FFFFFF",
+  "acc": "#B45309"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "8px",
+ "quotes": [
+  "Worth every penny.",
+  "They went above and beyond my expectations.",
+  "Professional and timely , was truly a great experience having my car cleaned and detailed"
+ ]
+}

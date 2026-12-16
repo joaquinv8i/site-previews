@@ -1,0 +1,124 @@
+{
+ "tz": "America/Chicago",
+ "slug": "peace-and-love-studios-spring",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Peace & Love Studios",
+ "h1": "Sensory-friendly kids' haircuts in Spring",
+ "sub": "Private suite sessions that help children get through haircuts calmly, at their own pace. Book online.",
+ "cta": [
+  "Book online",
+  "https://peaceandlovestudios.setmore.com/"
+ ],
+ "phone": "+18328040653",
+ "phone_disp": "(832) 804-0653",
+ "sms": false,
+ "email": "peaceandlovestudiosjr@gmail.com",
+ "instagram": "jellyrobinson",
+ "address": "Spring, TX 77379",
+ "area": "Spring",
+ "rating": "5.0",
+ "reviews": "33",
+ "hours": [
+  null,
+  null,
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "From the booking page.",
+ "menu": [
+  [
+   "Sessions",
+   [
+    [
+     "Private suite sensory session",
+     "1 hr",
+     "$110"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a session",
+   "Pick a time online. Sessions are one hour in a private suite."
+  ],
+  [
+   "Go at their pace",
+   "Up to an hour of haircut tolerance work, pairing and shaping."
+  ],
+  [
+   "Trust the process",
+   "A full haircut on the first visit is not guaranteed."
+  ]
+ ],
+ "good": [
+  "Free to cancel or reschedule up to 24 hours before.",
+  "Inside 24 hours, the deposit is kept as the cancellation fee.",
+  "Closed Monday and Tuesday."
+ ],
+ "faq": [
+  [
+   "Who is this for?",
+   "Children who find haircuts hard. The sessions aim for stress-free grooming."
+  ],
+  [
+   "How much is a session?",
+   "$110 for a one-hour private suite session."
+  ],
+  [
+   "Will my child get a full haircut the first time?",
+   "Not always. Haircuts on the first visit are not guaranteed."
+  ],
+  [
+   "When are you open?",
+   "Wednesday to Sunday, 10am to 6pm. Closed Monday and Tuesday."
+  ]
+ ],
+ "photos": [
+  "1521490878864-a50e9fcb5718",
+  "1536520002442-39764a41e987",
+  "1759134198561-e2041049419c",
+  "1605497788044-5a32c7078486"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E4ECFC",
+  "brand": "#0F766E",
+  "on": "#FFFFFF",
+  "acc": "#2563EB"
+ },
+ "fonts": [
+  "Baloo+2:wght@500;600;700",
+  "Nunito+Sans:wght@400;600;700"
+ ],
+ "hfont": "Baloo 2",
+ "bfont": "Nunito Sans",
+ "radius": "0",
+ "quotes": [
+  "Jelly is the real deal. You can't teach compassion. You either have it or you don't.",
+  "I 10000% recommend bringing your kiddos",
+  "Ms. Jelly is the Absolute BEST!"
+ ]
+}

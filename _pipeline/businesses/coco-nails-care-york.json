@@ -1,0 +1,217 @@
+{
+ "tz": "America/New_York",
+ "slug": "coco-nails-care-york",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Coco Nails Care",
+ "h1": "Nail salon on Carlisle Road, York",
+ "sub": "Manicures, gel, acrylic, dip, builder gel and pedicures. Book online.",
+ "cta": [
+  "Book online",
+  "https://cocoyorkpa.setmore.com/"
+ ],
+ "phone": "+17177641658",
+ "phone_disp": "(717) 764-1658",
+ "sms": false,
+ "email": "cocoyorkpa@gmail.com",
+ "instagram": "cocoyorkpa",
+ "address": "2323 Carlisle Rd, York, PA 17408",
+ "area": "York",
+ "rating": "4.7",
+ "reviews": "43",
+ "hours": [
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  null
+ ],
+ "menu_h": "Services",
+ "menu_intro": "Services and times from the booking page. Call for prices.",
+ "menu": [
+  [
+   "Manicure",
+   [
+    [
+     "Regular manicure",
+     "20 min",
+     null
+    ],
+    [
+     "Gel manicure",
+     "40 min",
+     null
+    ],
+    [
+     "Acrylic full set",
+     "55 min",
+     null
+    ],
+    [
+     "Acrylic fill-in",
+     "45 min",
+     null
+    ],
+    [
+     "Dipping powder",
+     "45 min",
+     null
+    ],
+    [
+     "Builder gel full set",
+     "1 hr",
+     null
+    ],
+    [
+     "Builder gel fill-in",
+     "1 hr",
+     null
+    ],
+    [
+     "Hybrid gel full set",
+     "1 hr",
+     null
+    ],
+    [
+     "Hybrid gel fill-in",
+     "1 hr",
+     null
+    ],
+    [
+     "Gel overlay",
+     "40 min",
+     null
+    ]
+   ]
+  ],
+  [
+   "Pedicure",
+   [
+    [
+     "Basic pedicure",
+     "30 min",
+     null
+    ],
+    [
+     "Coco pedicure",
+     "45 min",
+     null
+    ],
+    [
+     "Spa pedicure",
+     "1 hr",
+     null
+    ],
+    [
+     "Gel polish on a pedicure",
+     "",
+     "$15 extra"
+    ]
+   ]
+  ],
+  [
+   "Extras",
+   [
+    [
+     "Polish change, regular",
+     "15 min",
+     null
+    ],
+    [
+     "Polish change, gel",
+     "15 min",
+     null
+    ],
+    [
+     "Cuticle clean with a service",
+     "10 min",
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Fill in the form",
+   "New clients fill in a short form before the first visit."
+  ],
+  [
+   "Book a time",
+   "Pick a service and a time online or call."
+  ],
+  [
+   "Come in",
+   "2323 Carlisle Road, York."
+  ]
+ ],
+ "good": [
+  "Nail art and extra length cost extra.",
+  "Regular polish is not covered once you leave the salon.",
+  "Open Saturday 9am to 5pm."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Monday to Friday 10am to 7pm. Saturday 9am to 5pm. Closed Sunday."
+  ],
+  [
+   "Do you do dip and builder gel?",
+   "Yes. Dipping powder, builder gel and hybrid gel sets and fills."
+  ],
+  [
+   "Is gel extra on a pedicure?",
+   "Yes, gel polish is $15 extra on a pedicure."
+  ],
+  [
+   "I'm new. What do I need?",
+   "Please fill in the new client form before your first appointment."
+  ]
+ ],
+ "photos": [
+  "1604654894610-df63bc536371",
+  "1632345031435-8727f6897d53",
+  "1775500835259-d3b3f6d6e2f2",
+  "1610992015762-45dca7fa3a85"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#6B4A5E",
+  "line": "#FBCFE8",
+  "brand": "#BE185D",
+  "on": "#FFFFFF",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Playfair+Display:wght@600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Would not dream of going anywhere else to have my nails done.",
+  "Salon is super clean and inviting.",
+  "clean, timely, friendly, and professional."
+ ]
+}

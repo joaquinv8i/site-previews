@@ -1,0 +1,187 @@
+{
+ "tz": "America/Detroit",
+ "slug": "glitter-and-fade-kids-salon-lansing",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Glitter & Fade Kid's Salon",
+ "h1": "Kids' hair salon on Elmwood Road, Lansing",
+ "sub": "Kids' haircuts, first haircuts, curly and textured hair, sensory-sensitive cuts and play rooms. Book online.",
+ "cta": [
+  "Book online",
+  "https://glitterfadekids.setmore.com/"
+ ],
+ "phone": "+15176106243",
+ "phone_disp": "(517) 610-6243",
+ "sms": false,
+ "email": "glitterfadekids@gmail.com",
+ "instagram": "glitterfadekids",
+ "address": "426 Elmwood Rd, Lansing, MI 48917",
+ "area": "Lansing",
+ "rating": "4.9",
+ "reviews": "499",
+ "hours": [
+  [
+   "10:00",
+   "18:00"
+  ],
+  null,
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "17:00"
+  ],
+  [
+   "10:00",
+   "15:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Some of the prices from the booking page. The full list has more styles and services.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Complete haircut, senior stylist",
+     "25 to 30 min",
+     "$27"
+    ],
+    [
+     "Child haircut with shampoo",
+     "40 min",
+     "$32"
+    ],
+    [
+     "Sensory-sensitive complete haircut",
+     "45 min",
+     "$30"
+    ],
+    [
+     "Curly kids cut",
+     "1 hr 30 min",
+     "from $55"
+    ],
+    [
+     "Adult clipper cut",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Beard or neck trim",
+     "10 min",
+     "$10"
+    ]
+   ]
+  ],
+  [
+   "Spa and nails",
+   [
+    [
+     "Manicure, child",
+     "30 min",
+     "$20"
+    ],
+    [
+     "Manicure, adult",
+     "40 min",
+     "$40"
+    ],
+    [
+     "Shampoo and blow dry",
+     "30 min",
+     "$20"
+    ],
+    [
+     "Mini Spa 1",
+     "45 min",
+     "$27"
+    ],
+    [
+     "Macro Spa 1",
+     "1 hr 30 min",
+     "$57"
+    ]
+   ]
+  ],
+  [
+   "Color",
+   [
+    [
+     "All over color",
+     "3 hr",
+     "from $75"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Pick the right stylist",
+   "Book with the stylist who does the service you need."
+  ],
+  [
+   "Sign the waiver",
+   "A signed waiver is needed to use the play rooms."
+  ],
+  [
+   "Arrive on time",
+   "5 or more minutes late may mean rescheduling."
+  ]
+ ],
+ "good": [
+  "Sensory-sensitive cuts are 45 minutes.",
+  "Play rooms for families.",
+  "Closed Tuesday and Sunday."
+ ],
+ "faq": [
+  [
+   "Do you do first haircuts?",
+   "Yes, first haircuts are one of the main services."
+  ],
+  [
+   "Is there an option for sensory-sensitive kids?",
+   "Yes. A sensory-sensitive complete haircut is $30 and takes 45 minutes."
+  ],
+  [
+   "Do you cut adults too?",
+   "Yes, an adult clipper cut is $35."
+  ],
+  [
+   "When are you open?",
+   "Monday, Wednesday and Thursday 10am to 6pm. Friday 10am to 5pm. Saturday 10am to 3pm."
+  ]
+ ],
+ "photos": [
+  "1521490878864-a50e9fcb5718",
+  "1536520002442-39764a41e987",
+  "1605497788044-5a32c7078486",
+  "1759134198561-e2041049419c"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#BE185D",
+  "on": "#FFFFFF",
+  "acc": "#2563EB"
+ },
+ "fonts": [
+  "Baloo+2:wght@500;600;700",
+  "Nunito+Sans:wght@400;600;700"
+ ],
+ "hfont": "Baloo 2",
+ "bfont": "Nunito Sans",
+ "radius": "0",
+ "quotes": [
+  "Highly recommend. My son has level 3 non verbal autism. Kelsey is amazing."
+ ]
+}
