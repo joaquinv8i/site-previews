@@ -1,0 +1,161 @@
+{
+ "tz": "America/New_York",
+ "slug": "sun-and-moon-barber-raleigh",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Sun and Moon Barber",
+ "h1": "Barber in Raleigh",
+ "sub": "Haircuts, skin fades, beard trims and kids' cuts from a husband-and-wife barber team. Book online.",
+ "cta": [
+  "Book online",
+  "https://sunandmoonbarber.setmore.com/"
+ ],
+ "phone": "+19102801865",
+ "phone_disp": "(910) 280-1865",
+ "sms": false,
+ "email": "sunandmoonbarber@gmail.com",
+ "instagram": "",
+ "address": "Raleigh, NC 27605",
+ "area": "Raleigh",
+ "rating": "5.0",
+ "reviews": "112",
+ "hours": [
+  null,
+  [
+   "09:30",
+   "17:00"
+  ],
+  [
+   "09:30",
+   "17:00"
+  ],
+  null,
+  [
+   "09:30",
+   "17:00"
+  ],
+  [
+   "09:30",
+   "17:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Cuts",
+   [
+    [
+     "Short haircut",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Skin fade",
+     "40 min",
+     "$40"
+    ],
+    [
+     "Buzz cut",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Long cut (past the shoulders)",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Kids cut",
+     "30 min",
+     "$30"
+    ]
+   ]
+  ],
+  [
+   "Beard",
+   [
+    [
+     "Beard trim",
+     "30 min",
+     "$15"
+    ],
+    [
+     "Haircut with beard trim",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Skin fade with beard trim",
+     "1 hr",
+     "$50"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Get your cut",
+   "Andrew or Annie takes care of you."
+  ],
+  [
+   "Park on the street",
+   "Street parking, and please keep the walkway clear."
+  ]
+ ],
+ "good": [
+  "A husband-and-wife team: Andrew and Annie.",
+  "Open Tuesday, Wednesday, Friday and Saturday.",
+  "Long cut prices vary with time."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "A short haircut is $35. A skin fade is $40."
+  ],
+  [
+   "When are you open?",
+   "Tuesday, Wednesday, Friday and Saturday, 9:30am to 5pm. Closed Sunday, Monday and Thursday."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes. A kids cut is $30."
+  ],
+  [
+   "Where do I park?",
+   "Street parking, unless posted otherwise. Please don't park in front of the walkway."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1585747860715-2ba37e788b70",
+  "1792523227995-9ac04cf1d94d",
+  "1621605815971-fbc98d665033"
+ ],
+ "pal": {
+  "bg": "#FAF7F2",
+  "ink": "#1C1917",
+  "soft": "#57534E",
+  "line": "#E7E0D4",
+  "brand": "#92400E",
+  "on": "#FFFFFF",
+  "acc": "#1E3A8A"
+ },
+ "fonts": [
+  "Outfit:wght@500;600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "They are never in a hurry and you always get a quality haircut.",
+  "Attention to detail sets him apart.",
+  "He is extremely friendly, personable, and experienced."
+ ]
+}

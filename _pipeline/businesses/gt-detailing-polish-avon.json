@@ -1,0 +1,161 @@
+{
+ "tz": "America/New_York",
+ "slug": "gt-detailing-polish-avon",
+ "kind": "service",
+ "book_h": "How to book",
+ "name": "GT Detailing & Polish",
+ "h1": "Car detailing in Avon, Ohio",
+ "sub": "Full details, interiors, wash and wax, headlight restoration and ceramic coating. Book online.",
+ "cta": [
+  "Book online",
+  "https://gtdetailingpolish.setmore.com/"
+ ],
+ "phone": "+14407528816",
+ "phone_disp": "(440) 752-8816",
+ "sms": false,
+ "email": "gtautodetailingbiz@gmail.com",
+ "instagram": "gtdetailingpolish",
+ "address": "Serving Avon, Ohio and nearby areas",
+ "area": "Avon",
+ "rating": "5.0",
+ "reviews": "94",
+ "hours": null,
+ "menu_h": "Prices",
+ "menu_intro": "Starting prices and times from the booking page. Prices can vary by vehicle.",
+ "menu": [
+  [
+   "Details",
+   [
+    [
+     "Premium full detail",
+     "2 hr",
+     "$229.99"
+    ],
+    [
+     "Full detail",
+     "1 hr 30 min",
+     "$199.99"
+    ],
+    [
+     "Premium interior",
+     "2 hr 30 min",
+     "$169.99"
+    ],
+    [
+     "Basic interior",
+     "2 hr",
+     "$159.99"
+    ],
+    [
+     "Wash and wax",
+     "2 hr",
+     "$69.99"
+    ],
+    [
+     "Exterior",
+     "1 hr 30 min",
+     "$34.99"
+    ]
+   ]
+  ],
+  [
+   "Add-ons and extras",
+   [
+    [
+     "Ozone odor removal",
+     "1 hr",
+     "$50"
+    ],
+    [
+     "Headlight restoration",
+     "1 hr",
+     "$50"
+    ],
+    [
+     "Baby seat cleaning",
+     "20 min",
+     "$25"
+    ],
+    [
+     "Maintenance wash (returning customers)",
+     "1 hr",
+     "$50"
+    ]
+   ]
+  ],
+  [
+   "Ceramic coating",
+   [
+    [
+     "Ceramic coating consultation",
+     "6 hr",
+     "$999.99"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time on the booking page."
+  ],
+  [
+   "Get your detail",
+   "Inside, outside or both, from a quick exterior to a premium full detail."
+  ],
+  [
+   "Keep it clean",
+   "Returning customers can book a weekly, bi-weekly or monthly maintenance wash."
+  ]
+ ],
+ "good": [
+  "All prices are starting rates.",
+  "Not sure what you need? Book the $1 consultation.",
+  "Ceramic coating by a System X certified installer."
+ ],
+ "faq": [
+  [
+   "How much is a full detail?",
+   "A full detail starts at $199.99. The premium full detail starts at $229.99."
+  ],
+  [
+   "Do you do interiors only?",
+   "Yes. A basic interior starts at $159.99 and a premium interior with extraction cleaning at $169.99."
+  ],
+  [
+   "Do you offer ceramic coating?",
+   "Yes, from a System X certified installer. Book a consultation to go over the options."
+  ],
+  [
+   "Where do you work?",
+   "Avon, Ohio and the surrounding areas."
+  ]
+ ],
+ "photos": [
+  "1780558852670-3f49298ecc1f",
+  "1761312834150-4beefff097a7",
+  "1633014041037-f5446fb4ce99",
+  "1708805282683-50a060eba80f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E3A8A",
+  "on": "#FFFFFF",
+  "acc": "#B45309"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "8px",
+ "quotes": [
+  "Gabe did a great job!",
+  "He’s very professional, and my car was spotless.",
+  "Gabe and friend did awesome job."
+ ]
+}

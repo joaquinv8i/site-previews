@@ -1,0 +1,245 @@
+{
+ "tz": "America/Detroit",
+ "slug": "ez-pristine-mobile-detail-redford",
+ "kind": "service",
+ "book_h": "How to book",
+ "name": "Ez Pristine Mobile Detail",
+ "h1": "Mobile car detailing in Redford and Livonia",
+ "sub": "Full details, interiors, exteriors, ceramic and wax coatings, done in your driveway. Book online.",
+ "cta": [
+  "Book online",
+  "https://ezdetail.setmore.com/"
+ ],
+ "phone": "+16165359470",
+ "phone_disp": "(616) 535-9470",
+ "sms": false,
+ "email": "ez.pristine.detail@gmail.com",
+ "instagram": "ez.pristine.detail",
+ "address": "Mobile service from Redford, Michigan",
+ "area": "Redford",
+ "rating": "5.0",
+ "reviews": "99",
+ "hours": [
+  [
+   "07:00",
+   "20:00"
+  ],
+  [
+   "07:00",
+   "20:00"
+  ],
+  [
+   "07:00",
+   "20:00"
+  ],
+  [
+   "07:00",
+   "20:00"
+  ],
+  [
+   "07:00",
+   "20:00"
+  ],
+  [
+   "07:00",
+   "20:00"
+  ],
+  [
+   "07:00",
+   "20:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Full details",
+   [
+    [
+     "Ez Tier 1 full detail",
+     "2 hr 30 min",
+     "$250"
+    ],
+    [
+     "Ez Tier 2 full detail",
+     "2 hr",
+     "$355"
+    ],
+    [
+     "Ez Tier 3 full detail",
+     "3 hr",
+     "$455"
+    ]
+   ]
+  ],
+  [
+   "Interior",
+   [
+    [
+     "Tier 1 interior",
+     "2 hr",
+     "$150"
+    ],
+    [
+     "Tier 2 interior",
+     "3 hr",
+     "$220"
+    ],
+    [
+     "Tier 3 interior",
+     "3 hr",
+     "$345"
+    ],
+    [
+     "Interior monthly maintenance",
+     "2 hr",
+     "$140"
+    ]
+   ]
+  ],
+  [
+   "Exterior",
+   [
+    [
+     "Tier 1 exterior",
+     "1 hr 10 min",
+     "$95"
+    ],
+    [
+     "Tier 2 exterior",
+     "2 hr",
+     "$175"
+    ],
+    [
+     "Tier 3 exterior",
+     "3 hr",
+     "$280"
+    ],
+    [
+     "Exterior monthly maintenance",
+     "2 hr",
+     "$90"
+    ]
+   ]
+  ],
+  [
+   "Coatings",
+   [
+    [
+     "Ceramic coating",
+     "7 hr",
+     "from $695"
+    ],
+    [
+     "Wax coating",
+     "2 hr",
+     "$225"
+    ],
+    [
+     "Leather protection coating",
+     "30 min",
+     "$50"
+    ]
+   ]
+  ],
+  [
+   "Extras",
+   [
+    [
+     "Odor removal",
+     "1 hr",
+     "$150"
+    ],
+    [
+     "Hazard stain removal",
+     "1 hr",
+     "$100"
+    ],
+    [
+     "Engine bay clean",
+     "25 min",
+     "$50"
+    ],
+    [
+     "Headlight restoration",
+     "1 hr",
+     "$95"
+    ],
+    [
+     "Headlight tint",
+     "30 min",
+     "$95"
+    ],
+    [
+     "Tail-light tint",
+     "30 min",
+     "$95"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a tier and a time on the booking page."
+  ],
+  [
+   "We come to you",
+   "Your car gets detailed in your driveway or wherever it's parked."
+  ],
+  [
+   "Drive off clean",
+   "Ask about monthly maintenance to keep it that way."
+  ]
+ ],
+ "good": [
+  "Open every day, 7am to 8pm.",
+  "Tier 1 includes a two-bucket snow foam hand wash.",
+  "Gift cards for $100, $200 and $350."
+ ],
+ "faq": [
+  [
+   "How much is a full detail?",
+   "Ez Tier 1 is $250. Tier 2 is $355 and Tier 3 is $455."
+  ],
+  [
+   "Do you come to me?",
+   "Yes. It's a mobile service, so the detail happens at your location in Michigan."
+  ],
+  [
+   "Do you do ceramic coating?",
+   "Yes, from $695. Price varies by vehicle."
+  ],
+  [
+   "When are you open?",
+   "Every day, 7am to 8pm."
+  ]
+ ],
+ "photos": [
+  "1761312834150-4beefff097a7",
+  "1708805282683-50a060eba80f",
+  "1780558852670-3f49298ecc1f",
+  "1633014041037-f5446fb4ce99"
+ ],
+ "pal": {
+  "bg": "#F7FAF7",
+  "ink": "#14532D",
+  "soft": "#4B5563",
+  "line": "#DCE7DC",
+  "brand": "#166534",
+  "on": "#FFFFFF",
+  "acc": "#92400E"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "8px",
+ "quotes": [
+  "Erick did an amazing job on my truck, he explained everything before he started the service.",
+  "It looks brand new!",
+  "Very professional and very talented!"
+ ]
+}
