@@ -1,0 +1,126 @@
+{
+ "tz": "America/Chicago",
+ "slug": "mk-alterations-katy",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "MK Alterations",
+ "h1": "Alterations in Katy, Texas",
+ "sub": "Wedding dresses, dresses and pants fitted by appointment. Book a 30 minute fitting online.",
+ "cta": [
+  "Book a fitting",
+  "https://mkalterations.setmore.com/"
+ ],
+ "phone": "+13468128653",
+ "phone_disp": "(346) 812-8653",
+ "sms": false,
+ "email": "mk.altdesign@gmail.com",
+ "instagram": "",
+ "address": "Katy, TX 77450",
+ "area": "Katy",
+ "rating": "4.9",
+ "reviews": "141",
+ "hours": null,
+ "menu_h": "Fittings and alterations",
+ "menu_intro": "Fittings are by appointment. Prices aren't listed online yet, so ask at your fitting.",
+ "menu": [
+  [
+   "Book a visit",
+   [
+    [
+     "Fitting",
+     "30 min",
+     null
+    ]
+   ]
+  ],
+  [
+   "What people bring in",
+   [
+    [
+     "Wedding dresses",
+     null,
+     null
+    ],
+    [
+     "Dresses, including back and shoulder adjustments",
+     null,
+     null
+    ],
+    [
+     "Pants",
+     null,
+     null
+    ],
+    [
+     "Small alterations",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a fitting",
+   "Pick a 30 minute time online."
+  ],
+  [
+   "Try it on",
+   "Bring the garment so it can be fitted on you."
+  ],
+  [
+   "Pick it up",
+   "Collect it once the work is done."
+  ]
+ ],
+ "good": [
+  "Fittings are by appointment.",
+  "Pants and small alterations are welcome too.",
+  "Online booking is open any time."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "Yes. Book a 30 minute fitting online."
+  ],
+  [
+   "Do you alter wedding dresses?",
+   "Yes. Book a fitting and bring the dress with you."
+  ],
+  [
+   "Do you take small jobs?",
+   "Yes. You can book for pants and other small alterations."
+  ],
+  [
+   "How much does it cost?",
+   "Call (346) 812-8653 or ask at your fitting."
+  ]
+ ],
+ "photos": [
+  "1633655442356-ab2dbc69c772",
+  "1536867520774-5b4f2628a69b",
+  "1625479142928-c2f2914318f2",
+  "1497997092403-f091fcf5b6c4"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#1E293B",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E3A8A",
+  "on": "#FFFFFF",
+  "acc": "#9A3412"
+ },
+ "fonts": [
+  "Cormorant+Infant:wght@500;600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Cormorant Infant",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Great and professional service.",
+  "fit me like a glove.",
+  "It was a great experience."
+ ]
+}

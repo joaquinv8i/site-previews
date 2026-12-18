@@ -1,0 +1,153 @@
+{
+ "tz": "America/New_York",
+ "slug": "status-barbershop-buford",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Status Barbershop",
+ "h1": "Barbershop on South Bogan Road, Buford",
+ "sub": "Skin fades, tapers, beard work, designs and kids' cuts, plus a full service with facial. Book online.",
+ "cta": [
+  "Book online",
+  "https://statusbuford.setmore.com/"
+ ],
+ "phone": "+19158016706",
+ "phone_disp": "(915) 801-6706",
+ "sms": false,
+ "email": "nc.cuts12@gmail.com",
+ "instagram": "statusbuford",
+ "address": "3616 S Bogan Rd, Suite 203, Buford, GA 30519",
+ "area": "Buford",
+ "rating": "5.0",
+ "reviews": "650",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "11:00",
+   "19:00"
+  ],
+  [
+   "11:00",
+   "19:00"
+  ],
+  [
+   "11:00",
+   "19:00"
+  ],
+  [
+   "11:00",
+   "20:00"
+  ],
+  [
+   "11:00",
+   "20:00"
+  ],
+  [
+   "11:00",
+   "19:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the booking page.",
+ "menu": [
+  [
+   "Cuts",
+   [
+    [
+     "Haircut: regular, skin fade or taper, eyebrows included if you like",
+     null,
+     "$50"
+    ],
+    [
+     "Haircut and beard: line-up and sculpting",
+     null,
+     "$50"
+    ],
+    [
+     "Haircut and design",
+     null,
+     "$50"
+    ],
+    [
+     "Kids cut, 13 and under",
+     null,
+     "$35"
+    ]
+   ]
+  ],
+  [
+   "Full service",
+   [
+    [
+     "Haircut, shampoo, facial scrub, hot towel steamer, black mask and 24k gold mask",
+     null,
+     "$100"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Get your cut",
+   "Fade, taper, beard or design."
+  ],
+  [
+   "Stay longer if you like",
+   "The full service adds a shampoo, facial scrub, hot towel and masks."
+  ]
+ ],
+ "good": [
+  "Kids 13 and under are $35.",
+  "Eyebrows are included with a haircut if you want them.",
+  "Open until 8pm Thursday and Friday."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "A haircut is $50. Kids 13 and under are $35."
+  ],
+  [
+   "What's in the full service?",
+   "A haircut, shampoo, facial scrub, hot towel steamer, black mask and 24k gold mask for $100."
+  ],
+  [
+   "When are you open?",
+   "Monday to Wednesday and Saturday 11am to 7pm, Thursday and Friday 11am to 8pm. Closed Sunday."
+  ],
+  [
+   "Where are you?",
+   "3616 S Bogan Road, Suite 203, Buford."
+  ]
+ ],
+ "photos": [
+  "1621605815971-fbc98d665033",
+  "1647140655214-e4a2d914971f",
+  "1503951914875-452162b0f3f1",
+  "1585747860715-2ba37e788b70"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#18181B",
+  "soft": "#475569",
+  "line": "#D6D3D1",
+  "brand": "#18181B",
+  "on": "#FFFFFF",
+  "acc": "#B91C1C"
+ },
+ "fonts": [
+  "Archivo:wght@500;600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Archivo",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Kevin did a great job!",
+  "the cut came out clean, sharp, and exactly what I was looking for.",
+  "it was the absolute best!"
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "tz": "America/New_York",
+ "slug": "medford-nail-bar-medford",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Medford Nail Bar",
+ "h1": "Nail salon on Mystic Valley Parkway, Medford",
+ "sub": "Gel, dip powder, acrylic and Gel X, with pedicures and waxing. See every price, then book online.",
+ "cta": [
+  "Book online",
+  "https://medfordnailsbar.setmore.com/"
+ ],
+ "phone": "+17812193811",
+ "phone_disp": "(781) 219-3811",
+ "sms": false,
+ "email": "medfordnailsbar@gmail.com",
+ "instagram": "",
+ "address": "4110 Mystic Valley Pkwy, Medford, MA 02155",
+ "area": "Medford",
+ "rating": "4.5",
+ "reviews": "920",
+ "hours": [
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Manicures",
+   [
+    [
+     "Classic manicure",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Gel manicure",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Gel manicure with soak off",
+     "45 min",
+     "$38"
+    ],
+    [
+     "Gel manicure with French tips",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Signature manicure",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Color change, hands",
+     "15 min",
+     "$17"
+    ],
+    [
+     "Gel color change, hands",
+     "30 min",
+     "$28"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Classic pedicure",
+     "30 min",
+     "$38"
+    ],
+    [
+     "Gel pedicure",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Deluxe pedicure",
+     "45 min",
+     "$55"
+    ],
+    [
+     "Color change, toes",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Gel color change, toes",
+     "35 min",
+     "$35"
+    ],
+    [
+     "Kids pedicure, 10 and under",
+     "20 min",
+     "$25"
+    ]
+   ]
+  ],
+  [
+   "Dip powder",
+   [
+    [
+     "Dip powder",
+     "45 min",
+     "$48"
+    ],
+    [
+     "Dip powder with soak off",
+     "45 min",
+     "$53"
+    ],
+    [
+     "Dip powder with French tips",
+     "1 hr",
+     "$58"
+    ],
+    [
+     "Dip powder ombre",
+     "1 hr",
+     "$63"
+    ],
+    [
+     "Dip powder with tip extensions",
+     "1 hr",
+     "$65"
+    ]
+   ]
+  ],
+  [
+   "Acrylic and Gel X",
+   [
+    [
+     "Full set acrylic",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "Full set acrylic with gel color",
+     "1 hr",
+     "$70"
+    ],
+    [
+     "Acrylic refill",
+     "45 min",
+     "$40"
+    ],
+    [
+     "Acrylic refill with gel color",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Gel X extensions",
+     "1 hr",
+     "$75"
+    ],
+    [
+     "Gel X fill",
+     "45 min",
+     "$60"
+    ],
+    [
+     "Liquid gel overlay with gel color",
+     "1 hr",
+     "$70"
+    ]
+   ]
+  ],
+  [
+   "Combos",
+   [
+    [
+     "Classic manicure and pedicure",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "Gel manicure and classic pedicure",
+     "1 hr",
+     "$73"
+    ],
+    [
+     "Gel manicure and gel pedicure",
+     "1 hr 15 min",
+     "$85"
+    ],
+    [
+     "Dip powder and classic pedicure",
+     "1 hr 15 min",
+     "$86"
+    ],
+    [
+     "Gel X and pedicure",
+     "1 hr 15 min",
+     "$108"
+    ],
+    [
+     "Kids manicure and pedicure, 10 and under",
+     "30 min",
+     "$40"
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Eyebrows",
+     "10 min",
+     "$16"
+    ],
+    [
+     "Lip",
+     "5 min",
+     "$10"
+    ],
+    [
+     "Eyebrow and lip",
+     "15 min",
+     "$22"
+    ],
+    [
+     "Full face",
+     "25 min",
+     "$45"
+    ],
+    [
+     "Underarm",
+     "20 min",
+     "$20"
+    ],
+    [
+     "Half leg",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Full leg",
+     "50 min",
+     "$65"
+    ],
+    [
+     "Bikini",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Brazilian",
+     "30 min",
+     "$60"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Want a certain technician?",
+   "Call the salon to ask for them."
+  ],
+  [
+   "Choose your set",
+   "Gel, dip, acrylic, Gel X or a classic polish."
+  ]
+ ],
+ "good": [
+  "Open Monday to Saturday.",
+  "Kids' services for 10 and under.",
+  "To ask for a certain technician, please call."
+ ],
+ "faq": [
+  [
+   "How much is dip powder?",
+   "Dip powder is $48, or $53 with a soak off."
+  ],
+  [
+   "How much is a full set?",
+   "A full set of acrylic is $55, or $70 with gel color. Gel X extensions are $75."
+  ],
+  [
+   "Can I ask for a certain technician?",
+   "Yes. Call (781) 219-3811 to request someone."
+  ],
+  [
+   "Are you open on Sunday?",
+   "No. Monday to Friday 9am to 7pm, Saturday 9am to 6pm."
+  ]
+ ],
+ "photos": [
+  "1632345031435-8727f6897d53",
+  "1610992015762-45dca7fa3a85",
+  "1604654894610-df63bc536371",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#500724",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#831843",
+  "on": "#FFFFFF",
+  "acc": "#BE185D"
+ },
+ "fonts": [
+  "Playfair+Display:wght@600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "they always look exactly how I want them",
+  "Best dip manicure ever.",
+  "my nails look flawless"
+ ]
+}

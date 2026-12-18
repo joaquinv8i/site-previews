@@ -180,7 +180,7 @@ def page(b):
                 f'<section id="prices"><div class="wrap split"><div><h2>{e(b["menu_h"])}</h2><p class="intro">{e(b["menu_intro"])}</p>{menu}{notice}</div>{menu_photo}</div></section>')
 
     qs = b.get("quotes") or []
-    quotes_sec = (f'<section id="reviews" class="qband"><div class="wrap"><div class="head"><h2>{e(b.get("quotes_h") or "What customers say on Google")}</h2><p class="intro">{b["rating"]} out of 5 from {b["reviews"]} Google reviews.</p></div><ul class="quotes">' +
+    quotes_sec = (f'<section id="reviews" class="qband"><div class="wrap"><div class="head"><h2>{e(b.get("quotes_h") or "What customers say on Google")}</h2><p class="intro">{"Short quotes from Google reviews." if b.get("rating_src") else b["rating"]+" out of 5 from "+b["reviews"]+" Google reviews."}</p></div><ul class="quotes">' +
                   "".join(f"<li><q>{e(x)}</q><span>Google review</span></li>" for x in qs) + "</ul></div></section>") if qs else ""
     fm = b.get("form")
     form_html = ""
@@ -234,7 +234,7 @@ def page(b):
   <h1>{h1_html}</h1>
   <p class="sub">{e(b["sub"])}</p>
   <div class="ctas">{main_btn}{second}</div>
-  <p class="rating"><b>{b["rating"]} out of 5</b> from {b["reviews"]} reviews on <a href="{maps}" target="_blank" rel="noopener">Google</a></p>
+  <p class="rating"><b>{b["rating"]} out of 5</b> from {b["reviews"]} {("reviews on "+e(b["rating_src"])) if b.get("rating_src") else ("reviews on <a href=\"" + maps + "\" target=\"_blank\" rel=\"noopener\">Google</a>")}</p>
  </div>
 </header>
 {f'<div class="wrap"><div class="gal">{gallery}</div></div>' if gallery else ''}

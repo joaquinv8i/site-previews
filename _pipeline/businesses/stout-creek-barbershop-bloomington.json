@@ -1,0 +1,136 @@
+{
+ "tz": "America/Indiana/Indianapolis",
+ "slug": "stout-creek-barbershop-bloomington",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Stout Creek Barbershop",
+ "h1": "Barbershop on State Road 46, Bloomington",
+ "sub": "Haircuts and beard trims with Dustin, Austin or Jarrett, in a small, quiet shop. Book online.",
+ "cta": [
+  "Book online",
+  "https://stevesbarbershop.setmore.com/"
+ ],
+ "phone": "+18128769980",
+ "phone_disp": "(812) 876-9980",
+ "sms": false,
+ "email": "stoutcreekbarbershop@gmail.com",
+ "instagram": "",
+ "address": "5585 W State Road 46, Bloomington, IN 47404",
+ "area": "Bloomington",
+ "rating": "4.8",
+ "reviews": "175",
+ "hours": [
+  [
+   "08:00",
+   "18:00"
+  ],
+  [
+   "08:00",
+   "18:00"
+  ],
+  [
+   "08:00",
+   "18:00"
+  ],
+  [
+   "08:00",
+   "18:00"
+  ],
+  [
+   "08:00",
+   "18:00"
+  ],
+  [
+   "08:00",
+   "14:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page. All three barbers charge the same.",
+ "menu": [
+  [
+   "Cuts and beards",
+   [
+    [
+     "Haircut",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Beard trim",
+     "20 to 30 min",
+     "$10"
+    ],
+    [
+     "Haircut and beard trim",
+     "30 min",
+     "$35"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Pick your barber",
+   "Choose Dustin, Austin or Jarrett on the booking page."
+  ],
+  [
+   "Pick a time",
+   "Weekdays from 8am, and Saturday mornings."
+  ],
+  [
+   "Get your cut",
+   "Pull in off State Road 46 and take a seat."
+  ]
+ ],
+ "good": [
+  "Barbers: Dustin, Austin and Jarrett.",
+  "Open from 8am, Monday to Saturday.",
+  "Same prices with every barber."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "A haircut is $25. A haircut with a beard trim is $35."
+  ],
+  [
+   "Can I choose my barber?",
+   "Yes. Pick Dustin, Austin or Jarrett when you book."
+  ],
+  [
+   "Are you open on Saturday?",
+   "Yes, 8am to 2pm. Closed Sunday."
+  ],
+  [
+   "Where are you?",
+   "5585 W State Road 46, Bloomington."
+  ]
+ ],
+ "photos": [
+  "1585747860715-2ba37e788b70",
+  "1503951914875-452162b0f3f1",
+  "1621605815971-fbc98d665033",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#1E293B",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E3A8A",
+  "on": "#FFFFFF",
+  "acc": "#9A3412"
+ },
+ "fonts": [
+  "Outfit:wght@500;600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Such a very nice, small, quaint and quiet shop right off the highway",
+  "Jarrett did a great job with my 2.5 year old son."
+ ]
+}

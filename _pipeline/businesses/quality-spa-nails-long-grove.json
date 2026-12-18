@@ -1,0 +1,331 @@
+{
+ "tz": "America/Chicago",
+ "slug": "quality-spa-nails-long-grove",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Quality Spa Nails",
+ "h1": "Nail salon on Route 83, Long Grove",
+ "sub": "Manicures, spa pedicures, Gel-X, dip powder and waxing, with prices for teens and kids too. Open 7 days.",
+ "cta": [
+  "Book online",
+  "https://qualityspanails.setmore.com/"
+ ],
+ "phone": "+18473836139",
+ "phone_disp": "(847) 383-6139",
+ "sms": false,
+ "email": "qualityspanails@gmail.com",
+ "instagram": "qualityspanails",
+ "address": "4188 IL Route 83, Unit B, Long Grove, IL 60047",
+ "area": "Long Grove",
+ "rating": "4.8",
+ "reviews": "70",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "17:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Manicures",
+   [
+    [
+     "Signature manicure",
+     "30 min",
+     "$20"
+    ],
+    [
+     "Deluxe manicure",
+     "40 min",
+     "$30"
+    ],
+    [
+     "Spa manicure",
+     "45 min",
+     "$35"
+    ],
+    [
+     "No chip manicure",
+     "1 hr",
+     "$45"
+    ],
+    [
+     "Structure gel",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "Teen manicure",
+     "20 min",
+     "$17"
+    ],
+    [
+     "Kid manicure, under 10",
+     "10 min",
+     "$15"
+    ],
+    [
+     "Polish change, hands",
+     "10 min",
+     "$15"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Signature pedicure",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Spa pedicure",
+     "45 min",
+     "$60"
+    ],
+    [
+     "Therapispa pedicure",
+     "45 min",
+     "$65"
+    ],
+    [
+     "Green tea or lavender pedicure",
+     "45 min",
+     "$65"
+    ],
+    [
+     "No chip gel pedicure",
+     "45 min",
+     "$60"
+    ],
+    [
+     "Teen pedicure, 10 to 17",
+     "25 min",
+     "$30"
+    ],
+    [
+     "Kid pedicure, under 10",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Polish change, toes",
+     "10 min",
+     "$20"
+    ]
+   ]
+  ],
+  [
+   "Enhancements",
+   [
+    [
+     "Gel overlay",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "Gel-X",
+     "1 hr",
+     "$70"
+    ],
+    [
+     "Dip powder",
+     "1 hr",
+     "$50"
+    ]
+   ]
+  ],
+  [
+   "Bundles",
+   [
+    [
+     "Signature pedicure and signature manicure",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "Signature pedicure and no chip manicure",
+     "1 hr 30 min",
+     "$85"
+    ],
+    [
+     "Spa pedicure and spa manicure",
+     "1 hr 30 min",
+     "$95"
+    ],
+    [
+     "Signature pedicure and builder gel",
+     "1 hr 30 min",
+     "$100"
+    ],
+    [
+     "Teen pedicure and manicure",
+     "1 hr",
+     "$47"
+    ],
+    [
+     "Kid pedicure and manicure",
+     "30 min",
+     "$35"
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Brow",
+     "10 min",
+     "$20"
+    ],
+    [
+     "Lip or chin",
+     "10 min",
+     "$15"
+    ],
+    [
+     "Brow and lip",
+     "15 min",
+     "$30"
+    ],
+    [
+     "Full face",
+     "25 min",
+     "$45"
+    ],
+    [
+     "Underarm",
+     "15 min",
+     "$25"
+    ],
+    [
+     "Half arm",
+     "20 min",
+     "$25"
+    ],
+    [
+     "Full arm",
+     "20 min",
+     "$45"
+    ],
+    [
+     "Half leg",
+     "20 min",
+     "$35"
+    ],
+    [
+     "Full leg",
+     "20 min",
+     "$60"
+    ],
+    [
+     "Bikini",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Brazilian",
+     "30 min",
+     "$60"
+    ],
+    [
+     "Full back",
+     "30 min",
+     "$55"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Ask for your tech",
+   "Add their name in the notes when you book."
+  ],
+  [
+   "Relax",
+   "Finish with a spa pedicure."
+  ]
+ ],
+ "good": [
+  "Open 7 days a week.",
+  "Lower prices for teens and for kids under 10.",
+  "Tips by cash, Venmo or Zelle."
+ ],
+ "faq": [
+  [
+   "How much is a manicure and pedicure?",
+   "A signature pedicure with a signature manicure is $55."
+  ],
+  [
+   "Can I ask for a certain technician?",
+   "Yes. Add their name in the notes when you book."
+  ],
+  [
+   "Do you do kids' nails?",
+   "Yes. A kid manicure is $15 and a kid pedicure is $20, for under 10s."
+  ],
+  [
+   "Are you open on Sunday?",
+   "Yes, 10am to 5pm."
+  ]
+ ],
+ "photos": [
+  "1604654894610-df63bc536371",
+  "1632345031435-8727f6897d53",
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF8F6",
+  "ink": "#3B1023",
+  "soft": "#475569",
+  "line": "#EFDDE3",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "Excellent Service! Jojo was great",
+  "I really like my nails!",
+  "Highly recommend!"
+ ]
+}
