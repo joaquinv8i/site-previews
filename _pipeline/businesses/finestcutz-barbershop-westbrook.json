@@ -1,0 +1,160 @@
+{
+ "tz": "America/New_York",
+ "slug": "finestcutz-barbershop-westbrook",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "FinestCutz Barbershop",
+ "h1": "Barbershop on Cumberland Street, Westbrook",
+ "sub": "New York style barbershop for fades, designs, line-ups and shaves. See the prices, then book online.",
+ "cta": [
+  "Book online",
+  "https://frankiecintron.setmore.com/"
+ ],
+ "phone": "+12072090269",
+ "phone_disp": "(207) 209-0269",
+ "sms": false,
+ "email": "fcintron1979@gmail.com",
+ "instagram": "",
+ "address": "9 Cumberland St, Westbrook, ME 04092",
+ "area": "Westbrook",
+ "rating": "5.0",
+ "reviews": "269",
+ "hours": [
+  [
+   "09:30",
+   "15:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "09:30",
+   "17:30"
+  ],
+  [
+   "09:00",
+   "17:30"
+  ],
+  [
+   "08:00",
+   "15:30"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the booking page.",
+ "menu": [
+  [
+   "Cuts",
+   [
+    [
+     "Haircut: traditional cut or fade",
+     null,
+     "$40"
+    ],
+    [
+     "Fade with design",
+     null,
+     "$60"
+    ],
+    [
+     "Kids cut, under 10",
+     null,
+     "$35"
+    ]
+   ]
+  ],
+  [
+   "Beard and shave",
+   [
+    [
+     "Haircut with beard",
+     null,
+     "$55"
+    ],
+    [
+     "Shape-up or line-up with beard",
+     null,
+     "$35"
+    ],
+    [
+     "Haircut, shave and shampoo",
+     null,
+     "$65"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "No slot that suits you?",
+   "Call the shop and ask."
+  ],
+  [
+   "Plans changed?",
+   "Call or cancel ahead. A missed appointment adds a fee to your next haircut."
+  ]
+ ],
+ "good": [
+  "There is a Spanish-speaking barber at the shop.",
+  "Open seven days a week.",
+  "There is a custom clothing shop here too."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "$40 for a traditional cut or a fade. Kids under 10 are $35."
+  ],
+  [
+   "Do you do designs?",
+   "Yes. A fade with a design is $60."
+  ],
+  [
+   "¿Hablan español?",
+   "Sí, hay un barbero que habla español."
+  ],
+  [
+   "What if I can't see an open time?",
+   "Call (207) 209-0269."
+  ]
+ ],
+ "photos": [
+  "1621605815971-fbc98d665033",
+  "1647140655214-e4a2d914971f",
+  "1503951914875-452162b0f3f1",
+  "1585747860715-2ba37e788b70"
+ ],
+ "pal": {
+  "bg": "#FAFAFA",
+  "ink": "#450A0A",
+  "soft": "#475569",
+  "line": "#E5E7EB",
+  "brand": "#991B1B",
+  "on": "#FFFFFF",
+  "acc": "#B91C1C"
+ },
+ "fonts": [
+  "Bebas+Neue",
+  "Source+Sans+3:wght@400;500;600"
+ ],
+ "hfont": "Bebas Neue",
+ "bfont": "Source Sans 3",
+ "radius": "0",
+ "quotes": [
+  "Finest haircut I've gotten!",
+  "Great work, great customer service highly recommend",
+  "Great haircut everytime"
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "tz": "America/New_York",
+ "slug": "parsa-design-tailoring-oakton",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Parsa Design & Tailoring",
+ "h1": "Tailoring and alterations in Oakton, Virginia",
+ "sub": "A master tailor with 15 years of experience, for alterations and custom garments. Book a fitting in Oakton or at your home.",
+ "cta": [
+  "Book a fitting",
+  "https://parsatailoring.setmore.com/"
+ ],
+ "phone": "+12023780071",
+ "phone_disp": "(202) 378-0071",
+ "sms": false,
+ "email": "parsatailoring@gmail.com",
+ "instagram": "parsa_tailoring",
+ "address": "Oakton, VA 22124",
+ "area": "Oakton",
+ "rating": "5.0",
+ "reviews": "118",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ]
+ ],
+ "menu_h": "Appointments",
+ "menu_intro": "Booking a visit is free. Alteration prices aren't listed online, so ask at your fitting.",
+ "menu": [
+  [
+   "Visits",
+   [
+    [
+     "Alteration and fitting",
+     "30 min",
+     "Free to book"
+    ],
+    [
+     "Design and tailoring consultation",
+     "20 min",
+     "Free to book"
+    ],
+    [
+     "At-home fitting and consultation, transportation charge applies",
+     "1 hr",
+     "Free to book"
+    ],
+    [
+     "Professional measurement, fee applies if you only need measurements",
+     "15 min",
+     "Free to book"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a fitting",
+   "Pick the type of visit and a time online."
+  ],
+  [
+   "Bring the right things",
+   "The garment, plus the shoes and undergarments you'll wear with it."
+  ],
+  [
+   "Designing something new?",
+   "Bring fabric, photos or ideas to a 20 minute consultation."
+  ]
+ ],
+ "good": [
+  "Serves Northern Virginia.",
+  "Home visits are available for an extra transportation charge.",
+  "If you order a garment, measuring is included."
+ ],
+ "faq": [
+  [
+   "What should I bring to a fitting?",
+   "The garment, with the shoes and undergarments you plan to wear with it."
+  ],
+  [
+   "Can you come to my home?",
+   "Yes. Book an at-home fitting. An extra transportation charge applies."
+  ],
+  [
+   "Can you make something from scratch?",
+   "Yes. Book a design consultation and bring fabric, photos or ideas."
+  ],
+  [
+   "How much do alterations cost?",
+   "Call (202) 378-0071 or ask at your fitting."
+  ]
+ ],
+ "photos": [
+  "1625479142928-c2f2914318f2",
+  "1633655442356-ab2dbc69c772",
+  "1536867520774-5b4f2628a69b",
+  "1497997092403-f091fcf5b6c4"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#0C0A09",
+  "soft": "#475569",
+  "line": "#D6D3D1",
+  "brand": "#1C1917",
+  "on": "#FFFFFF",
+  "acc": "#92400E"
+ },
+ "fonts": [
+  "Cormorant:wght@500;600;700",
+  "Montserrat:wght@400;500;600"
+ ],
+ "hfont": "Cormorant",
+ "bfont": "Montserrat",
+ "radius": "0",
+ "quotes": [
+  "Khalil did a fabulous job on my dress!",
+  "Amazing service. Super nice and welcoming.",
+  "He did an excellent job altering my curtains, and I'm very happy with the results."
+ ]
+}

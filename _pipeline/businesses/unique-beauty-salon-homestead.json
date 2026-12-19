@@ -1,0 +1,325 @@
+{
+ "tz": "America/New_York",
+ "slug": "unique-beauty-salon-homestead",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Unique Beauty Salon & Spa",
+ "h1": "Hair, nails and beauty in Homestead, Florida",
+ "sub": "Color, balayage, keratin, nails, lashes, waxing and facials in one place. See the prices, then book online.",
+ "cta": [
+  "Book online",
+  "https://uniquebeautysalonspa.setmore.com/"
+ ],
+ "phone": "+13053381532",
+ "phone_disp": "(305) 338-1532",
+ "sms": false,
+ "email": "uniquebeauty1532@gmail.com",
+ "instagram": "",
+ "address": "14100 SW 288th St, Homestead, FL 33033",
+ "area": "Homestead",
+ "rating": "4.9",
+ "reviews": "251",
+ "hours": [
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "16:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "A selection of services, with prices from the booking page. More are listed there.",
+ "menu": [
+  [
+   "Hair",
+   [
+    [
+     "Haircut",
+     "45 min",
+     "$40"
+    ],
+    [
+     "Blowout",
+     "1 hr",
+     "from $40"
+    ],
+    [
+     "Root color",
+     "1 hr",
+     "$65"
+    ],
+    [
+     "Full color",
+     "1 hr",
+     "$80"
+    ],
+    [
+     "Root color, cut and blowout",
+     "2 hr 30 min",
+     "$150"
+    ],
+    [
+     "Full color, haircut and blowout",
+     "2 hr",
+     "$170"
+    ],
+    [
+     "Highlights",
+     "4 hr",
+     "from $250"
+    ],
+    [
+     "Balayage, after a consultation",
+     "5 hr",
+     "$350"
+    ],
+    [
+     "Brazilian keratin",
+     "2 hr",
+     "from $100"
+    ],
+    [
+     "Updo",
+     "1 hr",
+     "$85"
+    ]
+   ]
+  ],
+  [
+   "Nails",
+   [
+    [
+     "Regular polish manicure",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Gel manicure",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Regular pedicure",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Regular manicure and pedicure",
+     "1 hr 30 min",
+     "$70"
+    ],
+    [
+     "Gel manicure and gel pedicure",
+     "1 hr 30 min",
+     "$90"
+    ],
+    [
+     "Acrylic full set, short",
+     "2 hr",
+     "$60"
+    ],
+    [
+     "Acrylic full set, medium",
+     "2 hr",
+     "$65"
+    ],
+    [
+     "Acrylic full set, long",
+     "2 hr",
+     "$70"
+    ],
+    [
+     "Soak off",
+     "20 min",
+     "$25"
+    ]
+   ]
+  ],
+  [
+   "Lashes",
+   [
+    [
+     "Lash extensions, full set",
+     "2 hr 30 min",
+     "$145"
+    ],
+    [
+     "Two week refill",
+     "2 hr",
+     "$85"
+    ],
+    [
+     "Weekly fill",
+     "1 hr 30 min",
+     "$55"
+    ],
+    [
+     "Korean lash lift and tint",
+     "1 hr 15 min",
+     "$120"
+    ],
+    [
+     "Cluster lashes",
+     "30 min",
+     "$50"
+    ]
+   ]
+  ],
+  [
+   "Waxing and brows",
+   [
+    [
+     "Eyebrow mapping and wax",
+     "25 min",
+     "$25"
+    ],
+    [
+     "Brow wax, shaping and tint",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Upper lip",
+     "10 min",
+     "$12"
+    ],
+    [
+     "Chin",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Underarm",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Arms",
+     "45 min",
+     "$35"
+    ],
+    [
+     "Legs",
+     "1 hr",
+     "$50"
+    ]
+   ]
+  ],
+  [
+   "Facials and makeup",
+   [
+    [
+     "Hydrating facial",
+     "1 hr",
+     "$85"
+    ],
+    [
+     "Dermaplaning facial",
+     "1 hr 30 min",
+     "$100"
+    ],
+    [
+     "Peeling facial",
+     "2 hr",
+     "$120"
+    ],
+    [
+     "Queen facial",
+     "2 hr",
+     "$180"
+    ],
+    [
+     "Makeup",
+     "1 hr",
+     "$85"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Want balayage?",
+   "Start with a free one hour consultation. It's needed before you book."
+  ],
+  [
+   "Come in",
+   "The salon is open every day."
+  ]
+ ],
+ "good": [
+  "Balayage, highlights and extension consultations are free.",
+  "Lash refills need at least half of your lashes still on.",
+  "If lashes shed in the first 24 hours, contact the salon for a free fix."
+ ],
+ "faq": [
+  [
+   "Can I book balayage straight away?",
+   "You need a consultation first. It's free and takes an hour."
+  ],
+  [
+   "How much is a gel manicure?",
+   "$45, or $90 with a gel pedicure."
+  ],
+  [
+   "When does a lash refill count as a full set?",
+   "When fewer than half of your lashes are left."
+  ],
+  [
+   "Are you open on Sunday?",
+   "Yes, Sunday 10am to 4pm. Monday to Thursday 9am to 6pm, Friday and Saturday 9am to 7pm."
+  ]
+ ],
+ "photos": [
+  "1762745103094-6760fab8eb50",
+  "1775126251005-09f10848a43c",
+  "1626383126210-15c15e62d9ba",
+  "1616105996583-f9e3c00bb31f"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#500724",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Playfair+Display:wght@600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Did a balayage here with Nancy and was very satisfied.",
+  "Estoy encantada con este lugar y el equipo de trabajo que tienen.",
+  "I truly love this business!"
+ ]
+}

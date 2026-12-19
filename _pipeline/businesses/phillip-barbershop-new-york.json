@@ -1,0 +1,181 @@
+{
+ "tz": "America/New_York",
+ "slug": "phillip-barbershop-new-york",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Phillip Barbershop",
+ "h1": "Barbershop on West 22nd Street, Manhattan",
+ "sub": "Haircuts, scissor cuts, beard trims and hot towel shaves, seven days a week. See every price, then book online.",
+ "cta": [
+  "Book online",
+  "https://phillipijrj.setmore.com/"
+ ],
+ "phone": "+19296737286",
+ "phone_disp": "(929) 673-7286",
+ "sms": false,
+ "email": "barbershopphillip@gmail.com",
+ "instagram": "",
+ "address": "270 W 22nd St, New York, NY 10011",
+ "area": "Manhattan",
+ "rating": "4.9",
+ "reviews": "133",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Haircut",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Scissors cut only",
+     "30 min",
+     "$45"
+    ],
+    [
+     "Buzz cut",
+     "15 min",
+     "$30"
+    ],
+    [
+     "Kids cut",
+     "30 min",
+     "$35"
+    ]
+   ]
+  ],
+  [
+   "Beard and shave",
+   [
+    [
+     "Haircut and beard trim",
+     "30 min",
+     "$55"
+    ],
+    [
+     "Beard trim",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Hot towel shave",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Haircut and hot towel shave",
+     "45 min",
+     "$75"
+    ]
+   ]
+  ],
+  [
+   "Color",
+   [
+    [
+     "Men's hair color",
+     "30 min",
+     "$55"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Come to West 22nd Street",
+   "The shop is at number 270."
+  ],
+  [
+   "Add a shave if you like",
+   "A haircut with a hot towel shave takes 45 minutes."
+  ]
+ ],
+ "good": [
+  "Open seven days a week.",
+  "A kids cut is $35.",
+  "Most services take 30 minutes or less."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "A haircut is $40. A scissors cut is $45 and a buzz cut is $30."
+  ],
+  [
+   "How much is a haircut with a beard trim?",
+   "$55, and it takes 30 minutes."
+  ],
+  [
+   "Do you do hot towel shaves?",
+   "Yes. A hot towel shave is $40, or $75 with a haircut."
+  ],
+  [
+   "Are you open on Sunday?",
+   "Yes, Sunday 10am to 7pm. Monday to Saturday 9am to 8pm."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1621605815971-fbc98d665033",
+  "1647140655214-e4a2d914971f",
+  "1585747860715-2ba37e788b70"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#111827",
+  "soft": "#475569",
+  "line": "#D6D3D1",
+  "brand": "#14342B",
+  "on": "#FFFFFF",
+  "acc": "#9A3412"
+ },
+ "fonts": [
+  "Archivo:wght@500;600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Archivo",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Best barber I've ever been to!",
+  "Best barber in nyc",
+  "Professional and gives a great cut."
+ ]
+}

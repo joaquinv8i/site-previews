@@ -1,0 +1,160 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "laurel-hair-salon-san-francisco",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Laurel Hair Salon",
+ "h1": "Hair salon on Octavia Street, San Francisco",
+ "sub": "Cuts for men and women, color, highlights and perms, Tuesday to Sunday. See the prices, then book online.",
+ "cta": [
+  "Book online",
+  "https://laurelhairsalon.setmore.com/"
+ ],
+ "phone": "+14153747300",
+ "phone_disp": "(415) 374-7300",
+ "sms": false,
+ "email": "hairsalon2806@gmail.com",
+ "instagram": "",
+ "address": "2806 Octavia St, San Francisco, CA 94123",
+ "area": "San Francisco",
+ "rating": "5.0",
+ "reviews": "87",
+ "hours": [
+  null,
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "18:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the booking page.",
+ "menu": [
+  [
+   "Cuts",
+   [
+    [
+     "Men's haircut",
+     "30 min",
+     "from $55"
+    ],
+    [
+     "Men's scissors cut",
+     "30 min",
+     "$65"
+    ],
+    [
+     "Women's haircut with shampoo and dry",
+     "1 hr",
+     "$85 to $105"
+    ],
+    [
+     "Shampoo and dry",
+     "45 min",
+     "$65 to $75"
+    ]
+   ]
+  ],
+  [
+   "Color and perms",
+   [
+    [
+     "Hair color",
+     "45 min",
+     "from $185"
+    ],
+    [
+     "Highlights",
+     "1 hr 50 min",
+     "from $285"
+    ],
+    [
+     "Perm",
+     "1 hr",
+     "$205 to $250"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Not sure what to book?",
+   "Call the salon and ask."
+  ],
+  [
+   "Pay in person",
+   "Cash, Venmo or Zelle."
+  ]
+ ],
+ "good": [
+  "Payment is by cash, Venmo or Zelle only.",
+  "Open Tuesday to Sunday.",
+  "Questions are welcome by phone."
+ ],
+ "faq": [
+  [
+   "How much is a women's haircut?",
+   "$85 to $105 with a shampoo and dry."
+  ],
+  [
+   "How much is a men's haircut?",
+   "From $55. A scissors cut is $65."
+  ],
+  [
+   "Do you take cards?",
+   "No. Please bring cash, or pay with Venmo or Zelle."
+  ],
+  [
+   "Are you open on Monday?",
+   "No. Tuesday to Saturday 9:30am to 7pm, Sunday 9:30am to 6pm."
+  ]
+ ],
+ "photos": [
+  "1775126251005-09f10848a43c",
+  "1762745103094-6760fab8eb50",
+  "1616105996583-f9e3c00bb31f",
+  "1626383126210-15c15e62d9ba"
+ ],
+ "pal": {
+  "bg": "#FAF7F2",
+  "ink": "#1C1917",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#14532D",
+  "on": "#FFFFFF",
+  "acc": "#166534"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "great hair color and cut!! finally found a salon i can trust in San Francisco"
+ ]
+}
