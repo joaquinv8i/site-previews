@@ -1,0 +1,192 @@
+{
+ "tz": "America/Phoenix",
+ "slug": "stay-true-cyclery-mesa",
+ "kind": "service",
+ "name": "Stay True Cyclery",
+ "h1": "Mobile bike repair in Mesa, Arizona",
+ "sub": "Tune-ups, e-bike service, suspension work and bike builds, with a mechanic who comes to you. Book online.",
+ "cta": [
+  "Book online",
+  "https://staytruecycleryaz.setmore.com/"
+ ],
+ "phone": "+14804206543",
+ "phone_disp": "(480) 420-6543",
+ "sms": false,
+ "email": "staytruecycleryaz.llc@gmail.com",
+ "instagram": "staytruecycleryaz.llc",
+ "address": "Mobile service in Mesa, Arizona",
+ "area": "Mesa",
+ "rating": "5.0",
+ "reviews": "25",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  null,
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page. Parts are generally not included.",
+ "menu": [
+  [
+   "Tune-ups",
+   [
+    [
+     "Basic service",
+     "1 hr",
+     "$100"
+    ],
+    [
+     "3-Star service",
+     "1 hr 15 min",
+     "$140"
+    ],
+    [
+     "4-Star service",
+     "1 hr 45 min",
+     "$195"
+    ],
+    [
+     "5-Star service",
+     "2 hr 15 min",
+     "$249"
+    ],
+    [
+     "Platinum service",
+     "3 hr 15 min",
+     "$299"
+    ]
+   ]
+  ],
+  [
+   "E-bikes",
+   [
+    [
+     "E-bike service",
+     "1 hr 30 min",
+     "$179"
+    ],
+    [
+     "E-bike flat repair",
+     "1 hr 30 min",
+     "$140"
+    ],
+    [
+     "E-bike controller swap",
+     "3 hr 10 min",
+     "$240"
+    ]
+   ]
+  ],
+  [
+   "Setup and builds",
+   [
+    [
+     "Tubeless setup",
+     "45 min",
+     "$130"
+    ],
+    [
+     "New bike assembly",
+     "1 hr",
+     "$150"
+    ],
+    [
+     "Complete bike build",
+     "3 hr",
+     "$300"
+    ],
+    [
+     "Suspension service",
+     "1 hr 30 min",
+     "$185"
+    ],
+    [
+     "Custom service, general quote",
+     "1 hr 45 min",
+     "$175"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a service and a time."
+  ],
+  [
+   "The mechanic comes to you",
+   "The shop is mobile, so there's no need to load up your bike."
+  ],
+  [
+   "Ask for advice",
+   "The mechanic can give advice as well as repairs."
+  ]
+ ],
+ "good": [
+  "Open Monday to Friday, 10am to 6pm.",
+  "Extra fees can apply for recumbents, tandems and tricycles.",
+  "Works on e-bikes as well as regular bikes."
+ ],
+ "faq": [
+  [
+   "Do you come to me?",
+   "Yes. Stay True Cyclery is a mobile bike shop."
+  ],
+  [
+   "How much is a tune-up?",
+   "Basic service is $100. Larger packages run from $140 to $299."
+  ],
+  [
+   "Do you work on e-bikes?",
+   "Yes. E-bike service is $179 and an e-bike flat repair is $140."
+  ],
+  [
+   "Are parts included?",
+   "Generally not. Call (480) 420-6543 to ask about your bike."
+  ]
+ ],
+ "photos": [
+  "assets/bike-hero.svg",
+  "assets/bike-gears.svg"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E293B",
+  "on": "#FFFFFF",
+  "acc": "#9A3412"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "8px",
+ "quotes": [
+  "Ray did a tremendous job repairing and tuning up my road bike",
+  "Prices are great, the work is rock solid",
+  "Stay True Cyclery is a very professional operation"
+ ]
+}

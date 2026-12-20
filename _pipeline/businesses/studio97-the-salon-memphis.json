@@ -1,0 +1,284 @@
+{
+ "tz": "America/Chicago",
+ "slug": "studio97-the-salon-memphis",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Studio97 The Salon",
+ "h1": "Hair salon on Park Avenue, Memphis",
+ "sub": "Silk presses, sew-ins, color, relaxers and lashes, Tuesday to Saturday. See the prices, then book online.",
+ "cta": [
+  "Book online",
+  "https://studio97thesalon.setmore.com/"
+ ],
+ "phone": "+19014638170",
+ "phone_disp": "(901) 463-8170",
+ "sms": false,
+ "email": "moesha_j@ymail.com",
+ "instagram": "studio97thesalonllc",
+ "address": "5020 Park Ave, Memphis, TN 38117",
+ "area": "Memphis",
+ "rating": "5.0",
+ "reviews": "42",
+ "hours": [
+  null,
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "20:00"
+  ],
+  [
+   "09:00",
+   "17:30"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "A selection of prices and times from the booking page. Some prices may vary, and the full list is online.",
+ "menu": [
+  [
+   "Natural hair",
+   [
+    [
+     "Silk press",
+     "3 hr",
+     "$115"
+    ],
+    [
+     "Blowout",
+     "1 hr 20 min",
+     "$95"
+    ],
+    [
+     "Two-strand twist",
+     "2 hr",
+     "$130"
+    ],
+    [
+     "Sleek ponytail",
+     "3 hr",
+     "$130"
+    ],
+    [
+     "Kids braids, ages 4 to 12",
+     "2 hr 50 min",
+     "$95"
+    ],
+    [
+     "Shampoo and conditioning",
+     "40 min",
+     "$45"
+    ]
+   ]
+  ],
+  [
+   "Cuts",
+   [
+    [
+     "Women's haircut",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Layers",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Bob cut",
+     "25 min",
+     "$20"
+    ],
+    [
+     "Trim, up to 3 inches",
+     "30 min",
+     "$18"
+    ]
+   ]
+  ],
+  [
+   "Sew-ins",
+   [
+    [
+     "Traditional sew-in",
+     "3 hr 10 min",
+     "$225"
+    ],
+    [
+     "Lace closure sew-in",
+     "3 hr 20 min",
+     "$250"
+    ],
+    [
+     "Lace frontal sew-in",
+     "3 hr 20 min",
+     "$260"
+    ],
+    [
+     "Braidless sew-in",
+     "3 hr",
+     "$300"
+    ],
+    [
+     "Sew-in take-down",
+     "1 hr",
+     "$60"
+    ]
+   ]
+  ],
+  [
+   "Color",
+   [
+    [
+     "Permanent hair color",
+     "1 hr",
+     "$70"
+    ],
+    [
+     "Root touch-up, up to 3 inches",
+     "1 hr",
+     "$50"
+    ],
+    [
+     "Partial highlights",
+     "1 hr 35 min",
+     "$95"
+    ],
+    [
+     "Full-head highlights or lowlights",
+     "2 hr 15 min",
+     "$130"
+    ]
+   ]
+  ],
+  [
+   "Relaxers and treatments",
+   [
+    [
+     "Virgin relaxer",
+     "3 hr",
+     "$185"
+    ],
+    [
+     "Relaxer retouch",
+     "3 hr 5 min",
+     "$145"
+    ],
+    [
+     "Loc retwist",
+     "2 hr",
+     "$115"
+    ],
+    [
+     "Hair and scalp treatment",
+     "1 hr 15 min",
+     "$75"
+    ],
+    [
+     "Protein treatment",
+     "20 min",
+     "$25"
+    ]
+   ]
+  ],
+  [
+   "Lashes and brows",
+   [
+    [
+     "Mink cluster lashes",
+     "25 min",
+     "$55"
+    ],
+    [
+     "Individual lashes",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Brow waxing",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Brow threading",
+     "15 min",
+     "$14"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Pay the deposit",
+   "50% holds your appointment and counts toward your service."
+  ],
+  [
+   "Come to Park Avenue",
+   "The salon is at 5020 Park Ave, Memphis."
+  ]
+ ],
+ "good": [
+  "A 50% deposit confirms your booking. It is non-refundable.",
+  "Closed Sunday and Monday.",
+  "Reviewers mention snacks and refreshments during services."
+ ],
+ "faq": [
+  [
+   "How much is a silk press?",
+   "$115, and it takes about 3 hours."
+  ],
+  [
+   "How much is a sew-in?",
+   "A traditional sew-in is $225. Closure sew-ins are $250 and frontal sew-ins are $260."
+  ],
+  [
+   "Is there a deposit?",
+   "Yes, 50%. It goes toward your service and is non-refundable."
+  ],
+  [
+   "Are you open on Saturday?",
+   "Yes, 9am to 5:30pm."
+  ]
+ ],
+ "photos": [
+  "1626383126210-15c15e62d9ba",
+  "1762745103094-6760fab8eb50",
+  "1775126251005-09f10848a43c",
+  "1616105996583-f9e3c00bb31f"
+ ],
+ "pal": {
+  "bg": "#FAF7F2",
+  "ink": "#1C1917",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#7C2D12",
+  "on": "#FFFFFF",
+  "acc": "#9A3412"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "She takes pride in her work and truly cares about her clients and the health of their hair.",
+  "Moes does an excellent job, and she cares about your hair.",
+  "Moesha is absolutely EXCEPTIONAL!"
+ ]
+}

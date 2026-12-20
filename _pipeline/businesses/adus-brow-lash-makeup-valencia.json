@@ -1,0 +1,236 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "adus-brow-lash-makeup-valencia",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Adus Brow, Lash & Makeup Studio",
+ "h1": "Brow, lash and makeup studio in Valencia, California",
+ "sub": "Brow lamination, lash lifts, waxing, threading and makeup, by appointment. See the prices, then book online.",
+ "cta": [
+  "Book online",
+  "https://adusbrowmakeup.setmore.com/"
+ ],
+ "phone": "+15406660705",
+ "phone_disp": "(540) 666-0705",
+ "sms": true,
+ "email": "adus.beauty@gmail.com",
+ "instagram": "adusbrowmakeup",
+ "address": "24251 Town Center Dr, Suite 131, Valencia, CA 91355",
+ "area": "Valencia",
+ "rating": "5.0",
+ "reviews": "169",
+ "hours": [
+  [
+   "13:00",
+   "19:00"
+  ],
+  null,
+  [
+   "13:00",
+   "19:00"
+  ],
+  [
+   "08:00",
+   "14:00"
+  ],
+  [
+   "13:00",
+   "19:00"
+  ],
+  [
+   "07:00",
+   "15:00"
+  ],
+  [
+   "07:00",
+   "14:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "A selection of prices and times from the booking page.",
+ "menu": [
+  [
+   "Brows",
+   [
+    [
+     "Brow wax or threading",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Brow wax and tint",
+     "45 min",
+     "$60"
+    ],
+    [
+     "Brow lamination with shaping",
+     "1 hr 20 min",
+     "$110"
+    ],
+    [
+     "Brow lamination, wax and tint",
+     "1 hr 20 min",
+     "$130"
+    ],
+    [
+     "Eyebrow tint",
+     "15 min",
+     "$25"
+    ],
+    [
+     "Men's eyebrow grooming",
+     "30 min",
+     "$40"
+    ]
+   ]
+  ],
+  [
+   "Lashes",
+   [
+    [
+     "Korean lash lift",
+     "1 hr 20 min",
+     "$110"
+    ],
+    [
+     "Korean lash lift with tint",
+     "1 hr 20 min",
+     "$130"
+    ],
+    [
+     "Lash tint",
+     "15 min",
+     "$30"
+    ],
+    [
+     "Reverse lash lift, for over-curled lashes",
+     "1 hr",
+     "$95"
+    ]
+   ]
+  ],
+  [
+   "Brows and lashes together",
+   [
+    [
+     "Lash lift and tint with brow wax",
+     "1 hr 50 min",
+     "$165"
+    ],
+    [
+     "Lash lift and tint with brow lamination",
+     "2 hr 10 min",
+     "$215"
+    ],
+    [
+     "Lash lift and tint with lamination, wax and tint",
+     "2 hr",
+     "$235"
+    ]
+   ]
+  ],
+  [
+   "Makeup",
+   [
+    [
+     "Soft glam, no lashes",
+     "1 hr",
+     "$150"
+    ],
+    [
+     "Medium glam with strip lashes",
+     "1 hr 30 min",
+     "$200"
+    ],
+    [
+     "Ultimate glam with strip lashes",
+     "2 hr",
+     "$220"
+    ],
+    [
+     "One-on-one makeup lesson",
+     "2 hr",
+     "$180"
+    ]
+   ]
+  ],
+  [
+   "Facial hair removal",
+   [
+    [
+     "Full face wax or threading",
+     "1 hr",
+     "$80"
+    ],
+    [
+     "Chin, lip, sideburn or hairline, per area",
+     "15 min",
+     "$12"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a service and a time. The studio is by appointment only."
+  ],
+  [
+   "Pay the deposit",
+   "A deposit is required for all clients."
+  ],
+  [
+   "Come to Salon Republic",
+   "The studio is in Suite 131, inside Salon Republic on Town Center Drive."
+  ]
+ ],
+ "good": [
+  "Some services need a patch test 48 hours before.",
+  "Booking two services back to back? Text the studio first.",
+  "On-site and bridal makeup is quoted by email."
+ ],
+ "faq": [
+  [
+   "How much is brow lamination?",
+   "$110 with shaping, or $130 with a wax and tint."
+  ],
+  [
+   "How much is a lash lift?",
+   "A Korean lash lift is $110, or $130 with a tint."
+  ],
+  [
+   "Do you take walk-ins?",
+   "No. The studio is by appointment only, and a deposit is required."
+  ],
+  [
+   "Do you do bridal makeup?",
+   "Yes. On-site and bridal makeup is quoted by email at adus.beauty@gmail.com."
+  ]
+ ],
+ "photos": [
+  "1770999086860-143f54adf01b",
+  "1589710751893-f9a6770ad71b",
+  "1772236617396-2f8460293c07",
+  "1639629509821-c54cdd984227"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#6B4A5E",
+  "line": "#FBCFE8",
+  "brand": "#831843",
+  "on": "#FFFFFF",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Playfair+Display:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "The makeup turned out flawless.",
+  "She listened to what I wanted and even educated me on not needing a brow lamination."
+ ]
+}

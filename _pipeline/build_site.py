@@ -10,6 +10,8 @@ for a in _args:
 OUT = sys.argv[-1]
 os.makedirs(OUT, exist_ok=True)
 U = "https://images.unsplash.com/photo-{}?auto=format&fit=crop&q=70&w={}"
+# photo entries containing "/" are local files (e.g. assets/x.svg); others are Unsplash IDs
+def img(p, w): return p if "/" in p else U.format(p, w)
 DAYS = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]
 e = html.escape
 
@@ -174,7 +176,7 @@ def page(b):
     menu = "".join(f'<div class="cat" data-cat="{e(c)}">{f"<h3>{e(c)}</h3>" if len(cats)>1 else ""}<ul class="menu{"" if priced else " plain"}">' +
                    "".join(li(*it) for it in items) + "</ul></div>" for c, items in cats)
     notice = f'<p class="notice">{e(b["notice"])}</p>' if b.get("notice") else ""
-    menu_photo = "" if place else f'<div class="ph" style="aspect-ratio:4/5"><img src="{U.format(ph[1],900)}" alt="" loading="lazy" width="900" height="1125"></div>'
+    menu_photo = "" if place else f'<div class="ph" style="aspect-ratio:4/5"><img src="{img(ph[1],900)}" alt="" loading="lazy" width="900" height="1125"></div>'
     menu_sec = (f'<section id="prices"><div class="wrap"><div class="head"><div class="rule"></div><h2>{e(b["menu_h"])}</h2><p class="intro">{e(b["menu_intro"])}</p></div>{tabs}<div class="cats">{menu}</div>{notice}</div></section>'
                 if place else
                 f'<section id="prices"><div class="wrap split"><div><h2>{e(b["menu_h"])}</h2><p class="intro">{e(b["menu_intro"])}</p>{menu}{notice}</div>{menu_photo}</div></section>')
@@ -212,7 +214,7 @@ def page(b):
  <div><table>{hrs}</table>{f'<iframe class="map" title="Map of {e(b["name"])}" src="{embed}" loading="lazy"></iframe>' if place or "garage" in b["slug"] else ""}</div>
 </div></section>'''
 
-    gallery = "".join(f'<div class="ph"><img src="{U.format(p,800)}" alt="" loading="lazy" width="800" height="800"></div>' for p in ph[1:4]) if place else ""
+    gallery = "".join(f'<div class="ph"><img src="{img(p,800)}" alt="" loading="lazy" width="800" height="800"></div>' for p in ph[1:4]) if place else ""
     navlinks = f'<div class="links"><a href="#prices">{e(b["menu_h"])}</a><a href="#book">{b.get('book_h') or ("How to book" if place else "How it works")}</a><a href="#faq">Questions</a><a href="#visit">{"Find us" if place else "Contact"}</a><a class="tel" href="tel:{tel}">{e(disp)}</a></div>'
     hours_js = json.dumps(b["hours"]) if b["hours"] else "null"
     _h = b["h1"]
@@ -228,7 +230,7 @@ def page(b):
 <div class="note">Preview made for {e(b["name"])}. Not the official site yet.</div>
 <div class="top"><div class="wrap"><nav><a class="logo" href="#">{e(b["name"])}</a>{navlinks}</nav></div></div>
 <header class="hero2">
- <img src="{U.format(ph[0],2000)}" alt="" width="2000" height="1300" fetchpriority="high">
+ <img src="{img(ph[0],2000)}" alt="" width="2000" height="1300" fetchpriority="high">
  <div class="wrap txt">
   <p class="status" id="status" aria-live="polite"></p>
   <h1>{h1_html}</h1>
@@ -246,7 +248,7 @@ def page(b):
 <footer class="pf"><div class="wrap">
  <div class="cols"><div><span class="logo">{e(b["name"])}</span><p>{e(b["address"])}</p></div>
  <div><h4>Contact</h4><p><a href="tel:{tel}">{e(disp)}</a></p>{f'<p><a href="mailto:{b["email"]}">{e(b["email"])}</a></p>' if b["email"] else ''}</div></div>
- <p class="fine">Photos are stand-ins from Unsplash, to be replaced with the business's own.</p>
+ <p class="fine">{("Drawings are stand-ins" if all("/" in x for x in ph) else "Photos are stand-ins from Unsplash")+", to be replaced with the business&#x27;s own photos."}</p>
 </div></footer>
 <div class="bar">{main_btn}</div>
 <script>document.querySelectorAll("form.req").forEach(function(f){{f.addEventListener("submit",function(ev){{ev.preventDefault();var b=[];f.querySelectorAll("input,textarea").forEach(function(i){{if(i.value)b.push(i.name+": "+i.value)}});location.href="mailto:"+f.dataset.to+"?subject="+encodeURIComponent(f.dataset.subject)+"&body="+encodeURIComponent(b.join("\\n"))}})}});</script>
