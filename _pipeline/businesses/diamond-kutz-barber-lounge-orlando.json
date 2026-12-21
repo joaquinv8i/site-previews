@@ -1,0 +1,166 @@
+{
+ "tz": "America/New_York",
+ "slug": "diamond-kutz-barber-lounge-orlando",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Diamond Kutz Barber Lounge",
+ "h1": "Barber lounge on Southland Boulevard, Orlando",
+ "sub": "Haircuts, hot towel shaves, beard work and line-ups, near the Florida Mall. Book online.",
+ "cta": [
+  "Book online",
+  "https://diamondkutzbarberlounge.setmore.com/"
+ ],
+ "phone": "",
+ "phone_disp": "",
+ "sms": false,
+ "email": "diamondkutzbarberlounge@gmail.com",
+ "instagram": "diamondkutzbarberlounge",
+ "address": "7400 Southland Blvd, Suite 114, Orlando, FL 32809",
+ "area": "Orlando",
+ "rating": "4.7",
+ "reviews": "107",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "11:00",
+   "15:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Cuts",
+   [
+    [
+     "Regular haircut",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Haircut with beard",
+     "1 hr",
+     "$40"
+    ],
+    [
+     "Haircut and hot towel shave",
+     "1 hr 15 min",
+     "$50"
+    ],
+    [
+     "The Diamond Kutz Experience",
+     "1 hr 15 min",
+     "$60"
+    ]
+   ]
+  ],
+  [
+   "Shaves and line-ups",
+   [
+    [
+     "Hot towel treatment",
+     "20 min",
+     "$35"
+    ],
+    [
+     "Line-up",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Line-up and beard shape-up",
+     "30 min",
+     "$25"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Settle in",
+   "An upscale lounge near the Florida Mall."
+  ],
+  [
+   "Go all in",
+   "The Diamond Kutz Experience adds a hot towel shave, facial scrub and styling."
+  ]
+ ],
+ "good": [
+  "Open until 8pm Thursday to Saturday.",
+  "Open Sunday 11am to 3pm.",
+  "A regular haircut includes a hair wash."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "A regular haircut is $30. A haircut with beard is $40."
+  ],
+  [
+   "What's the Diamond Kutz Experience?",
+   "A premium haircut, hot towel shave, facial scrub and styling for $60."
+  ],
+  [
+   "When are you open?",
+   "Monday to Wednesday 10am to 6pm, Thursday to Saturday 10am to 8pm, Sunday 11am to 3pm."
+  ],
+  [
+   "Where are you?",
+   "7400 Southland Boulevard, Suite 114, Orlando, near the Florida Mall."
+  ]
+ ],
+ "photos": [
+  "1621605815971-fbc98d665033",
+  "1647140655214-e4a2d914971f",
+  "1585747860715-2ba37e788b70",
+  "1503951914875-452162b0f3f1"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#0C0A09",
+  "soft": "#57534E",
+  "line": "#D6D3D1",
+  "brand": "#1C1917",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Cormorant:wght@500;600;700",
+  "Montserrat:wght@400;500;600"
+ ],
+ "hfont": "Cormorant",
+ "bfont": "Montserrat",
+ "radius": "0",
+ "quotes": [
+  "Fire With The Clippers, No Type Of Disappointment",
+  "Lou is Very friendly and great attention to detail",
+  "Been using this barber bout a year or so now."
+ ]
+}

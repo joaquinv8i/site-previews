@@ -148,8 +148,8 @@ def fmt(t):
     return f"{h12}{ap}" if m==0 else f"{h12}:{m:02d}{ap}"
 
 def page(b):
-    tel = b["phone"].replace(" ", "")
-    disp = b.get("phone_disp") or ("0" + b["phone"][4:])
+    tel = (b.get("phone") or "").replace(" ", "")
+    disp = (b.get("phone_disp") or ("0" + b["phone"][4:])) if tel else ""
     q = urllib.parse.quote(f'{b["name"]}, {b["address"]}')
     maps = f"https://www.google.com/maps/search/?api=1&query={q}"
     embed = f"https://maps.google.com/maps?q={q}&output=embed"
@@ -158,7 +158,7 @@ def page(b):
     cta_href = cta_url or f"tel:{tel}"
     ext = ' target="_blank" rel="noopener"' if cta_url else ""
     main_btn = f'<a class="btn main" href="{cta_href}"{ext}>{e(cta_label)}</a>'
-    second = (f'<a class="btn line" href="tel:{tel}">Call {e(disp)}</a>' if cta_url
+    second = (f'<a class="btn line" href="tel:{tel}">Call {e(disp)}</a>' if cta_url and tel
               else f'<a class="btn line" href="{maps}" target="_blank" rel="noopener">Get directions</a>' if place or "garage" in b["slug"] else "")
     css = CSS % dict(b["pal"], radius=b["radius"], hfont=b["hfont"], bfont=b.get("bfont","Inter"))
     css += EXTRA_CSS + PREMIUM_CSS
@@ -203,8 +203,8 @@ def page(b):
         hrs = "".join(f'<tr data-day="{i}"><td>{d}</td><td>{(fmt(h[0])+" to "+fmt(h[1])) if h else "Closed"}</td></tr>' for i, (d, h) in enumerate(zip(DAYS, b["hours"])))
     else:
         hrs = '<tr><td>Hours</td><td>Call to check today\'s hours</td></tr>'
-    contact = [f'<li>Phone: <a href="tel:{tel}">{e(disp)}</a></li>']
-    if b["sms"]: contact.append(f'<li>Text: <a href="sms:{tel}">{e(disp)}</a></li>')
+    contact = [f'<li>Phone: <a href="tel:{tel}">{e(disp)}</a></li>'] if tel else []
+    if b["sms"] and tel: contact.append(f'<li>Text: <a href="sms:{tel}">{e(disp)}</a></li>')
     if b["email"]: contact.append(f'<li>Email: <a href="mailto:{b["email"]}">{e(b["email"])}</a></li>')
     if b["instagram"]: contact.append(f'<li>Instagram: <a href="https://www.instagram.com/{b["instagram"]}/" target="_blank" rel="noopener">@{e(b["instagram"])}</a></li>')
     band_second = f'<a class="btn line" href="{maps}" target="_blank" rel="noopener">Get directions</a>' if (place or "garage" in b["slug"]) else ""
@@ -215,7 +215,7 @@ def page(b):
 </div></section>'''
 
     gallery = "".join(f'<div class="ph"><img src="{img(p,800)}" alt="" loading="lazy" width="800" height="800"></div>' for p in ph[1:4]) if place else ""
-    navlinks = f'<div class="links"><a href="#prices">{e(b["menu_h"])}</a><a href="#book">{b.get('book_h') or ("How to book" if place else "How it works")}</a><a href="#faq">Questions</a><a href="#visit">{"Find us" if place else "Contact"}</a><a class="tel" href="tel:{tel}">{e(disp)}</a></div>'
+    navlinks = f'<div class="links"><a href="#prices">{e(b["menu_h"])}</a><a href="#book">{b.get('book_h') or ("How to book" if place else "How it works")}</a><a href="#faq">Questions</a><a href="#visit">{"Find us" if place else "Contact"}</a>{f'<a class="tel" href="tel:{tel}">{e(disp)}</a>' if tel else ''}</div>'
     hours_js = json.dumps(b["hours"]) if b["hours"] else "null"
     _h = b["h1"]
     h1_html = (e(_h.split(", ",1)[0]) + ", <em>" + e(_h.split(", ",1)[1]) + "</em>") if ", " in _h else e(_h)
@@ -247,7 +247,7 @@ def page(b):
 {visit}
 <footer class="pf"><div class="wrap">
  <div class="cols"><div><span class="logo">{e(b["name"])}</span><p>{e(b["address"])}</p></div>
- <div><h4>Contact</h4><p><a href="tel:{tel}">{e(disp)}</a></p>{f'<p><a href="mailto:{b["email"]}">{e(b["email"])}</a></p>' if b["email"] else ''}</div></div>
+ <div><h4>Contact</h4>{f'<p><a href="tel:{tel}">{e(disp)}</a></p>' if tel else ''}{f'<p><a href="mailto:{b["email"]}">{e(b["email"])}</a></p>' if b["email"] else ''}</div></div>
  <p class="fine">{("Drawings are stand-ins" if all("/" in x for x in ph) else "Photos are stand-ins from Unsplash")+", to be replaced with the business&#x27;s own photos."}</p>
 </div></footer>
 <div class="bar">{main_btn}</div>

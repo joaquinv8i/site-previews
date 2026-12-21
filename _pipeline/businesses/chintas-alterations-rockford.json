@@ -1,0 +1,188 @@
+{
+ "tz": "America/Chicago",
+ "slug": "chintas-alterations-rockford",
+ "kind": "service",
+ "book_h": "How to book",
+ "name": "Chinta's Alterations",
+ "h1": "Alterations and custom sewing in Rockford, Illinois",
+ "sub": "Bridal, prom, quinceañera, suits and everyday clothes, from a seamstress with over 40 years of sewing. Free consultations. Book online.",
+ "cta": [
+  "Book a free consultation",
+  "https://alterations.setmore.com/"
+ ],
+ "phone": "+18475295736",
+ "phone_disp": "(847) 529-5736",
+ "sms": false,
+ "email": "cindymunoz61@gmail.com",
+ "instagram": "",
+ "address": "Rockford, Illinois",
+ "area": "Rockford",
+ "rating": "5.0",
+ "reviews": "46",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "08:00",
+   "16:00"
+  ],
+  null
+ ],
+ "menu_h": "Services",
+ "menu_intro": "Pricing is given at the free consultation.",
+ "menu": [
+  [
+   "Formal and bridal",
+   [
+    [
+     "Bridal appointment",
+     null,
+     null
+    ],
+    [
+     "Bridal consultation",
+     null,
+     null
+    ],
+    [
+     "Bridesmaids gowns",
+     null,
+     null
+    ],
+    [
+     "Mother's gowns",
+     null,
+     null
+    ],
+    [
+     "Formal gowns",
+     null,
+     null
+    ],
+    [
+     "Prom and homecoming",
+     null,
+     null
+    ],
+    [
+     "Quinceañera gowns",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Everyday and custom",
+   [
+    [
+     "Suit alterations",
+     null,
+     null
+    ],
+    [
+     "Everyday clothing",
+     null,
+     null
+    ],
+    [
+     "Custom costumes and cosplay",
+     null,
+     null
+    ],
+    [
+     "Halloween costumes",
+     null,
+     null
+    ],
+    [
+     "Rush appointments, within 7 days",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a free consultation",
+   "Pick a time online. There's no obligation to go ahead."
+  ],
+  [
+   "Bring what you'll wear",
+   "For gowns, bring the shoes or similar heels and any shapewear. For suit pants, bring your shoes."
+  ],
+  [
+   "Pick up your garment",
+   "Book a pick-up slot when it's ready."
+  ]
+ ],
+ "good": [
+  "Cindy, also called Chinta, has been sewing for over 40 years.",
+  "Rush appointments for needs within 7 days have an extra fee.",
+  "Open Monday to Friday 9am to 6pm, Saturday 8am to 4pm."
+ ],
+ "faq": [
+  [
+   "How much do alterations cost?",
+   "Cindy gives you a price at the free consultation, once she has seen the garment."
+  ],
+  [
+   "Do you do wedding dresses?",
+   "Yes. Bridal, bridesmaids, mother's, prom, homecoming and quinceañera gowns."
+  ],
+  [
+   "Can you make something from scratch?",
+   "Yes. Custom sewing is available on request, including costumes and cosplay."
+  ],
+  [
+   "What if I need it fast?",
+   "Book a rush appointment for needs within 7 days. An extra fee applies."
+  ]
+ ],
+ "photos": [
+  "1536867520774-5b4f2628a69b",
+  "1633655442356-ab2dbc69c772",
+  "1625479142928-c2f2914318f2",
+  "1497997092403-f091fcf5b6c4"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#1E293B",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E3A8A",
+  "on": "#FFFFFF",
+  "acc": "#9A3412"
+ },
+ "fonts": [
+  "Outfit:wght@500;600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "8px",
+ "quotes": [
+  "An awesome experience!",
+  "Hands down BEST place to go!",
+  "I love Cindy! She will officially be my new tailor."
+ ]
+}

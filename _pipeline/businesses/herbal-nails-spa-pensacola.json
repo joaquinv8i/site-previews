@@ -1,0 +1,273 @@
+{
+ "tz": "America/Chicago",
+ "slug": "herbal-nails-spa-pensacola",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Herbal Nails and Spa",
+ "h1": "Nail salon on North Davis Highway, Pensacola",
+ "sub": "Manicures, dip, gel, pedicures, kids' services and waxing. Book online.",
+ "cta": [
+  "Book online",
+  "https://herbalnailsspa.setmore.com/"
+ ],
+ "phone": "+18508571000",
+ "phone_disp": "(850) 857-1000",
+ "sms": false,
+ "email": "herbalnailsatuwf@gmail.com",
+ "instagram": "herbalnailspensacola",
+ "address": "10015 N Davis Hwy, Pensacola, FL 32514",
+ "area": "Pensacola",
+ "rating": "4.7",
+ "reviews": "946",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "A selection of prices from the booking page. Manicure and pedicure combos are also available.",
+ "menu": [
+  [
+   "Manicures",
+   [
+    [
+     "Basic manicure",
+     "30 min",
+     "$20"
+    ],
+    [
+     "Signature manicure",
+     "35 min",
+     "$30"
+    ],
+    [
+     "Gel manicure",
+     "1 hr",
+     "$40"
+    ],
+    [
+     "Dip manicure",
+     "1 hr 15 min",
+     "$50"
+    ],
+    [
+     "Dip French pink and white",
+     "1 hr 30 min",
+     "$60"
+    ],
+    [
+     "Dip ombre",
+     "1 hr 30 min",
+     "$65"
+    ],
+    [
+     "Dip fill-in",
+     "1 hr 15 min",
+     "$50"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Signature pedicure",
+     "50 min",
+     "$40"
+    ],
+    [
+     "Gel signature pedicure",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "Luxury pedicure",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "Herbal organic pedicure",
+     "1 hr 15 min",
+     "$70"
+    ],
+    [
+     "La Vie en Rose pedicure",
+     "1 hr 15 min",
+     "$68"
+    ],
+    [
+     "Sandalwood Harmony Ritual",
+     "1 hr 30 min",
+     "$79"
+    ]
+   ]
+  ],
+  [
+   "Kids, 11 and under",
+   [
+    [
+     "Princess polish, hands or feet",
+     "15 min",
+     "$10"
+    ],
+    [
+     "Princess manicure",
+     "15 min",
+     "$18"
+    ],
+    [
+     "Princess pedicure",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Princess pedi and mani",
+     "1 hr",
+     "$43"
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Eyebrow",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Upper lip",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Underarms",
+     "15 min",
+     "$25"
+    ],
+    [
+     "Full face",
+     "30 min",
+     "$45"
+    ],
+    [
+     "Full legs",
+     "45 min",
+     "$80"
+    ]
+   ]
+  ],
+  [
+   "Extras",
+   [
+    [
+     "Polish change",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Gel polish change",
+     "35 min",
+     "$30"
+    ],
+    [
+     "Take-off only",
+     "25 min",
+     "$10"
+    ],
+    [
+     "Repair",
+     "15 min",
+     "Free"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online, or call the salon."
+  ],
+  [
+   "Choose your add-ons",
+   "Some prices change with add-ons, so ask at your visit."
+  ],
+  [
+   "Change plans easily",
+   "Cancel or reschedule from your confirmation email."
+  ]
+ ],
+ "good": [
+  "Open Monday to Saturday, 9am to 7pm. Closed Sunday.",
+  "Free repairs on some services when a technician is free.",
+  "Children 10 and under are seen by female technicians only."
+ ],
+ "faq": [
+  [
+   "How much is a pedicure?",
+   "The signature pedicure is $40. Gel and luxury pedicures start at $55."
+  ],
+  [
+   "Do you do dip powder?",
+   "Yes. A dip manicure is $50, and French or ombre dip runs $60 to $65."
+  ],
+  [
+   "Do you do kids' nails?",
+   "Yes. Princess services for kids 11 and under start at $10."
+  ],
+  [
+   "Can I get a refund?",
+   "No refunds, but you can cancel or reschedule from your confirmation email."
+  ]
+ ],
+ "photos": [
+  "1632345031435-8727f6897d53",
+  "1604654894610-df63bc536371",
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "Very professional and very relaxing",
+  "Very clean and nice!",
+  "Danny did my pedicure today! The experience was amazing!!"
+ ]
+}

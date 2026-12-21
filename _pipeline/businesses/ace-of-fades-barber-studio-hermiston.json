@@ -1,0 +1,170 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "ace-of-fades-barber-studio-hermiston",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Ace of Fades Barber Studio",
+ "h1": "Barbershop on SW 11th Street, Hermiston",
+ "sub": "Haircuts, beard work, designs, hot towel service and kids' and senior cuts. Book online.",
+ "cta": [
+  "Book online",
+  "https://aofbarberstudio.setmore.com/"
+ ],
+ "phone": "+15417010099",
+ "phone_disp": "(541) 701-0099",
+ "sms": false,
+ "email": "aof.barberstudio@gmail.com",
+ "instagram": "",
+ "address": "240 SW 11th St, Hermiston, OR 97838",
+ "area": "Hermiston",
+ "rating": "4.9",
+ "reviews": "62",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  null,
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Haircut",
+     "30 min",
+     "$45"
+    ],
+    [
+     "Haircut with beard",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Haircut with hot towel service",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Haircut with part or design",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Haircut with eyebrows",
+     "40 min",
+     "$50"
+    ],
+    [
+     "Haircut with beard and eyebrows",
+     "50 min",
+     "$55"
+    ]
+   ]
+  ],
+  [
+   "Beard, kids and seniors",
+   [
+    [
+     "Beard cleanup",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Kids haircut, ages 2 to 10",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Senior haircut, 60 and over",
+     "30 min",
+     "$25"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Arrive on time",
+   "Arriving 10 or more minutes late cancels the service."
+  ],
+  [
+   "Need to cancel",
+   "Give at least 1 hour's notice."
+  ]
+ ],
+ "good": [
+  "Open Monday to Friday, 8am to 5pm.",
+  "Ask for a hot towel when you book.",
+  "No-shows and late cancellations are charged the price of the service."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "$45. A haircut with beard is $50."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes. Kids 2 to 10 are $40."
+  ],
+  [
+   "Is there a senior price?",
+   "Yes. Seniors 60 and over are $25."
+  ],
+  [
+   "When are you open?",
+   "Monday to Friday, 8am to 5pm. Closed weekends."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1585747860715-2ba37e788b70",
+  "1621605815971-fbc98d665033",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#1E293B",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1D4ED8",
+  "on": "#FFFFFF",
+  "acc": "#C2410C"
+ },
+ "fonts": [
+  "Outfit:wght@500;600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Omar cut my hair and did a great job.",
+  "They were able to get me in within the day and the service was great.",
+  "These guys are professional and very proficient!"
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "tz": "America/Chicago",
+ "slug": "elegant-brow-threading-eden-prairie",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Elegant Brow Threading",
+ "h1": "Eyebrow threading on Flying Cloud Drive, Eden Prairie",
+ "sub": "Eyebrow and face threading by Sowmya, inside Phenix Salon Suites. Book online.",
+ "cta": [
+  "Book online",
+  "https://elegantbrowthreading.setmore.com/"
+ ],
+ "phone": "+19522141459",
+ "phone_disp": "(952) 214-1459",
+ "sms": false,
+ "email": "gsowmya6393@gmail.com",
+ "instagram": "",
+ "address": "Phenix Salon Suites, 8251 Flying Cloud Dr, Eden Prairie, MN 55344",
+ "area": "Eden Prairie",
+ "rating": "5.0",
+ "reviews": "42",
+ "rating_src": "the booking page",
+ "hours": [
+  null,
+  [
+   "16:00",
+   "20:00"
+  ],
+  [
+   "16:00",
+   "20:00"
+  ],
+  [
+   "16:00",
+   "20:00"
+  ],
+  [
+   "16:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Threading",
+   [
+    [
+     "Eyebrows",
+     "10 min",
+     "$14"
+    ],
+    [
+     "Upper lip",
+     "10 min",
+     "$6"
+    ],
+    [
+     "Lower lip",
+     "10 min",
+     "$6"
+    ],
+    [
+     "Chin",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Forehead",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Sideburns",
+     "10 min",
+     "$16"
+    ],
+    [
+     "Neck, front",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Full face",
+     "20 min",
+     "$35"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Find the suite",
+   "The studio is inside Phenix Salon Suites on Flying Cloud Drive."
+  ],
+  [
+   "Quick visit",
+   "Most threading takes about 10 minutes."
+  ]
+ ],
+ "good": [
+  "Sowmya has about 5 years in the beauty industry and specializes in eyebrow threading.",
+  "Evening hours Tuesday to Friday, 4pm to 8pm.",
+  "Open Saturday 10am to 7pm."
+ ],
+ "faq": [
+  [
+   "How much is eyebrow threading?",
+   "$14, and it takes about 10 minutes."
+  ],
+  [
+   "Do you thread the whole face?",
+   "Yes. Full face threading is $35."
+  ],
+  [
+   "When are you open?",
+   "Tuesday to Friday 4pm to 8pm, Saturday 10am to 7pm. Closed Sunday and Monday."
+  ],
+  [
+   "Where are you?",
+   "Inside Phenix Salon Suites, 8251 Flying Cloud Drive, Eden Prairie."
+  ]
+ ],
+ "photos": [
+  "1589710751893-f9a6770ad71b",
+  "1772236617396-2f8460293c07",
+  "1639629509821-c54cdd984227",
+  "1770999086860-143f54adf01b"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#831843",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Playfair+Display:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "This was my first eyebrow threading experience and it was great!"
+ ]
+}
