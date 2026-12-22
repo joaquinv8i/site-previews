@@ -1,0 +1,198 @@
+{
+ "tz": "America/New_York",
+ "slug": "amys-nail-studio-bangor",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Amy's Nail Studio",
+ "h1": "Nail studio on Essex Street, Bangor",
+ "sub": "Gel manicures, pedicures, acrylic and dip sets, one client at a time. Book online.",
+ "cta": [
+  "Book online",
+  "https://nailcarebyamy.setmore.com/"
+ ],
+ "phone": "+12072493961",
+ "phone_disp": "(207) 249-3961",
+ "sms": false,
+ "email": "amyle.nailstudio@gmail.com",
+ "instagram": "",
+ "address": "376 Essex St, Bangor, ME 04401",
+ "area": "Bangor",
+ "rating": "5.0",
+ "reviews": "136",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "08:30",
+   "16:30"
+  ],
+  [
+   "08:30",
+   "16:30"
+  ],
+  [
+   "08:30",
+   "16:30"
+  ],
+  [
+   "08:30",
+   "16:30"
+  ],
+  [
+   "08:30",
+   "16:30"
+  ],
+  [
+   "08:30",
+   "16:30"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page. Prices marked + can go up with length or design.",
+ "menu": [
+  [
+   "Gel",
+   [
+    [
+     "Gel manicure",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Gel pedicure",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Gel manicure and gel pedicure",
+     "1 hr 15 min",
+     "$85"
+    ]
+   ]
+  ],
+  [
+   "Acrylic or dip",
+   [
+    [
+     "Full set, no removal",
+     "1 hr 25 min",
+     "$55+"
+    ],
+    [
+     "Full set, with removal",
+     "1 hr 45 min",
+     "$70+"
+    ],
+    [
+     "Fill",
+     "1 hr",
+     "$40+"
+    ]
+   ]
+  ],
+  [
+   "Regular",
+   [
+    [
+     "Manicure",
+     "25 min",
+     "$25"
+    ],
+    [
+     "Pedicure",
+     "30 min",
+     "$45"
+    ],
+    [
+     "Manicure and pedicure",
+     "1 hr",
+     "$70"
+    ]
+   ]
+  ],
+  [
+   "Kids and students",
+   [
+    [
+     "Kids manicure and pedicure, 14 and under",
+     "45 min",
+     "$35"
+    ],
+    [
+     "Kids gel manicure and pedicure",
+     "45 min",
+     "$45"
+    ],
+    [
+     "High school full set, with ID",
+     "1 hr",
+     "$40"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Bring cash",
+   "Cash only. Bring a little extra, as prices are estimates."
+  ],
+  [
+   "Come in",
+   "376 Essex Street, Bangor."
+  ]
+ ],
+ "good": [
+  "Small, woman-owned studio.",
+  "Acrylic and dip powder only, no builder gel.",
+  "Gift certificates available."
+ ],
+ "faq": [
+  [
+   "Do you take cards?",
+   "No, cash only."
+  ],
+  [
+   "Can you fill a set from another salon?",
+   "No. Sets from other salons need to be removed and replaced."
+  ],
+  [
+   "Is there a student price?",
+   "Yes, high school students with ID get lower prices on sets and fills."
+  ],
+  [
+   "When are you open?",
+   "Monday to Saturday, 8:30am to 4:30pm."
+  ]
+ ],
+ "photos": [
+  "1604654894610-df63bc536371",
+  "1632345031435-8727f6897d53",
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Playfair+Display:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Amy is wonderful! She is very talented, caring, and professional.",
+  "Amy is amazing! Her work is always meticulous!",
+  "Amy does an excellent job every time."
+ ]
+}

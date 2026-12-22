@@ -1,0 +1,208 @@
+{
+ "tz": "America/New_York",
+ "slug": "melvin-auto-detailing-orlando",
+ "kind": "service",
+ "book_h": null,
+ "name": "Melvin Auto Detailing",
+ "h1": "Mobile car detailing in the Orlando area",
+ "sub": "Interior and exterior detailing, shampoo, polishing and ceramic coating, done where your car is parked. Book online.",
+ "cta": [
+  "Book online",
+  "https://melvinautodetailing.setmore.com/"
+ ],
+ "phone": "+14075777200",
+ "phone_disp": "(407) 577-7200",
+ "sms": false,
+ "email": "cottomelvin54@gmail.com",
+ "instagram": "melvinautodetailing",
+ "address": "Mobile service in the Orlando area",
+ "area": "the Orlando area",
+ "rating": "5.0",
+ "reviews": "187",
+ "rating_src": "the booking page",
+ "hours": [
+  null,
+  [
+   "07:15",
+   "17:30"
+  ],
+  [
+   "07:15",
+   "17:30"
+  ],
+  [
+   "07:15",
+   "17:30"
+  ],
+  [
+   "07:15",
+   "17:30"
+  ],
+  [
+   "08:00",
+   "16:30"
+  ],
+  [
+   "08:00",
+   "15:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Sedan prices and times from the booking page. SUVs, trucks and lifted trucks cost more.",
+ "menu": [
+  [
+   "Packages, sedan",
+   [
+    [
+     "Essential (maintenance)",
+     "2 hr",
+     "$110"
+    ],
+    [
+     "Premium",
+     "2 hr 15 min",
+     "$150"
+    ],
+    [
+     "Signature",
+     "2 hr 35 min",
+     "$275"
+    ],
+    [
+     "Diamond",
+     "3 hr",
+     "$600"
+    ]
+   ]
+  ],
+  [
+   "Interior and exterior only",
+   [
+    [
+     "Interior basic, no trunk",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Interior detailed, sedan",
+     "2 hr",
+     "$170"
+    ],
+    [
+     "Basic exterior",
+     "25 min",
+     "$50"
+    ]
+   ]
+  ],
+  [
+   "Ceramic coating, sedan",
+   [
+    [
+     "1 year",
+     "6 hr",
+     "$750"
+    ],
+    [
+     "3 year",
+     "6 hr",
+     "$1,200"
+    ],
+    [
+     "5 year",
+     "6 hr",
+     "$1,600"
+    ]
+   ]
+  ],
+  [
+   "Add-ons",
+   [
+    [
+     "Headlight restoration",
+     "40 min",
+     "$100"
+    ],
+    [
+     "Engine bay detail",
+     "35 min",
+     "$100"
+    ],
+    [
+     "Ozone odor treatment",
+     "25 min",
+     "$100"
+    ],
+    [
+     "Pet hair removal",
+     "1 hr",
+     "$75 to $125"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a package and a time."
+  ],
+  [
+   "We come to you",
+   "Your car is detailed where it's parked."
+  ],
+  [
+   "Need to change it",
+   "Cancel or reschedule at least 24 hours ahead."
+  ]
+ ],
+ "good": [
+  "Closed Mondays. Open Sunday mornings.",
+  "Also details RVs, trailers, semi trucks and motorcycles.",
+  "Prices can vary with location and the car's condition."
+ ],
+ "faq": [
+  [
+   "Do you come to me?",
+   "Yes. It's a mobile service."
+  ],
+  [
+   "How much is a full detail?",
+   "Packages start at $110 for a sedan. The Premium package is $150."
+  ],
+  [
+   "Do you do ceramic coating?",
+   "Yes, from $750 for a 1-year coating on a sedan."
+  ],
+  [
+   "Can I reschedule?",
+   "Yes, with at least 24 hours' notice."
+  ]
+ ],
+ "photos": [
+  "1780558852670-3f49298ecc1f",
+  "1761312834150-4beefff097a7",
+  "1633014041037-f5446fb4ce99",
+  "1708805282683-50a060eba80f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E293B",
+  "on": "#FFFFFF",
+  "acc": "#B91C1C"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "8px",
+ "quotes": [
+  "Nice, clean & affordable",
+  "Did an amazing job on both my cars left them looking like brand new.",
+  "Melvin did a great job. He was very thorough and took his time."
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "tz": "America/New_York",
+ "slug": "the-nail-spot-studio-taunton",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "The Nail Spot Studio",
+ "h1": "Nail studio in Taunton",
+ "sub": "Gel manicures, Gel-X, acrylic sets and pedicures. Book online with a $20 deposit.",
+ "cta": [
+  "Book online",
+  "https://thenailspotstudio.setmore.com/"
+ ],
+ "phone": "+14013900986",
+ "phone_disp": "(401) 390-0986",
+ "sms": false,
+ "email": "thenailspotstudio@gmail.com",
+ "instagram": "the_nailspotstudio",
+ "address": "Taunton, MA 02780",
+ "area": "Taunton",
+ "rating": "5.0",
+ "reviews": "20",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "16:15",
+   "19:00"
+  ],
+  [
+   "16:15",
+   "19:00"
+  ],
+  [
+   "16:15",
+   "19:00"
+  ],
+  [
+   "16:15",
+   "19:00"
+  ],
+  null,
+  [
+   "09:00",
+   "19:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Manicures",
+   [
+    [
+     "Signature gel manicure",
+     "1 hr 30 min",
+     "from $35"
+    ],
+    [
+     "Reinforced gel manicure",
+     "1 hr 30 min",
+     "from $40"
+    ],
+    [
+     "Builder gel overlay",
+     "2 hr",
+     "$50"
+    ],
+    [
+     "Kids gel manicure",
+     "1 hr",
+     "from $25"
+    ]
+   ]
+  ],
+  [
+   "Extensions",
+   [
+    [
+     "Gel-X full set",
+     "2 hr",
+     "$60"
+    ],
+    [
+     "Gel-X fill",
+     "2 hr",
+     "$55"
+    ],
+    [
+     "Acrylic full set",
+     "2 hr",
+     "$60"
+    ],
+    [
+     "Acrylic fill",
+     "1 hr 30 min",
+     "$50"
+    ],
+    [
+     "Gel-X soak off",
+     "1 hr",
+     "from $15"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Basic gel pedicure",
+     "1 hr 30 min",
+     "$50"
+    ],
+    [
+     "Men's pedicure",
+     "1 hr",
+     "$40"
+    ],
+    [
+     "Kids gel pedicure, 12 and under",
+     "1 hr",
+     "$40"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and pay the $20 deposit."
+  ],
+  [
+   "Need to change it",
+   "Give 48 hours' notice to move your deposit to a new date."
+  ],
+  [
+   "Pay the rest",
+   "Cash, Venmo or Cash App at your appointment."
+  ]
+ ],
+ "good": [
+  "Weekday evenings and Saturdays.",
+  "Message for same-day openings.",
+  "The $20 deposit comes off your total."
+ ],
+ "faq": [
+  [
+   "Is there a deposit?",
+   "Yes, $20, non-refundable. It comes off your total."
+  ],
+  [
+   "How do I pay?",
+   "The balance is paid by cash, Venmo or Cash App."
+  ],
+  [
+   "What if I need to cancel?",
+   "With 48 hours' notice the deposit can move to a new date. Later than that, it's kept."
+  ],
+  [
+   "When are you open?",
+   "Monday to Thursday 4:15pm to 7pm, Saturday 9am to 7pm."
+  ]
+ ],
+ "photos": [
+  "1604654894610-df63bc536371",
+  "1632345031435-8727f6897d53",
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#500724",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#831843",
+  "on": "#FFFFFF",
+  "acc": "#BE185D"
+ },
+ "fonts": [
+  "Playfair+Display:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Absolutely love it here! Ali is personable, the shop is clean and my nails I absolutely love!",
+  "Always great service and affordable"
+ ]
+}

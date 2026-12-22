@@ -1,0 +1,138 @@
+{
+ "tz": "America/New_York",
+ "slug": "daniels-sharp-cuts-gaithersburg",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Daniel's Sharp Cuts",
+ "h1": "Barber on Montgomery Village Avenue, Gaithersburg",
+ "sub": "Haircuts and haircut with beard, by appointment. Book online.",
+ "cta": [
+  "Book online",
+  "https://danielsharpcuts.setmore.com/"
+ ],
+ "phone": "+12403099693",
+ "phone_disp": "(240) 309-9693",
+ "sms": false,
+ "email": "danielsharpcuts@gmail.com",
+ "instagram": "danielbarber.rd",
+ "address": "18310 Montgomery Village Ave, Ste 300 #G669, Gaithersburg, MD 20879",
+ "area": "Gaithersburg",
+ "rating": "5.0",
+ "reviews": "239",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "10:00",
+   "16:30"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page, updated May 2026.",
+ "menu": [
+  [
+   "Cuts",
+   [
+    [
+     "Haircut",
+     "1 hr",
+     "$50"
+    ],
+    [
+     "Haircut and beard",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "Enhanced haircut and beard",
+     "1 hr",
+     "$60"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Come in",
+   "Suite 300 at 18310 Montgomery Village Avenue."
+  ],
+  [
+   "Need to cancel",
+   "Late cancellations and no-shows are charged $30."
+  ]
+ ],
+ "good": [
+  "Open Monday to Saturday. Closed Sunday.",
+  "Every appointment is a full hour.",
+  "$30 fee for no-shows and last-minute cancellations."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "$50. A haircut with beard is $60."
+  ],
+  [
+   "How long does it take?",
+   "Appointments are booked for 1 hour."
+  ],
+  [
+   "When are you open?",
+   "Monday 10am to 4:30pm, Tuesday to Friday 9am to 7pm, Saturday 10am to 7pm."
+  ],
+  [
+   "What if I can't make it?",
+   "Cancel early. No-shows and last-minute cancellations are charged $30."
+  ]
+ ],
+ "photos": [
+  "1585747860715-2ba37e788b70",
+  "1775494165568-42c0fbb4c782",
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E8ECF1",
+  "brand": "#0F172A",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Playfair+Display:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Daniel is great and you trust him, he'll give you a sharp cut.",
+  "Great Barber. Consistently great cuts.",
+  "Been my barber for over 5 years and never disappoints"
+ ]
+}

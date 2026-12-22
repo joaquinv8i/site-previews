@@ -1,0 +1,226 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "kara-hair-salon-seattle",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "KARA Hair Salon",
+ "h1": "Hair salon on Leary Avenue, Ballard",
+ "sub": "Cuts, color, balayage, highlights and bridal hair for women, men and kids. Open every day. Book online.",
+ "cta": [
+  "Book online",
+  "https://karahairsalon.setmore.com/"
+ ],
+ "phone": "+12064826165",
+ "phone_disp": "(206) 482-6165",
+ "sms": false,
+ "email": "karaa.guven@gmail.com",
+ "instagram": "karahairsalon",
+ "address": "5400 Leary Ave NW, Ste 23, Seattle, WA 98107",
+ "area": "Ballard, Seattle",
+ "rating": "4.8",
+ "reviews": "175",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "09:00",
+   "21:00"
+  ],
+  [
+   "09:00",
+   "21:00"
+  ],
+  [
+   "09:00",
+   "21:00"
+  ],
+  [
+   "09:00",
+   "21:00"
+  ],
+  [
+   "09:00",
+   "21:00"
+  ],
+  [
+   "09:00",
+   "21:00"
+  ],
+  [
+   "09:00",
+   "21:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "A selection of prices and times from the booking page.",
+ "menu": [
+  [
+   "Women",
+   [
+    [
+     "Women's haircut",
+     "1 hr",
+     "$100"
+    ],
+    [
+     "Blow dry, straight",
+     "45 min",
+     "$65"
+    ],
+    [
+     "Blow dry, wavy",
+     "45 min",
+     "$80"
+    ],
+    [
+     "Root touch up",
+     "1 hr",
+     "$120"
+    ],
+    [
+     "Single color",
+     "2 hr",
+     "$220"
+    ],
+    [
+     "Balayage",
+     "2 hr",
+     "$400"
+    ],
+    [
+     "Partial highlights",
+     "2 hr",
+     "$220"
+    ],
+    [
+     "Toner",
+     "1 hr",
+     "$180"
+    ]
+   ]
+  ],
+  [
+   "Men",
+   [
+    [
+     "Men's haircut",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "Beard",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Haircut and beard",
+     "45 min",
+     "$75"
+    ]
+   ]
+  ],
+  [
+   "Kids",
+   [
+    [
+     "Kids haircut",
+     "30 min",
+     "$80"
+    ],
+    [
+     "First haircut",
+     "45 min",
+     "$100"
+    ],
+    [
+     "Trim, bangs or edge-up",
+     "45 min",
+     "$50"
+    ]
+   ]
+  ],
+  [
+   "Bridal",
+   [
+    [
+     "Bridal trial, hair and makeup",
+     "2 hr",
+     "$300"
+    ],
+    [
+     "Bridal hair",
+     "2 hr",
+     "$750"
+    ],
+    [
+     "Bridal hair and makeup package",
+     "2 hr",
+     "$1,150"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a time",
+   "Pick a service and a time online."
+  ],
+  [
+   "Come in",
+   "Suite 23 at 5400 Leary Avenue NW."
+  ],
+  [
+   "Need to change it",
+   "Cancel or reschedule at least 12 hours ahead."
+  ]
+ ],
+ "good": [
+  "Open every day, 9am to 9pm.",
+  "Bridal prices are set after a consultation.",
+  "No-shows may be charged."
+ ],
+ "faq": [
+  [
+   "How much is a women's haircut?",
+   "$100. A men's haircut is $60."
+  ],
+  [
+   "Do you do balayage?",
+   "Yes. Balayage is $400 and takes about 2 hours."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes. Kids haircuts are $80 and a first haircut is $100."
+  ],
+  [
+   "When are you open?",
+   "Every day from 9am to 9pm."
+  ]
+ ],
+ "photos": [
+  "1775126251005-09f10848a43c",
+  "1762745103094-6760fab8eb50",
+  "1616105996583-f9e3c00bb31f",
+  "1626383126210-15c15e62d9ba"
+ ],
+ "pal": {
+  "bg": "#FAF7F2",
+  "ink": "#1C1917",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#7C2D12",
+  "on": "#FFFFFF",
+  "acc": "#9A3412"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "Samet did a wonderful job with my haircut.",
+  "Best haircut I've had in Seattle",
+  "This was a meticulous cut and I'll be back in a couple weeks."
+ ]
+}
