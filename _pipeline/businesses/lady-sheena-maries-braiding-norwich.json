@@ -1,0 +1,227 @@
+{
+ "tz": "America/New_York",
+ "slug": "lady-sheena-maries-braiding-norwich",
+ "kind": "service",
+ "book_h": "How to book",
+ "name": "Lady Sheena-Marie's Unisex Hair Braiding & Glam Booth",
+ "h1": "Braiding and loc studio in Taftville, Norwich",
+ "sub": "Locs, starter locs, retwists, box braids, Fulani feed-ins, crochet, silk press and kids' styles. Book online.",
+ "cta": [
+  "Book online",
+  "https://ladysheenamarieshairbooth.setmore.com/"
+ ],
+ "phone": "+19597161312",
+ "phone_disp": "(959) 716-1312",
+ "sms": false,
+ "email": "sheena.woodall@icloud.com",
+ "instagram": "ladysheenamarie",
+ "address": "Taftville, Norwich, CT 06360",
+ "area": "Norwich",
+ "rating": "5.0",
+ "reviews": "44",
+ "rating_src": "the booking page",
+ "hours": null,
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page. A $20 deposit goes toward your service.",
+ "menu": [
+  [
+   "Locs",
+   [
+    [
+     "Loc retwist only",
+     "50 min",
+     "$50"
+    ],
+    [
+     "Combo, short, medium or long locs",
+     "3 hr",
+     "$140"
+    ],
+    [
+     "Starter locs (coils) and wash",
+     "2 hr 30 min",
+     "$100"
+    ],
+    [
+     "Loc combo and ACV detox",
+     "3 hr 20 min",
+     "$180"
+    ],
+    [
+     "ACV detox, wash, herbal and oil treatment",
+     "2 hr",
+     "$100"
+    ],
+    [
+     "Kids dread combo",
+     "2 hr 30 min",
+     "$120"
+    ]
+   ]
+  ],
+  [
+   "Braids",
+   [
+    [
+     "Fulani feed-in braids",
+     "7 hr 30 min",
+     "$200"
+    ],
+    [
+     "Braided bob",
+     "6 hr",
+     "$135"
+    ],
+    [
+     "Box braids, natural hair",
+     "2 hr 15 min",
+     "$85"
+    ],
+    [
+     "Feed-in stitch braids",
+     "3 hr",
+     "$65"
+    ],
+    [
+     "Pop Smoke braids, natural hair",
+     "2 hr 30 min",
+     "$55"
+    ],
+    [
+     "Stitch braids",
+     "2 hr",
+     "$50"
+    ]
+   ]
+  ],
+  [
+   "Crochet and natural styles",
+   [
+    [
+     "Adult crochet (13 and up)",
+     "3 hr",
+     "$125"
+    ],
+    [
+     "Kids crochet (12 and under)",
+     "3 hr",
+     "$75"
+    ],
+    [
+     "Invisible or two-strand twists",
+     "2 hr",
+     "$75"
+    ],
+    [
+     "Basic silk press",
+     "3 hr",
+     "$100"
+    ],
+    [
+     "Kids natural hairstyles",
+     "2 hr 45 min",
+     "$85"
+    ]
+   ]
+  ],
+  [
+   "Add-ons",
+   [
+    [
+     "Hair detangling",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "Braid takedown",
+     "4 hr",
+     "$50"
+    ],
+    [
+     "Boho curly pieces",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Waist length",
+     "30 min",
+     "$15"
+    ],
+    [
+     "Thigh length",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Travel fee",
+     null,
+     "from $30"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Pick a style",
+   "Choose your service on the booking page."
+  ],
+  [
+   "Pay the deposit",
+   "$20, non-refundable, taken off your total."
+  ],
+  [
+   "Come in",
+   "Pay the rest by Cash App, Venmo or online."
+  ]
+ ],
+ "good": [
+  "More than 15 years of experience with natural hair and protective styles.",
+  "Kids' styles and back-to-school packages.",
+  "Home visits available for a travel fee."
+ ],
+ "faq": [
+  [
+   "Is there a deposit?",
+   "Yes, $20. It's non-refundable and goes toward your service."
+  ],
+  [
+   "How do I pay?",
+   "Cash App, Venmo or online."
+  ],
+  [
+   "Do you do kids' hair?",
+   "Yes, kids' braids, locs, crochet and natural styles."
+  ],
+  [
+   "How much is a loc retwist?",
+   "A retwist alone is $50. A full combo starts at $140."
+  ]
+ ],
+ "photos": [
+  "1757866332992-723bf8d6169c",
+  "1757866332661-d82bb649dbb8",
+  "1757866332729-c04470c57a43",
+  "1614173968962-0e61c5ed196f"
+ ],
+ "pal": {
+  "bg": "#F0FDF4",
+  "ink": "#14532D",
+  "soft": "#475569",
+  "line": "#BBF7D0",
+  "brand": "#15803D",
+  "on": "#FFFFFF",
+  "acc": "#BE185D"
+ },
+ "fonts": [
+  "Outfit:wght@500;600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "8px",
+ "quotes": [
+  "Clean parts, fresh twists",
+  "Wonderful craftsmanship and hospitality",
+  "She is patient, professional, and very gentle"
+ ]
+}

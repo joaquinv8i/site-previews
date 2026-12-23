@@ -1,0 +1,242 @@
+{
+ "tz": "America/New_York",
+ "slug": "venus-nail-spa-dayton",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Venus Nail Spa",
+ "h1": "Nail salon on Patterson Road, Dayton",
+ "sub": "Manicures, pedicures, dip powder, full sets and fills, plus kids' services. Book online or call.",
+ "cta": [
+  "Book online",
+  "https://venusnailspa.setmore.com/"
+ ],
+ "phone": "+19372562605",
+ "phone_disp": "(937) 256-2605",
+ "sms": false,
+ "email": "tracytrac85@yahoo.com",
+ "instagram": "venusnails123",
+ "address": "1070 Patterson Rd, Dayton, OH 45420",
+ "area": "Belmont, Dayton",
+ "rating": "4.5",
+ "reviews": "516",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "10:00",
+   "19:30"
+  ],
+  [
+   "10:00",
+   "19:30"
+  ],
+  [
+   "10:00",
+   "19:30"
+  ],
+  [
+   "10:00",
+   "19:30"
+  ],
+  [
+   "10:00",
+   "19:30"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page. Prices marked from can go up.",
+ "menu": [
+  [
+   "Nails",
+   [
+    [
+     "Dipping color powder",
+     "50 min",
+     "$42"
+    ],
+    [
+     "Full set, regular color",
+     "48 min",
+     "$38"
+    ],
+    [
+     "Full set, gel color",
+     "1 hr",
+     "$51"
+    ],
+    [
+     "Full set, pink and white",
+     "1 hr 8 min",
+     "$58"
+    ],
+    [
+     "Fill, regular color",
+     "38 min",
+     "from $28"
+    ],
+    [
+     "Fill, gel color",
+     "48 min",
+     "from $38"
+    ]
+   ]
+  ],
+  [
+   "Manicures",
+   [
+    [
+     "Regular manicure",
+     "24 min",
+     "$24"
+    ],
+    [
+     "Gel manicure",
+     "35 min",
+     "$35"
+    ],
+    [
+     "Regular color change",
+     "12 min",
+     "$12"
+    ],
+    [
+     "Gel color change",
+     "28 min",
+     "$28"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Basic pedicure",
+     "36 min",
+     "$36"
+    ],
+    [
+     "Basic with gel color",
+     "50 min",
+     "$50"
+    ],
+    [
+     "Deluxe pedicure",
+     "50 min",
+     "$50"
+    ],
+    [
+     "Deluxe with gel color",
+     "1 hr 3 min",
+     "$63"
+    ]
+   ]
+  ],
+  [
+   "Kids under 10",
+   [
+    [
+     "Manicure, regular color",
+     "14 min",
+     "$14"
+    ],
+    [
+     "Toe polish change, regular",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Color change, regular",
+     "8 min",
+     "$9"
+    ]
+   ]
+  ],
+  [
+   "Add-ons",
+   [
+    [
+     "French",
+     "7 min",
+     "$7"
+    ],
+    [
+     "Tips",
+     "17 min",
+     "$7"
+    ],
+    [
+     "Take-off",
+     "5 min",
+     "$5"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Pick a service",
+   "Book online or call the salon."
+  ],
+  [
+   "Choose a time",
+   "Open Monday to Saturday."
+  ],
+  [
+   "Come in",
+   "On Patterson Road in Belmont, Dayton."
+  ]
+ ],
+ "good": [
+  "Kids' manicures and pedicures for under 10s.",
+  "Closed Sundays."
+ ],
+ "faq": [
+  [
+   "How much is a pedicure?",
+   "A basic pedicure is $36. Deluxe is $50."
+  ],
+  [
+   "Do you do dip powder?",
+   "Yes, dipping color powder is $42."
+  ],
+  [
+   "Do you have kids' prices?",
+   "Yes, for kids under 10. A kids' manicure is $14."
+  ],
+  [
+   "When are you open?",
+   "Monday to Friday 10am to 7:30pm, Saturday 10am to 6pm."
+  ]
+ ],
+ "photos": [
+  "1632345031435-8727f6897d53",
+  "1610992015762-45dca7fa3a85",
+  "1604654894610-df63bc536371",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FFF7F9",
+  "ink": "#4A0D2B",
+  "soft": "#52525B",
+  "line": "#F5D0DC",
+  "brand": "#BE185D",
+  "on": "#FFFFFF",
+  "acc": "#0F766E"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "Best nail salon I’ve ever been to.",
+  "I always love to come here, best place to come.",
+  "I love to come here, they are nice and good price"
+ ]
+}

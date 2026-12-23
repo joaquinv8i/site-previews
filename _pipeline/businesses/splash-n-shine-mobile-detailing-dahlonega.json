@@ -1,0 +1,156 @@
+{
+ "tz": "America/New_York",
+ "slug": "splash-n-shine-mobile-detailing-dahlonega",
+ "kind": "service",
+ "book_h": null,
+ "name": "Splash N' Shine Mobile Detailing",
+ "h1": "Mobile car detailing in Dahlonega",
+ "sub": "Full details for coupes, sedans, SUVs, trucks and boats, done where your vehicle is parked. Book online.",
+ "cta": [
+  "Book online",
+  "https://sns.setmore.com/"
+ ],
+ "phone": "+17068405028",
+ "phone_disp": "(706) 840-5028",
+ "sms": true,
+ "email": "adam.pitts1234@gmail.com",
+ "instagram": "splashnshine_detailing",
+ "address": "Mobile service in Dahlonega, GA",
+ "area": "Dahlonega",
+ "rating": "5.0",
+ "reviews": "61",
+ "rating_src": "the booking page",
+ "hours": null,
+ "menu_h": "Prices",
+ "menu_intro": "Starting prices and times from the booking page. The final price is set on arrival and depends on the vehicle's condition.",
+ "menu": [
+  [
+   "Detail",
+   [
+    [
+     "Coupe",
+     "2 hr",
+     "$100"
+    ],
+    [
+     "Sedan",
+     "2 hr",
+     "$120"
+    ],
+    [
+     "SUV",
+     "2 hr 10 min",
+     "$130"
+    ],
+    [
+     "Truck",
+     "2 hr 30 min",
+     "$140"
+    ]
+   ]
+  ],
+  [
+   "Premium detail",
+   [
+    [
+     "Coupe",
+     "5 hr",
+     "$300"
+    ],
+    [
+     "Sedan",
+     "5 hr",
+     "$325"
+    ],
+    [
+     "SUV",
+     "5 hr",
+     "$350"
+    ],
+    [
+     "Truck",
+     "5 hr",
+     "$375"
+    ]
+   ]
+  ],
+  [
+   "Boats",
+   [
+    [
+     "Boat premium detail",
+     "4 hr",
+     "from $250"
+    ],
+    [
+     "Buff and polish",
+     null,
+     "from $499"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a package and a time, or call or text."
+  ],
+  [
+   "We come to you",
+   "Your vehicle is detailed where it's parked."
+  ],
+  [
+   "Pay after",
+   "The price is confirmed on arrival and paid once the job is done."
+  ]
+ ],
+ "good": [
+  "Payment is due after the service is finished.",
+  "Custom jobs: ask for a quote."
+ ],
+ "faq": [
+  [
+   "Do you come to me?",
+   "Yes. It's a mobile service around Dahlonega."
+  ],
+  [
+   "How much is a full detail?",
+   "From $120 for a sedan and $130 for an SUV."
+  ],
+  [
+   "Do you detail boats?",
+   "Yes, from $250 depending on size and condition."
+  ],
+  [
+   "Why might the price change?",
+   "The final price is set on arrival, based on the vehicle's condition."
+  ]
+ ],
+ "photos": [
+  "1780558852670-3f49298ecc1f",
+  "1761312834150-4beefff097a7",
+  "1633014041037-f5446fb4ce99",
+  "1708805282683-50a060eba80f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E293B",
+  "on": "#FFFFFF",
+  "acc": "#0369A1"
+ },
+ "fonts": [
+  "Inter:wght@600;700;800",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Inter",
+ "bfont": "Work Sans",
+ "radius": "8px",
+ "quotes": [
+  "It has never been cleaner than it is now.",
+  "Punctual, knowledgeable, and hard working.",
+  "Clear and consistent communication before and during the detail."
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "tz": "America/New_York",
+ "slug": "miso-nails-head-spa-wildwood",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Miso Nails & Head Spa",
+ "h1": "Nail salon and head spa on Shopping Center Drive, Wildwood",
+ "sub": "Manicures, pedicures, dip and gel sets, waxing and a relaxing head spa. Book online.",
+ "cta": [
+  "Book online",
+  "https://misonailsheadspa.setmore.com/"
+ ],
+ "phone": "+13523992561",
+ "phone_disp": "(352) 399-2561",
+ "sms": false,
+ "email": "misonailsspa@gmail.com",
+ "instagram": null,
+ "address": "336A Shopping Center Dr, Wildwood, FL 34785",
+ "area": "Wildwood",
+ "rating": "4.9",
+ "reviews": "195",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Head spa",
+   [
+    [
+     "Head spa combo (limited deal)",
+     "1 hr",
+     "$59"
+    ],
+    [
+     "Combo head spa, extended",
+     "1 hr",
+     "$120"
+    ],
+    [
+     "Wash and facial with gua sha and face massage",
+     "45 min",
+     "$55"
+    ],
+    [
+     "Facial",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Neck massage with hot stones",
+     "30 min",
+     "$45"
+    ]
+   ]
+  ],
+  [
+   "Manicures",
+   [
+    [
+     "Standard manicure",
+     "20 min",
+     "$20"
+    ],
+    [
+     "Manicure with shellac gel",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Dip",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Dip with tips",
+     "1 hr",
+     "$50"
+    ],
+    [
+     "Dip ombre",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "Full set",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "Full set, liquid or builder gel",
+     "1 hr",
+     "$62"
+    ],
+    [
+     "Fill, gel",
+     "45 min",
+     "$42"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Standard pedicure",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Pedicure with shellac gel",
+     "35 min",
+     "$45"
+    ],
+    [
+     "Deluxe pedicure",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Deluxe with hot stones and paraffin",
+     "1 hr",
+     "$65"
+    ],
+    [
+     "Ultimate pedicure",
+     "1 hr 15 min",
+     "$75"
+    ]
+   ]
+  ],
+  [
+   "Combos",
+   [
+    [
+     "Mani pedi combo",
+     "1 hr",
+     "$50"
+    ],
+    [
+     "Dip and pedicure",
+     "1 hr 15 min",
+     "$75"
+    ],
+    [
+     "Gel pedi and gel mani",
+     "1 hr 15 min",
+     "$80"
+    ]
+   ]
+  ],
+  [
+   "Waxing and extras",
+   [
+    [
+     "Eyebrow wax",
+     "10 min",
+     "$12"
+    ],
+    [
+     "Lip wax",
+     "10 min",
+     "$8"
+    ],
+    [
+     "Full face wax",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Full leg wax",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Eyebrow tint",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Polish change, hands",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Artificial nail removal",
+     "15 min",
+     "$15"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Pick a service",
+   "Choose nails, waxing or head spa on the booking page."
+  ],
+  [
+   "Choose a time",
+   "Open Monday to Saturday, 9am to 7pm."
+  ],
+  [
+   "Come in and relax",
+   "We're on Shopping Center Drive in Wildwood."
+  ]
+ ],
+ "good": [
+  "First-time clients: dip or fill for $35.",
+  "Closed Sundays."
+ ],
+ "faq": [
+  [
+   "Do you take walk-ins?",
+   "Booking online is the easiest way to get the time you want. Call to ask about walk-ins."
+  ],
+  [
+   "What is a head spa?",
+   "A wash, scalp and face treatment with massage. The combo starts at $59."
+  ],
+  [
+   "How much is a dip manicure?",
+   "Dip is $45. Dip with tips is $50."
+  ],
+  [
+   "When are you open?",
+   "Monday to Saturday, 9am to 7pm. Closed Sunday."
+  ]
+ ],
+ "photos": [
+  "1604654894610-df63bc536371",
+  "1632345031435-8727f6897d53",
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "I feel lucky to have stopped in this Nail Salon.",
+  "I had a pleasant and relaxing experience with Jasmine.",
+  "The new place is nice and clean and everybody is so helpful."
+ ]
+}

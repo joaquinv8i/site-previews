@@ -1,0 +1,144 @@
+{
+ "tz": "America/Chicago",
+ "slug": "cardash-mobile-detailing-dallas",
+ "kind": "service",
+ "book_h": null,
+ "name": "CarDash Mobile Detailing",
+ "h1": "Mobile car detailing in the Dallas area",
+ "sub": "Interior and exterior detailing, deep cleaning and steam sanitizing, at your home or workplace. Book online.",
+ "cta": [
+  "Book online",
+  "https://cardash.setmore.com/"
+ ],
+ "phone": "+19723426731",
+ "phone_disp": "(972) 342-6731",
+ "sms": false,
+ "email": "cardashmobile@gmail.com",
+ "instagram": "cardashmobiledetailing",
+ "address": "Mobile service in the Dallas area",
+ "area": "the Dallas area",
+ "rating": "5.0",
+ "reviews": "25",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "08:00",
+   "23:00"
+  ],
+  [
+   "08:00",
+   "23:00"
+  ],
+  [
+   "08:00",
+   "23:00"
+  ],
+  [
+   "08:00",
+   "23:00"
+  ],
+  [
+   "08:00",
+   "23:00"
+  ],
+  [
+   "08:00",
+   "23:00"
+  ],
+  [
+   "08:00",
+   "23:00"
+  ]
+ ],
+ "menu_h": "Services",
+ "menu_intro": "Prices aren't online yet. Call or book for a quote.",
+ "menu": [
+  [
+   "What we do",
+   [
+    [
+     "Interior detailing",
+     null,
+     null
+    ],
+    [
+     "Exterior detailing",
+     null,
+     null
+    ],
+    [
+     "Deep cleaning",
+     null,
+     null
+    ],
+    [
+     "Steam sanitizing",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a time that suits you."
+  ],
+  [
+   "We come to you",
+   "At your home or workplace in the Dallas area."
+  ],
+  [
+   "Drive away clean",
+   "Inside and out."
+  ]
+ ],
+ "good": [
+  "Open every day, 8am to 11pm.",
+  "Comes to your home or workplace."
+ ],
+ "faq": [
+  [
+   "Do you come to me?",
+   "Yes, to your home or workplace in the Dallas area."
+  ],
+  [
+   "What are your hours?",
+   "Every day from 8am to 11pm."
+  ],
+  [
+   "Do you clean interiors?",
+   "Yes, including deep cleaning and steam sanitizing."
+  ],
+  [
+   "How much does it cost?",
+   "Call or book online for a quote."
+  ]
+ ],
+ "photos": [
+  "1761312834150-4beefff097a7",
+  "1780558852670-3f49298ecc1f",
+  "1708805282683-50a060eba80f",
+  "1633014041037-f5446fb4ce99"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E293B",
+  "on": "#FFFFFF",
+  "acc": "#DC2626"
+ },
+ "fonts": [
+  "Inter:wght@600;700;800",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Inter",
+ "bfont": "Work Sans",
+ "radius": "8px",
+ "quotes": [
+  "Made my car look and smell brand new.",
+  "One of the friendliest retailers ever met."
+ ]
+}
