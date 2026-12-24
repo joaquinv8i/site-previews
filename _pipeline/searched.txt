@@ -509,3 +509,36 @@ site:setmore brow threading waxing gmail from google|US
 site:setmore barber gmail from google|Michigan Wisconsin Minnesota
 site:setmore pet grooming gmail from google|Florida Texas Georgia Carolina
 site:setmore braids loctician gmail from google|US
+site:setmore barbershop gmail from google|Ohio
+site:setmore nail salon gmail from google|Texas 2
+site:setmore tattoo alterations tailor gmail from google|US
+site:setmore lash studio gmail from google|Florida Georgia
+site:setmore hair braiding gmail from google|Texas Georgia
+site:setmore barber gmail from google|Pennsylvania New Jersey
+site:setmore dog grooming gmail from google|Ohio Michigan Indiana
+site:setmore nail salon gmail from google|South Carolina Alabama Tennessee
+site:setmore auto detailing gmail from google|Arizona Colorado Utah
+site:setmore barbershop gmail from google|Virginia Maryland Carolina
+site:setmore hair salon gmail from google|Illinois Wisconsin Missouri
+site:setmore nails gmail from google|New York Massachusetts Connecticut
+site:setmore barbershop gmail from google|Kentucky Ohio Indiana Iowa
+site:setmore lash brows gmail from google|Texas Oklahoma Louisiana
+site:setmore mobile detailing gmail from google|Florida Carolina Virginia
+site:setmore nail salon gmail from google|Georgia Florida Virginia
+site:setmore barber gmail from google|California Washington Oregon Nevada
+site:setmore salon gmail from google|Arizona New Mexico Colorado
+site:setmore barbershop gmail from google|Georgia Alabama Mississippi
+site:setmore pet grooming gmail from google|Texas Arizona California
+site:setmore barber salon nails gmail from google|Houston TX
+site:setmore barber salon nails gmail from google|Chicago IL
+site:setmore barber salon nails gmail from google|Phoenix Tucson AZ
+site:setmore barber salon nails gmail from google|Philadelphia Pittsburgh PA
+site:setmore gmail from google|Nashville Memphis Knoxville TN
+site:setmore nails barber braids gmail from google|Atlanta Charlotte Raleigh
+site:setmore barber nails lash gmail from google|Dallas San Antonio Austin
+site:setmore gmail from google|Detroit Cleveland Cincinnati Milwaukee
+site:setmore gmail from google|Las Vegas Denver Salt Lake Boise
+site:setmore barbershop gmail from google|New York Brooklyn Bronx Queens
+site:setmore barber nails lash gmail from google|Jacksonville Orlando Miami
+site:setmore gmail from google|Kansas City St. Louis Omaha Tulsa
+site:setmore barber nails gmail from google|Los Angeles San Diego Sacramento San Jose

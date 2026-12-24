@@ -1,0 +1,174 @@
+{
+ "tz": "America/New_York",
+ "slug": "barberhouse-of-fades-middle-village",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Barberhouse of Fades",
+ "h1": "Barbershop on 75th Street, Middle Village",
+ "sub": "Precision haircuts, fades, beard trims and full-service grooming in Queens since 2019. Book online.",
+ "cta": [
+  "Book online",
+  "https://bhof.setmore.com/"
+ ],
+ "phone": "+13476507450",
+ "phone_disp": "(347) 650-7450",
+ "sms": true,
+ "email": "barberhouseoffades19@gmail.com",
+ "instagram": "the_barber_nyc",
+ "address": "67-45 75th St, Middle Village, NY 11379",
+ "area": "Middle Village",
+ "rating": "5.0",
+ "reviews": "132",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "14:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the booking page.",
+ "menu": [
+  [
+   "With Rony",
+   [
+    [
+     "Shape up / line up (not a tape up)",
+     null,
+     "$20"
+    ],
+    [
+     "Haircut and beard",
+     null,
+     "$50"
+    ],
+    [
+     "Full service: haircut, hot towel, shave, black mask, facial scrub and massage",
+     null,
+     "$80"
+    ],
+    [
+     "Kids haircut",
+     null,
+     "$35"
+    ]
+   ]
+  ],
+  [
+   "With Sam",
+   [
+    [
+     "Men's haircut",
+     null,
+     "$40"
+    ],
+    [
+     "Kids haircut",
+     null,
+     "$35"
+    ],
+    [
+     "Haircut and beard",
+     null,
+     "$40"
+    ],
+    [
+     "Shape up (not a tape up)",
+     null,
+     "$20"
+    ],
+    [
+     "VIP full service: haircut, beard and facial",
+     null,
+     "$60"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Pick a barber",
+   "Book with Rony or Sam online."
+  ],
+  [
+   "Choose a time",
+   "Open Monday to Saturday 10am to 7pm, Sunday 10am to 2pm."
+  ],
+  [
+   "Text when you arrive",
+   "Arrive on time, text when you're here and wait for a reply before coming in."
+  ]
+ ],
+ "good": [
+  "Founded by Rony in 2019.",
+  "Pay online when you book."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "$40 with Sam. Haircut and beard is $50 with Rony or $40 with Sam."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes, kids' haircuts are $35."
+  ],
+  [
+   "What's the full service?",
+   "Haircut, hot towel, shave, black mask, facial scrub and facial massage with Rony, $80."
+  ],
+  [
+   "When are you open?",
+   "Monday to Saturday 10am to 7pm, Sunday 10am to 2pm."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f",
+  "1585747860715-2ba37e788b70",
+  "1621605815971-fbc98d665033"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#1E293B",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1D4ED8",
+  "on": "#FFFFFF",
+  "acc": "#C2410C"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Great Barbershop! Samantha is very knowledgeable and fixed my hair.",
+  "This was the best experience I've had with getting my son's hair cut."
+ ]
+}

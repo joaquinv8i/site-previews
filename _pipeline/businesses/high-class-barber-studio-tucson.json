@@ -1,0 +1,154 @@
+{
+ "tz": "America/Phoenix",
+ "slug": "high-class-barber-studio-tucson",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "High Class Barber Studio",
+ "h1": "Barber studio on North Oracle Road, Tucson",
+ "sub": "Haircuts, beard trims and a full VIP service with hot towels. Studio 9 inside Sola Salon. Book online.",
+ "cta": [
+  "Book online",
+  "https://vito6776.setmore.com/"
+ ],
+ "phone": "+15203433366",
+ "phone_disp": "(520) 343-3366",
+ "sms": true,
+ "email": "theluxurybarber2025@gmail.com",
+ "instagram": "highclassbarberstudio9",
+ "address": "7090 N Oracle Rd, Suite 80 (Studio 9, inside Sola Salon), Tucson, AZ 85704",
+ "area": "Tucson",
+ "rating": "5.0",
+ "reviews": "57",
+ "rating_src": "the booking page",
+ "hours": [
+  null,
+  null,
+  [
+   "08:00",
+   "20:00"
+  ],
+  [
+   "08:00",
+   "20:00"
+  ],
+  [
+   "08:00",
+   "20:00"
+  ],
+  [
+   "08:00",
+   "20:00"
+  ],
+  [
+   "08:00",
+   "16:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the booking page.",
+ "menu": [
+  [
+   "Cuts",
+   [
+    [
+     "Haircut, includes eyebrows",
+     null,
+     "$40"
+    ],
+    [
+     "Haircut and beard, with hot towel and eyebrows",
+     null,
+     "$50"
+    ],
+    [
+     "Kids",
+     null,
+     "$35"
+    ]
+   ]
+  ],
+  [
+   "Beard and extras",
+   [
+    [
+     "Beard: trim, line up, shape, hot and cold towels, product",
+     null,
+     "$30"
+    ],
+    [
+     "VIP service: cut, 2 hot towels, steamer, face scrub, nose peel, cold towel",
+     null,
+     "$100"
+    ],
+    [
+     "Perm (Sundays only, call or text)",
+     null,
+     "$100"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Pick a service",
+   "Haircut, beard or the full VIP service."
+  ],
+  [
+   "Choose a time",
+   "Open Wednesday to Saturday 8am to 8pm and Sunday 8am to 4pm."
+  ],
+  [
+   "Find the studio",
+   "Studio 9, inside Sola Salon on North Oracle Road."
+  ]
+ ],
+ "good": [
+  "Closed Monday and Tuesday.",
+  "Perms are Sunday only. Call or text to set one up."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "A haircut is $40 and includes eyebrows. Haircut and beard is $50."
+  ],
+  [
+   "What's in the VIP service?",
+   "Cut, two hot towels, steamer, face scrub, nose peel and a cold towel, for $100."
+  ],
+  [
+   "Where exactly are you?",
+   "Studio 9 inside Sola Salon, 7090 N Oracle Rd, Suite 80."
+  ],
+  [
+   "When are you open?",
+   "Wednesday to Saturday 8am to 8pm, Sunday 8am to 4pm. Closed Monday and Tuesday."
+  ]
+ ],
+ "photos": [
+  "1621605815971-fbc98d665033",
+  "1585747860715-2ba37e788b70",
+  "1647140655214-e4a2d914971f",
+  "1503951914875-452162b0f3f1"
+ ],
+ "pal": {
+  "bg": "#FAF7F2",
+  "ink": "#1C1917",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#78350F",
+  "on": "#FFFFFF",
+  "acc": "#78350F"
+ },
+ "fonts": [
+  "DM+Serif+Display",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "DM Serif Display",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Great experience! Vito does an amazing job, and the studio is clean and welcoming.",
+  "By far the best barber experience in my life.",
+  "Great haircut and excellent service!"
+ ]
+}

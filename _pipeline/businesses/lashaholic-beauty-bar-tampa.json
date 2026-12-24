@@ -1,0 +1,196 @@
+{
+ "tz": "America/New_York",
+ "slug": "lashaholic-beauty-bar-tampa",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Lashaholic Beauty Bar",
+ "h1": "Lash and brow studio on South Ware Boulevard, Tampa",
+ "sub": "Lash extensions, Korean lash lifts, brow lamination and henna brows, with a natural look. Book online.",
+ "cta": [
+  "Book online",
+  "https://book.heygoldie.com/Lashaholicbb"
+ ],
+ "phone": "+18137603837",
+ "phone_disp": "(813) 760-3837",
+ "sms": true,
+ "email": "lashaholicbeautybarfl@gmail.com",
+ "instagram": "lashaholicbb",
+ "address": "410 S Ware Blvd, Suite 213, Tampa, FL 33619",
+ "area": "Tampa",
+ "rating": "5.0",
+ "reviews": "208",
+ "rating_src": "the booking page",
+ "hours": null,
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Lash extensions, full sets",
+   [
+    [
+     "Classic full set",
+     "2 hr",
+     "$95"
+    ],
+    [
+     "Wet effect full set",
+     "2 hr 30 min",
+     "$110"
+    ],
+    [
+     "Hybrid full set",
+     "2 hr 30 min",
+     "$110"
+    ],
+    [
+     "Volume full set",
+     "2 hr 30 min",
+     "$130"
+    ],
+    [
+     "Lashaholic signature full set",
+     "2 hr 30 min",
+     "$140"
+    ]
+   ]
+  ],
+  [
+   "Lash fills",
+   [
+    [
+     "Classic fill",
+     "2 hr",
+     "$65"
+    ],
+    [
+     "Wet effect fill",
+     "2 hr",
+     "$85"
+    ],
+    [
+     "Hybrid fill",
+     "2 hr",
+     "$85"
+    ],
+    [
+     "Volume fill",
+     "2 hr",
+     "$105"
+    ],
+    [
+     "Lashaholic signature fill",
+     "2 hr 30 min",
+     "$115"
+    ]
+   ]
+  ],
+  [
+   "Lash lifts and tint",
+   [
+    [
+     "Korean lash lift with tint",
+     "1 hr 15 min",
+     "$95"
+    ],
+    [
+     "Korean lash lift without tint",
+     "1 hr",
+     "$85"
+    ],
+    [
+     "Top or bottom lash tint",
+     "10 min",
+     "$10"
+    ]
+   ]
+  ],
+  [
+   "Brows and wax",
+   [
+    [
+     "Brow lamination with henna, mapping and shaping",
+     "1 hr 30 min",
+     "$95"
+    ],
+    [
+     "Henna brows",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "Clean girl brows: mapping, shaping, wax",
+     "25 min",
+     "$35"
+    ],
+    [
+     "Lip wax",
+     "5 min",
+     "$10"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Pick a service",
+   "Full set, fill, lash lift or brows."
+  ],
+  [
+   "Pay the deposit",
+   "A $25 deposit holds your time and goes toward the service."
+  ],
+  [
+   "Come in",
+   "Suite 213, 410 S Ware Blvd in Tampa."
+  ]
+ ],
+ "good": [
+  "Reschedule or cancel at least 48 hours ahead or the deposit is kept.",
+  "Fills need at least 40% of your extensions left, otherwise book a full set."
+ ],
+ "faq": [
+  [
+   "How much is a full set?",
+   "Classic is $95, hybrid and wet effect $110, volume $130 and the signature set $140."
+  ],
+  [
+   "Do I need a deposit?",
+   "Yes, $25. It goes toward your service and is non-refundable."
+  ],
+  [
+   "What if I'm late?",
+   "Your service may be shortened, and it may be cancelled if you're more than 15 minutes late."
+  ],
+  [
+   "Do you teach lash classes?",
+   "Yes. Private lash and brow courses are on the booking page."
+  ]
+ ],
+ "photos": [
+  "1589710751893-f9a6770ad71b",
+  "1772236617396-2f8460293c07",
+  "1770999086860-143f54adf01b",
+  "1639629509821-c54cdd984227"
+ ],
+ "pal": {
+  "bg": "#FAFAFA",
+  "ink": "#18181B",
+  "soft": "#52525B",
+  "line": "#E4E4E7",
+  "brand": "#18181B",
+  "on": "#FFFFFF",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Archivo:wght@500;600;700",
+  "Space+Grotesk:wght@400;500;600"
+ ],
+ "hfont": "Archivo",
+ "bfont": "Space Grotesk",
+ "radius": "0",
+ "quotes": [
+  "She always does an amazing job on my brows.",
+  "I booked a lash lift and love my results.",
+  "She makes you feel welcome and comfortable from the moment you walk in."
+ ]
+}

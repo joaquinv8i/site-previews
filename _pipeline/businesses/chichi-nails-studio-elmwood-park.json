@@ -1,0 +1,256 @@
+{
+ "tz": "America/Chicago",
+ "slug": "chichi-nails-studio-elmwood-park",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "ChiChi Nails Studio",
+ "h1": "Nail studio on Westwood Drive, Elmwood Park",
+ "sub": "Hard gel, no-chip manicures, pedicures and waxing. By appointment. Book online.",
+ "cta": [
+  "Book online",
+  "https://chichinailschicago.setmore.com/"
+ ],
+ "phone": "+17735801261",
+ "phone_disp": "(773) 580-1261",
+ "sms": true,
+ "email": "chichinailschicago@gmail.com",
+ "instagram": "chichinailsstudio",
+ "address": "7711 Westwood Dr, Elmwood Park, IL 60707",
+ "area": "Elmwood Park",
+ "rating": "4.8",
+ "reviews": "129",
+ "hours": [
+  [
+   "07:00",
+   "17:00"
+  ],
+  [
+   "07:00",
+   "17:00"
+  ],
+  [
+   "07:00",
+   "17:00"
+  ],
+  [
+   "07:00",
+   "17:00"
+  ],
+  [
+   "07:00",
+   "17:00"
+  ],
+  [
+   "07:00",
+   "12:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "A selection of prices from the booking page.",
+ "menu": [
+  [
+   "Nails",
+   [
+    [
+     "Hard gel strengthener, short natural nails",
+     null,
+     "$90"
+    ],
+    [
+     "Dip powder, short natural nails",
+     null,
+     "$70"
+    ],
+    [
+     "Dip powder, short extension nails",
+     null,
+     "$85"
+    ],
+    [
+     "No-chip manicure",
+     null,
+     "$52"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Classic pedicure",
+     null,
+     "$42"
+    ],
+    [
+     "Deluxe pedicure",
+     null,
+     "$60"
+    ],
+    [
+     "Signature pedicure",
+     null,
+     "$80"
+    ],
+    [
+     "Classic pedicure with no-chip",
+     null,
+     "$62"
+    ]
+   ]
+  ],
+  [
+   "Combos",
+   [
+    [
+     "No-chip manicure and classic pedicure",
+     null,
+     "$94"
+    ],
+    [
+     "No-chip manicure and deluxe pedicure",
+     null,
+     "$112"
+    ],
+    [
+     "Hard gel nails and classic pedicure",
+     null,
+     "$132"
+    ],
+    [
+     "Dip powder nails and classic pedicure",
+     null,
+     "$112"
+    ]
+   ]
+  ],
+  [
+   "Waxing and lashes",
+   [
+    [
+     "Eyebrow wax",
+     null,
+     "$20"
+    ],
+    [
+     "Lip wax",
+     null,
+     "$10"
+    ],
+    [
+     "Full face wax",
+     null,
+     "$60"
+    ],
+    [
+     "Eyelash extensions, natural",
+     null,
+     "$55"
+    ],
+    [
+     "Eyelash extensions, full",
+     null,
+     "$60"
+    ],
+    [
+     "Eyelash extensions, super full",
+     null,
+     "$65"
+    ],
+    [
+     "Eyelash tinting",
+     null,
+     "$35"
+    ]
+   ]
+  ],
+  [
+   "Add-ons",
+   [
+    [
+     "French polish",
+     null,
+     "$20"
+    ],
+    [
+     "Nail design",
+     null,
+     "from $15"
+    ],
+    [
+     "Paraffin dip, hands or feet",
+     null,
+     "$15"
+    ],
+    [
+     "Hard gel, dip or acrylic removal",
+     null,
+     "$20"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Pick a service",
+   "Hard gel, no-chip, pedicures or waxing."
+  ],
+  [
+   "Book a time",
+   "Open Monday to Friday 7am to 5pm and Saturday 7am to noon."
+  ],
+  [
+   "Confirm by text",
+   "New clients confirm their appointment by text."
+  ]
+ ],
+ "good": [
+  "Appointments only.",
+  "Cancellations within 24 hours are charged in full."
+ ],
+ "faq": [
+  [
+   "Do you take walk-ins?",
+   "No. ChiChi Nails Studio is appointment only. Book online."
+  ],
+  [
+   "What do you specialize in?",
+   "Hard gel, no-chip manicures and waxing."
+  ],
+  [
+   "How much is a pedicure?",
+   "Classic is $42, deluxe $60 and signature $80."
+  ],
+  [
+   "When are you open?",
+   "Monday to Friday 7am to 5pm, Saturday 7am to noon. Closed Sunday."
+  ]
+ ],
+ "photos": [
+  "1604654894610-df63bc536371",
+  "1632345031435-8727f6897d53",
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#6B4A5E",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Playfair+Display:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Love ChiChi nails! Been going here for a few months now and my nails always look amazing!",
+  "Another amazing nail experience! Focus is on the health of your nails.",
+  "She is very friendly and has helped my nails grow and become healthy in just a few months."
+ ]
+}

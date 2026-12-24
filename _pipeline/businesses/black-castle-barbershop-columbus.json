@@ -1,0 +1,155 @@
+{
+ "tz": "America/New_York",
+ "slug": "black-castle-barbershop-columbus",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Black Castle Barbershop",
+ "h1": "Barbershop on Bethel Road, Columbus",
+ "sub": "Men's haircuts, beard work and hot towel shaves. Book online.",
+ "cta": [
+  "Book online",
+  "https://noorpxdi.setmore.com/"
+ ],
+ "phone": "+16146159935",
+ "phone_disp": "(614) 615-9935",
+ "sms": false,
+ "email": "nalazzawi18@gmail.com",
+ "instagram": null,
+ "address": "1057 Bethel Rd, Columbus, OH 43220",
+ "area": "Columbus",
+ "rating": "4.9",
+ "reviews": "278",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "11:00",
+   "17:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Cuts and beard",
+   [
+    [
+     "Men's haircut",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Beard",
+     "20 min",
+     "$30"
+    ],
+    [
+     "Men's haircut and beard",
+     "50 min",
+     "$60"
+    ]
+   ]
+  ],
+  [
+   "Shaves and packages",
+   [
+    [
+     "Classic hot towel shave",
+     "20 min",
+     "$40"
+    ],
+    [
+     "King Status package",
+     "1 hr 30 min",
+     "$100"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Pick a service",
+   "Haircut, beard, shave or the King Status package."
+  ],
+  [
+   "Choose a time",
+   "Open Monday to Saturday 10am to 7pm, Sunday 11am to 5pm."
+  ],
+  [
+   "Come in",
+   "We're on Bethel Road in Columbus."
+  ]
+ ],
+ "good": [
+  "Everyone's welcome.",
+  "No-shows and last-minute cancellations are charged full price."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "A men's haircut is $40. Haircut and beard is $60."
+  ],
+  [
+   "Do you do hot towel shaves?",
+   "Yes. A classic hot towel shave is $40."
+  ],
+  [
+   "When are you open?",
+   "Monday to Saturday 10am to 7pm, Sunday 11am to 5pm."
+  ],
+  [
+   "What if I need to cancel?",
+   "Please cancel early. No-shows and last-minute cancellations are charged full price."
+  ]
+ ],
+ "photos": [
+  "1585747860715-2ba37e788b70",
+  "1621605815971-fbc98d665033",
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#18181B",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#18181B",
+  "on": "#FFFFFF",
+  "acc": "#C2410C"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Habib always provides amazing service, great vibes, and good conversation.",
+  "Nice place and habib is phenomenal the best haircut I've ever had",
+  "Great haircut"
+ ]
+}
