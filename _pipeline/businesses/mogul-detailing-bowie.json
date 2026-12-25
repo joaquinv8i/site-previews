@@ -1,0 +1,181 @@
+{
+ "tz": "America/New_York",
+ "slug": "mogul-detailing-bowie",
+ "kind": "service",
+ "book_h": null,
+ "name": "Mogul Detailing",
+ "h1": "Mobile car detailing in Maryland, DC and Virginia",
+ "sub": "Interior and exterior detailing, upholstery shampoo and headlight restoration, done where your car is parked. Book online.",
+ "cta": [
+  "Book online",
+  "https://moguldetailing.setmore.com/"
+ ],
+ "phone": "+12029249562",
+ "phone_disp": "(202) 924-9562",
+ "sms": true,
+ "email": "moguldetails@gmail.com",
+ "instagram": "mogul.detailing",
+ "address": "Mobile service across Maryland, DC and Virginia",
+ "area": "Maryland, DC and Virginia",
+ "rating": "5.0",
+ "reviews": "88",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "06:00",
+   "20:00"
+  ],
+  [
+   "06:00",
+   "20:00"
+  ],
+  [
+   "06:00",
+   "20:00"
+  ],
+  [
+   "06:00",
+   "20:00"
+  ],
+  [
+   "06:00",
+   "20:00"
+  ],
+  [
+   "06:00",
+   "22:00"
+  ],
+  [
+   "13:00",
+   "22:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page. SUVs and trucks cost more, and prices can change with the car's condition.",
+ "menu": [
+  [
+   "Interior and exterior",
+   [
+    [
+     "Bronze: exterior wash, wax, wheels and tires, light interior vacuum",
+     "1 hr 30 min",
+     "$160"
+    ],
+    [
+     "Silver: fuller interior clean with carpets and mats",
+     "3 hr 40 min",
+     "$275"
+    ],
+    [
+     "Signature Gold: wax, steam cleaning and upholstery shampoo",
+     "5 hr",
+     "$375"
+    ]
+   ]
+  ],
+  [
+   "Interior only",
+   [
+    [
+     "Silver: vacuum, UV protectant, windows, leather protectant, door jambs, trunk",
+     "2 hr 40 min",
+     "$190"
+    ],
+    [
+     "Gold: adds steam cleaning, sanitizing, mat and upholstery shampoo, stain removal",
+     "3 hr 20 min",
+     "$275"
+    ]
+   ]
+  ],
+  [
+   "Exterior and extras",
+   [
+    [
+     "Premium exterior: wash, decontamination, clay bar, ceramic wax and sealant",
+     "1 hr 30 min",
+     "$125"
+    ],
+    [
+     "Headlight restoration with 2-3 year UV clear coat",
+     "1 hr 15 min",
+     "$120"
+    ],
+    [
+     "Headlight restoration with lifetime UV clear coat",
+     "2 hr",
+     "$200"
+    ],
+    [
+     "Gold monthly maintenance plan (+$20 SUV or truck)",
+     "1 hr 40 min",
+     "$180"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a package and a time."
+  ],
+  [
+   "Empty the car",
+   "Take out personal belongings before an interior detail."
+  ],
+  [
+   "We come to you",
+   "Your car is detailed where it's parked."
+  ]
+ ],
+ "good": [
+  "Founded by Jeremiah and Julian.",
+  "Open seven days, from 6am on weekdays.",
+  "Monthly maintenance plan for regular cleans."
+ ],
+ "faq": [
+  [
+   "Do you come to me?",
+   "Yes. It's a mobile service across Maryland, DC and Virginia."
+  ],
+  [
+   "How much is a full detail?",
+   "Interior and exterior packages are $160, $275 or $375 for a car. SUVs and trucks cost more."
+  ],
+  [
+   "Do you restore headlights?",
+   "Yes, from $120 for both headlights."
+  ],
+  [
+   "What should I do before you arrive?",
+   "Empty all personal belongings before an interior detail."
+  ]
+ ],
+ "photos": [
+  "1780558852670-3f49298ecc1f",
+  "1761312834150-4beefff097a7",
+  "1633014041037-f5446fb4ce99",
+  "1708805282683-50a060eba80f"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#0C0A09",
+  "soft": "#475569",
+  "line": "#D6D3D1",
+  "brand": "#1C1917",
+  "on": "#FFFFFF",
+  "acc": "#92400E"
+ },
+ "fonts": [
+  "Cormorant:wght@500;600;700",
+  "Montserrat:wght@400;500;600"
+ ],
+ "hfont": "Cormorant",
+ "bfont": "Montserrat",
+ "radius": "8px",
+ "quotes": [
+  "Great work for a great price.",
+  "Awesome service and great communication!",
+  "They were on time, efficient and left my car looking spick and span."
+ ]
+}

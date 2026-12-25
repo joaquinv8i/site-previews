@@ -1,0 +1,239 @@
+{
+ "tz": "America/New_York",
+ "slug": "shear-bliss-salon-waterloo",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "L and G's Shear Bliss Salon",
+ "h1": "Hair salon on West Main Street, Waterloo",
+ "sub": "Cuts for the whole family, color, balayage, extensions, updos and waxing. Book online or call.",
+ "cta": [
+  "Book online",
+  "https://shearblisssalon.setmore.com/"
+ ],
+ "phone": "+13157195197",
+ "phone_disp": "(315) 719-5197",
+ "sms": false,
+ "email": "fillinghamlisa49@gmail.com",
+ "instagram": null,
+ "address": "21 W Main St, Waterloo, NY 13165",
+ "area": "Waterloo",
+ "rating": "4.9",
+ "reviews": "120",
+ "rating_src": "the booking page",
+ "hours": [
+  null,
+  [
+   "10:00",
+   "17:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "17:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "15:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the booking page. Longer or thicker hair can cost more.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Women's haircut",
+     "1 hr",
+     "from $35"
+    ],
+    [
+     "Women's haircut and full style",
+     "1 hr 15 min",
+     "from $55"
+    ],
+    [
+     "Men's clipper cut (fade) and beard trim",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Men's basic clipper cut",
+     "45 min",
+     "$35"
+    ],
+    [
+     "Children's cut, 8 and under",
+     "1 hr",
+     "$25"
+    ],
+    [
+     "Veteran haircut",
+     "30 min",
+     "$10"
+    ],
+    [
+     "Bang trim",
+     "15 min",
+     "$10"
+    ]
+   ]
+  ],
+  [
+   "Color",
+   [
+    [
+     "Root touch up only",
+     "1 hr 30 min",
+     "$75"
+    ],
+    [
+     "Partial highlight",
+     "3 hr",
+     "$95"
+    ],
+    [
+     "Full highlight",
+     "2 hr 30 min",
+     "$175"
+    ],
+    [
+     "Balayage",
+     "3 hr",
+     "$185"
+    ],
+    [
+     "Balayage, cut and style",
+     "4 hr",
+     "$240"
+    ],
+    [
+     "Gloss",
+     "1 hr",
+     "$55"
+    ]
+   ]
+  ],
+  [
+   "Style and treatments",
+   [
+    [
+     "Wash and blow dry, short hair",
+     "1 hr",
+     "from $20"
+    ],
+    [
+     "Basic updo",
+     "1 hr",
+     "from $75"
+    ],
+    [
+     "Basic conditioning treatment",
+     "1 hr 30 min",
+     "$45"
+    ],
+    [
+     "Bridal makeup",
+     "1 hr",
+     "from $85"
+    ]
+   ]
+  ],
+  [
+   "Extensions and waxing",
+   [
+    [
+     "Extensions consultation",
+     "20 min",
+     "Free"
+    ],
+    [
+     "Micro bead extensions",
+     "3 hr",
+     "$300"
+    ],
+    [
+     "Eyebrow wax",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Full face wax",
+     "30 min",
+     "$35"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a service and a time, or call."
+  ],
+  [
+   "Need to change it",
+   "Give 24 hours' notice. Later cancellations are charged 50%."
+  ],
+  [
+   "Come in",
+   "Tuesday to Saturday on West Main Street."
+  ]
+ ],
+ "good": [
+  "Owned by Lisa and Gloria.",
+  "Veteran haircuts $10.",
+  "Free extensions consultation."
+ ],
+ "faq": [
+  [
+   "How much is a women's haircut?",
+   "From $35. With a full style, from $55."
+  ],
+  [
+   "Do you do balayage?",
+   "Yes, $185, or $240 with a cut and style."
+  ],
+  [
+   "Do you do hair extensions?",
+   "Yes. Start with a free 20-minute consultation."
+  ],
+  [
+   "What's your cancellation policy?",
+   "Please give 24 hours' notice. Later cancellations are charged 50% of the service."
+  ]
+ ],
+ "photos": [
+  "1762745103094-6760fab8eb50",
+  "1626383126210-15c15e62d9ba",
+  "1775126251005-09f10848a43c",
+  "1521490878864-a50e9fcb5718"
+ ],
+ "pal": {
+  "bg": "#FAF7F2",
+  "ink": "#1C1917",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#7C2D12",
+  "on": "#FFFFFF",
+  "acc": "#9A3412"
+ },
+ "fonts": [
+  "Outfit:wght@500;600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Great experience!! They went out of their way to make my birthday girl feel pampered and pretty.",
+  "Great communication and cut my hair to the exact picture amazing vibes"
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "tz": "America/Chicago",
+ "slug": "cutting-edge-barbershop-coon-rapids",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Cutting Edge Barbershop",
+ "h1": "Barbershop on 85th Avenue, Coon Rapids",
+ "sub": "Fades, line ups, specialty cuts and straight razor shaves. Book online or call.",
+ "cta": [
+  "Book online",
+  "https://cuttingedgebarbershop93.setmore.com/"
+ ],
+ "phone": "+17637842218",
+ "phone_disp": "(763) 784-2218",
+ "sms": false,
+ "email": "mrsich2303@gmail.com",
+ "instagram": null,
+ "address": "93 85th Ave NW, Coon Rapids, MN 55433",
+ "area": "Coon Rapids",
+ "rating": "4.9",
+ "reviews": "585",
+ "rating_src": "the booking page",
+ "hours": [
+  null,
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "11:00",
+   "17:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the booking page. Ask for the current price of a men's haircut.",
+ "menu": [
+  [
+   "Cuts",
+   [
+    [
+     "Kids cut, 10 and under",
+     null,
+     "$30"
+    ],
+    [
+     "Specialty cut: mohawk, South of France, afro",
+     null,
+     "$45"
+    ]
+   ]
+  ],
+  [
+   "Line ups and shaves",
+   [
+    [
+     "Full line up",
+     null,
+     "$30"
+    ],
+    [
+     "Line up",
+     null,
+     "$25"
+    ],
+    [
+     "Straight razor shave and hot towel",
+     null,
+     "$40"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a service and a time."
+  ],
+  [
+   "Or call",
+   "Call (763) 784-2218."
+  ],
+  [
+   "Come in",
+   "Tuesday to Sunday. Closed Mondays."
+  ]
+ ],
+ "good": [
+  "Open Sundays 11am to 5pm.",
+  "Specialty cuts like mohawks and afros."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Tuesday to Friday 10am to 7pm, Saturday 9am to 6pm, Sunday 11am to 5pm. Closed Mondays."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes, kids 10 and under are $30."
+  ],
+  [
+   "Do you do straight razor shaves?",
+   "Yes, with a hot towel, $40."
+  ],
+  [
+   "How do I book?",
+   "Online, or call (763) 784-2218."
+  ]
+ ],
+ "photos": [
+  "1585747860715-2ba37e788b70",
+  "1503951914875-452162b0f3f1",
+  "1621605815971-fbc98d665033",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#1E293B",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#7F1D1D",
+  "on": "#FFFFFF",
+  "acc": "#1E3A8A"
+ },
+ "fonts": [
+  "Outfit:wght@500;600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Kadir never disappoints. He does a great fade and really knows how to trim up and shape a beard.",
+  "Great service every time!"
+ ]
+}

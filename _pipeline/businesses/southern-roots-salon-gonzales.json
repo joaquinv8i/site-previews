@@ -1,0 +1,167 @@
+{
+ "tz": "America/Chicago",
+ "slug": "southern-roots-salon-gonzales",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Southern Roots Salon",
+ "h1": "Hair salon on St Christopher Street, Gonzales",
+ "sub": "Custom color, root touch ups, cuts and blowouts. Book online.",
+ "cta": [
+  "Book online",
+  "https://southernroots84.setmore.com/"
+ ],
+ "phone": "",
+ "phone_disp": "",
+ "sms": false,
+ "email": "southernroots8487@gmail.com",
+ "instagram": null,
+ "address": "316 St Christopher St, Suite 401, Gonzales, LA 70737",
+ "area": "Gonzales",
+ "rating": "5.0",
+ "reviews": "69",
+ "hours": [
+  [
+   "09:00",
+   "14:00"
+  ],
+  [
+   "09:00",
+   "14:00"
+  ],
+  [
+   "09:00",
+   "14:00"
+  ],
+  [
+   "09:00",
+   "14:00"
+  ],
+  [
+   "09:00",
+   "12:00"
+  ],
+  null,
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Color",
+   [
+    [
+     "Full custom color",
+     "2 hr 30 min",
+     "from $200"
+    ],
+    [
+     "All over color, no contrasting colors",
+     "1 hr 30 min",
+     "$150"
+    ],
+    [
+     "Root touch up with foil",
+     "2 hr",
+     "from $150"
+    ],
+    [
+     "Root touch up, no foil",
+     "1 hr 30 min",
+     "$100"
+    ]
+   ]
+  ],
+  [
+   "Cuts and style",
+   [
+    [
+     "Ladies cut, wash and style",
+     "30 min",
+     "$55"
+    ],
+    [
+     "Ladies dry cut",
+     "45 min",
+     "$40"
+    ],
+    [
+     "Men's cut",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Child haircut, 12 and under",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Shampoo and blowout",
+     "30 min",
+     "$40"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a service and a time."
+  ],
+  [
+   "Plan around the hours",
+   "Monday to Thursday 9am to 2pm, Friday 9am to noon."
+  ],
+  [
+   "Come in",
+   "Suite 401, St Christopher Street."
+  ]
+ ],
+ "good": [
+  "Morning and early afternoon appointments.",
+  "Kids' cuts for 12 and under, $30."
+ ],
+ "faq": [
+  [
+   "How much is a haircut?",
+   "Ladies cut, wash and style is $55, a dry cut $40, men's cut $30."
+  ],
+  [
+   "Do you do color?",
+   "Yes: all over color $150, root touch ups from $100, full custom color from $200."
+  ],
+  [
+   "When are you open?",
+   "Monday to Thursday 9am to 2pm, Friday 9am to noon. Closed weekends."
+  ],
+  [
+   "How do I book?",
+   "Online, on the booking page."
+  ]
+ ],
+ "photos": [
+  "1626383126210-15c15e62d9ba",
+  "1762745103094-6760fab8eb50",
+  "1775126251005-09f10848a43c",
+  "1521490878864-a50e9fcb5718"
+ ],
+ "pal": {
+  "bg": "#FAF7F2",
+  "ink": "#1C1917",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#14532D",
+  "on": "#FFFFFF",
+  "acc": "#166534"
+ },
+ "fonts": [
+  "Outfit:wght@500;600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "The salon is always clean, airy & well decorated to promote an uplifting mood",
+  "Mallory has done my hair many times and I have always been so happy with the result!"
+ ]
+}

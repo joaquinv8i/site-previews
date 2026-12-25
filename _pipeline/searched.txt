@@ -542,3 +542,13 @@ site:setmore barbershop gmail from google|New York Brooklyn Bronx Queens
 site:setmore barber nails lash gmail from google|Jacksonville Orlando Miami
 site:setmore gmail from google|Kansas City St. Louis Omaha Tulsa
 site:setmore barber nails gmail from google|Los Angeles San Diego Sacramento San Jose
+site:setmore barbershop gmail from google|Louisiana Arkansas
+site:setmore nail salon gmail from google|Ohio Kentucky Indiana
+site:setmore mobile detailing gmail from google|Ohio Pennsylvania New York
+site:setmore hair salon gmail from google|New Jersey Maryland
+site:setmore gmail from google barbershop|Oklahoma Kansas Nebraska
+site:setmore gmail from google nail salon|Louisiana Mississippi Arkansas
+site:setmore gmail from google lash brow studio|Ohio Michigan Pennsylvania
+site:setmore gmail from google dog grooming|Virginia Carolina Tennessee
+site:setmore gmail from google barber|Wisconsin Iowa Illinois
+site:setmore gmail from google hair salon|Texas Oklahoma Arkansas

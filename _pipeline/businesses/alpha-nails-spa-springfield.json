@@ -1,0 +1,242 @@
+{
+ "tz": "America/Chicago",
+ "slug": "alpha-nails-spa-springfield",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Alpha Nails & Spa",
+ "h1": "Nail salon on East Sunshine Street, Springfield",
+ "sub": "Dip powder, acrylic, Gel-X, gel manicures and spa pedicures. Book online or call.",
+ "cta": [
+  "Book online",
+  "https://alphasunshine.setmore.com/"
+ ],
+ "phone": "+14178901270",
+ "phone_disp": "(417) 890-1270",
+ "sms": false,
+ "email": "alphabeautyllc1@gmail.com",
+ "instagram": null,
+ "address": "3639 E Sunshine St, Springfield, MO 65809",
+ "area": "Springfield",
+ "rating": "4.9",
+ "reviews": "819",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  null
+ ],
+ "menu_h": "Services",
+ "menu_intro": "Services from the booking page. Call for prices.",
+ "menu": [
+  [
+   "Pedicures",
+   [
+    [
+     "Classic pedicure",
+     null,
+     null
+    ],
+    [
+     "Premium pedicure",
+     null,
+     null
+    ],
+    [
+     "Organic pedicure",
+     null,
+     null
+    ],
+    [
+     "Deluxe pedicure",
+     null,
+     null
+    ],
+    [
+     "Volcano pedicure",
+     null,
+     null
+    ],
+    [
+     "Alpha Signature pedicure",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Manicures",
+   [
+    [
+     "Regular polish manicure",
+     null,
+     null
+    ],
+    [
+     "Gel manicure",
+     null,
+     null
+    ],
+    [
+     "Gel manicure with design",
+     null,
+     null
+    ],
+    [
+     "Gel builder with design",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Dip powder",
+   [
+    [
+     "Dip, no design",
+     null,
+     null
+    ],
+    [
+     "Dip with design",
+     null,
+     null
+    ],
+    [
+     "Dip ombre",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Acrylic and Gel-X",
+   [
+    [
+     "Acrylic new set",
+     null,
+     null
+    ],
+    [
+     "Acrylic fill",
+     null,
+     null
+    ],
+    [
+     "Gel-X new set",
+     null,
+     null
+    ],
+    [
+     "Gel-X fill",
+     null,
+     null
+    ],
+    [
+     "Gel builder",
+     null,
+     null
+    ]
+   ]
+  ],
+  [
+   "Other",
+   [
+    [
+     "Color change",
+     null,
+     null
+    ],
+    [
+     "Take off",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a service and a time."
+  ],
+  [
+   "Add a note",
+   "Put any special requests in the booking notes."
+  ],
+  [
+   "Come in",
+   "Monday to Saturday. Closed Sundays."
+  ]
+ ],
+ "good": [
+  "Six pedicure options, from classic to the Alpha Signature.",
+  "Special requests welcome in the booking notes."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Monday to Friday 9am to 6pm, Saturday 9am to 5pm. Closed Sundays."
+  ],
+  [
+   "Do you do dip powder?",
+   "Yes, plain, with a design, or ombre."
+  ],
+  [
+   "Do you do Gel-X?",
+   "Yes, new sets and fills."
+  ],
+  [
+   "How do I book?",
+   "Online, or call (417) 890-1270."
+  ]
+ ],
+ "photos": [
+  "1604654894610-df63bc536371",
+  "1632345031435-8727f6897d53",
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Playfair+Display:wght@600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Everyone here is amazing at what they do and so kind!!",
+  "Clean, prompt, friendly.",
+  "Very clean stations, organized, and friendly"
+ ]
+}
