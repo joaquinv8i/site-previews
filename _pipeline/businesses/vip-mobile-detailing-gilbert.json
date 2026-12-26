@@ -1,0 +1,188 @@
+{
+ "tz": "America/Phoenix",
+ "slug": "vip-mobile-detailing-gilbert",
+ "kind": "service",
+ "book_h": null,
+ "name": "VIP Mobile Detailing AZ",
+ "h1": "Mobile car detailing in Gilbert, Mesa and Chandler",
+ "sub": "Interior detailing, paint polish, headlight and trim restoration, done at your home or work. Book online.",
+ "cta": [
+  "Book online",
+  "https://vipmobiledetailingaz.setmore.com/"
+ ],
+ "phone": "+19512106474",
+ "phone_disp": "(951) 210-6474",
+ "sms": false,
+ "email": "byrdneil512@gmail.com",
+ "instagram": "vip_mobile_detailing_az",
+ "address": "875 N McQueen Rd, Gilbert, AZ 85233",
+ "area": "Gilbert, Mesa and Chandler",
+ "rating": "5.0",
+ "reviews": "36",
+ "hours": [
+  [
+   "06:00",
+   "12:00"
+  ],
+  [
+   "06:00",
+   "12:00"
+  ],
+  [
+   "06:00",
+   "11:00"
+  ],
+  [
+   "06:00",
+   "12:00"
+  ],
+  [
+   "06:00",
+   "12:00"
+  ],
+  null,
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Packages",
+   [
+    [
+     "VIP Budget: exterior foam bath, wheels, windows, spray wax, interior vacuum",
+     "1 hr",
+     "$145"
+    ],
+    [
+     "Customers Choice: blow-out, wipe-down, vacuum, foam bath, clay bar, polish",
+     "1 hr 30 min",
+     "$250"
+    ],
+    [
+     "VIP Premium: full interior and exterior",
+     "3 hr",
+     "$350"
+    ]
+   ]
+  ],
+  [
+   "Interior and exterior",
+   [
+    [
+     "Interior detail",
+     "2 hr",
+     "from $150"
+    ],
+    [
+     "Exterior wash",
+     "30 min",
+     "$65"
+    ],
+    [
+     "Exterior Premium: hand wash, clay, polish, ceramic sealant",
+     "2 hr",
+     "$200"
+    ],
+    [
+     "One step paint enhancement: decontamination, clay bar, polish",
+     "2 hr",
+     "$250"
+    ]
+   ]
+  ],
+  [
+   "Extras",
+   [
+    [
+     "Headlight restoration",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "Trim restoration",
+     "1 hr",
+     "$100"
+    ],
+    [
+     "Child car seat cleaning",
+     "20 min",
+     "$25"
+    ],
+    [
+     "Pet hair removal (add-on)",
+     "45 min",
+     "$60"
+    ],
+    [
+     "Engine bay detail (add-on)",
+     "20 min",
+     "$45"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a package and a morning slot."
+  ],
+  [
+   "We come to you",
+   "At home or at work in Gilbert, Mesa or Chandler."
+  ],
+  [
+   "Drive off clean",
+   "Your car is done while you get on with your day."
+  ]
+ ],
+ "good": [
+  "Early starts from 6am, Monday to Friday.",
+  "Car seats steam cleaned without chemicals."
+ ],
+ "faq": [
+  [
+   "Where do you work?",
+   "Gilbert, Mesa and Chandler. We come to your home or work."
+  ],
+  [
+   "When can you come?",
+   "Weekday mornings from 6am. Closed weekends."
+  ],
+  [
+   "How much is a full detail?",
+   "The VIP Premium package is $350. The VIP Budget package is $145."
+  ],
+  [
+   "Do you clean car seats?",
+   "Yes, for $25, steam cleaned with no chemicals."
+  ]
+ ],
+ "photos": [
+  "1761312834150-4beefff097a7",
+  "1780558852670-3f49298ecc1f",
+  "1708805282683-50a060eba80f",
+  "1633014041037-f5446fb4ce99"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#0C0A09",
+  "soft": "#475569",
+  "line": "#D6D3D1",
+  "brand": "#1C1917",
+  "on": "#FFFFFF",
+  "acc": "#92400E"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "8px",
+ "quotes": [
+  "VIP Mobile detailing did a great job on my daughter's first car.",
+  "Very professional and cares about his business",
+  "Safe, secure service for single women and seniors!"
+ ]
+}

@@ -96,7 +96,7 @@ tr.today td{font-weight:600;opacity:1}
 .addr{font-size:20px;margin-bottom:24px}
 .acts{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
 .contact{list-style:none;opacity:.9}
-.contact li{padding:6px 0}
+.contact li{padding:6px 0;overflow-wrap:anywhere}
 .map{width:100%%;aspect-ratio:16/10;border:0;border-radius:var(--r);background:rgba(255,255,255,.1);margin-top:32px;display:block}
 footer{padding:40px 0 48px;color:var(--soft);font-size:14px}
 footer p+p{margin-top:6px}

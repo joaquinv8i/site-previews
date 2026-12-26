@@ -1,0 +1,314 @@
+{
+ "tz": "America/Chicago",
+ "slug": "joy-massage-fort-walton-beach",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Joy Massage",
+ "h1": "Massage on Miracle Strip Parkway, Fort Walton Beach",
+ "sub": "Swedish, deep tissue, couples and pregnancy massage, open every day. Book online or call.",
+ "cta": [
+  "Book online",
+  "https://joymassage32548.setmore.com/"
+ ],
+ "phone": "+18509993888",
+ "phone_disp": "(850) 999-3888",
+ "sms": false,
+ "email": "joymassage32548@gmail.com",
+ "instagram": null,
+ "address": "255 Miracle Strip Pkwy SE, Unit 11, Fort Walton Beach, FL 32548",
+ "area": "Fort Walton Beach",
+ "rating": "4.8",
+ "reviews": "240",
+ "hours": [
+  [
+   "09:30",
+   "21:30"
+  ],
+  [
+   "09:30",
+   "21:30"
+  ],
+  [
+   "09:30",
+   "21:30"
+  ],
+  [
+   "09:30",
+   "21:30"
+  ],
+  [
+   "09:30",
+   "21:30"
+  ],
+  [
+   "09:30",
+   "21:30"
+  ],
+  [
+   "09:30",
+   "21:30"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Cash prices from the booking page. A small processing fee may apply to card payments.",
+ "menu": [
+  [
+   "Relaxation",
+   [
+    [
+     "Swedish massage",
+     "30 min",
+     "$60"
+    ],
+    [
+     "Swedish massage",
+     "1 hr",
+     "$80"
+    ],
+    [
+     "Swedish massage",
+     "1 hr 30 min",
+     "$120"
+    ],
+    [
+     "Swedish massage",
+     "2 hr",
+     "$180"
+    ],
+    [
+     "Pregnancy massage",
+     "1 hr",
+     "$90"
+    ],
+    [
+     "Pregnancy massage",
+     "1 hr 30 min",
+     "$130"
+    ],
+    [
+     "Foot massage",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Foot massage",
+     "45 min",
+     "$70"
+    ],
+    [
+     "Foot massage",
+     "1 hr",
+     "$80"
+    ]
+   ]
+  ],
+  [
+   "Therapeutic",
+   [
+    [
+     "Deep tissue massage",
+     "30 min",
+     "$70"
+    ],
+    [
+     "Deep tissue massage",
+     "1 hr",
+     "$90"
+    ],
+    [
+     "Deep tissue massage",
+     "1 hr 30 min",
+     "$130"
+    ],
+    [
+     "Deep tissue massage",
+     "2 hr",
+     "$180"
+    ],
+    [
+     "Walk back massage, strong pressure",
+     "1 hr",
+     "$100"
+    ],
+    [
+     "Walk back massage, strong pressure",
+     "1 hr 30 min",
+     "$150"
+    ]
+   ]
+  ],
+  [
+   "Couples",
+   [
+    [
+     "Couples Swedish massage",
+     "1 hr",
+     "$160"
+    ],
+    [
+     "Couples Swedish massage",
+     "1 hr 30 min",
+     "$240"
+    ],
+    [
+     "Couples deep tissue massage",
+     "1 hr",
+     "$180"
+    ],
+    [
+     "Couples deep tissue massage",
+     "1 hr 30 min",
+     "$260"
+    ],
+    [
+     "Couples deep tissue massage",
+     "2 hr",
+     "$360"
+    ],
+    [
+     "Island Escape for Two",
+     "1 hr",
+     "$210"
+    ],
+    [
+     "Island Escape for Two",
+     "1 hr 30 min",
+     "$320"
+    ],
+    [
+     "Island Escape for Two",
+     "2 hr",
+     "$450"
+    ]
+   ]
+  ],
+  [
+   "Packages",
+   [
+    [
+     "Refreshing Foot Retreat",
+     "30 min",
+     "$60"
+    ],
+    [
+     "Ocean Breeze Combo",
+     "1 hr",
+     "$115"
+    ],
+    [
+     "Total Body Indulgence",
+     "1 hr",
+     "$130"
+    ],
+    [
+     "Traveler's Recovery",
+     "1 hr 30 min",
+     "$135"
+    ],
+    [
+     "Sunset Serenity",
+     "1 hr 30 min",
+     "$145"
+    ],
+    [
+     "Ultimate 2-Hour Body Rejuvenation",
+     "2 hr",
+     "$230"
+    ]
+   ]
+  ],
+  [
+   "Add-ons",
+   [
+    [
+     "Hot stone",
+     null,
+     "$10"
+    ],
+    [
+     "Scalp massage",
+     "10 min",
+     "$15"
+    ],
+    [
+     "Essential oil",
+     null,
+     "$20"
+    ],
+    [
+     "Foot scrub",
+     null,
+     "$20"
+    ],
+    [
+     "Cupping",
+     "10 min",
+     "$30"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a massage, a length and a time."
+  ],
+  [
+   "Come in",
+   "Find us on Miracle Strip Parkway, open 9:30am to 9:30pm."
+  ],
+  [
+   "Relax",
+   "Tell your therapist the pressure you like."
+  ]
+ ],
+ "good": [
+  "Open every day, 9:30am to 9:30pm.",
+  "Couples massage with two therapists at once."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Every day, 9:30am to 9:30pm."
+  ],
+  [
+   "Do you do couples massage?",
+   "Yes, Swedish or deep tissue, from 1 hour to 2 hours."
+  ],
+  [
+   "Do you offer pregnancy massage?",
+   "Yes, 1 hour for $90 or 90 minutes for $130."
+  ],
+  [
+   "Can I pay by card?",
+   "Yes. Prices shown are cash prices and a small card fee may apply."
+  ]
+ ],
+ "photos": [
+  "1741522509438-a120c0bb5e88",
+  "1745327883508-b6cd32e5dde5",
+  "1757689314932-bec6e9c39e51",
+  "1515377905703-c4788e51af15"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#0F766E"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "Excellent massage for two!",
+  "Both ladies are incredibly talented and made me feel completely relaxed.",
+  "They did great at catering to our different pressure preferences."
+ ]
+}

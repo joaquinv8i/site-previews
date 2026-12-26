@@ -1,0 +1,101 @@
+{
+ "tz": "America/Chicago",
+ "slug": "corporate-fades-barbershop-clarksville",
+ "kind": "place",
+ "book_h": null,
+ "name": "Corporate Fades Barbershop",
+ "h1": "Barbershop on Fort Campbell Boulevard, Clarksville",
+ "sub": "Haircuts for men and kids on Fort Campbell Boulevard. Call the shop to book.",
+ "cta": [
+  "Call the shop",
+  null
+ ],
+ "phone": "+19312376691",
+ "phone_disp": "(931) 237-6691",
+ "sms": false,
+ "email": "corporatefadesbarbershop@gmail.com",
+ "instagram": null,
+ "address": "2033 Fort Campbell Blvd, Suite B, Clarksville, TN 37042",
+ "area": "Clarksville",
+ "rating": "4.7",
+ "reviews": "196",
+ "rating_src": "Birdeye",
+ "hours": null,
+ "menu_h": "Services",
+ "menu_intro": "Prices coming soon. Call the shop for prices and times.",
+ "menu": [
+  [
+   "Cuts",
+   [
+    [
+     "Haircut",
+     null,
+     null
+    ],
+    [
+     "Kids' haircut",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Call the shop",
+   "Ring (931) 237-6691 to book a time."
+  ],
+  [
+   "Come in",
+   "Find us on Fort Campbell Boulevard, Suite B."
+  ],
+  [
+   "Leave fresh",
+   "Walk out with a clean, sharp cut."
+  ]
+ ],
+ "good": [
+  "Over 190 Google reviews.",
+  "Kids welcome. Reviewers say the barbers are great with children."
+ ],
+ "faq": [
+  [
+   "How do I book?",
+   "Call the shop on (931) 237-6691."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes. Several reviews mention kids' cuts."
+  ],
+  [
+   "Where are you?",
+   "2033 Fort Campbell Blvd, Suite B, Clarksville, TN 37042."
+  ],
+  [
+   "What are your hours?",
+   "Call the shop to check today's hours."
+  ]
+ ],
+ "photos": [
+  "1585747860715-2ba37e788b70",
+  "1503951914875-452162b0f3f1",
+  "1621605815971-fbc98d665033",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#FEF2F2",
+  "ink": "#7F1D1D",
+  "soft": "#475569",
+  "line": "#FECACA",
+  "brand": "#B91C1C",
+  "on": "#FFFFFF",
+  "acc": "#7F1D1D"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0"
+}

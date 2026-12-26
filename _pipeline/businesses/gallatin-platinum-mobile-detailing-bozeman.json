@@ -1,0 +1,303 @@
+{
+ "tz": "America/Denver",
+ "slug": "gallatin-platinum-mobile-detailing-bozeman",
+ "kind": "service",
+ "book_h": null,
+ "name": "Gallatin Platinum Mobile Detailing",
+ "h1": "Mobile car detailing in Bozeman and the Gallatin Valley",
+ "sub": "Interior and exterior detailing, paint correction and ceramic coating, done at your home or work. Book online.",
+ "cta": [
+  "Book online",
+  "https://gallatinplatinumdetailing.setmore.com/"
+ ],
+ "phone": "+14066009023",
+ "phone_disp": "(406) 600-9023",
+ "sms": true,
+ "email": "gallatinplatinum@gmail.com",
+ "instagram": "gallatin.platinum",
+ "address": "Mobile service in Bozeman and the Gallatin Valley, MT",
+ "area": "Bozeman and the Gallatin Valley",
+ "rating": "5.0",
+ "reviews": "22",
+ "hours": null,
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page, by vehicle size.",
+ "menu": [
+  [
+   "Full details",
+   [
+    [
+     "Express Platinum Detail, compact",
+     "2 hr",
+     "$200"
+    ],
+    [
+     "Express Platinum Detail, mid-size",
+     "2 hr",
+     "$240"
+    ],
+    [
+     "Express Platinum Detail, large",
+     "2 hr",
+     "$275"
+    ],
+    [
+     "Express Platinum Detail, XL or van",
+     "2 hr",
+     "$350"
+    ],
+    [
+     "Full Platinum Detail, compact",
+     "5 hr",
+     "$500"
+    ],
+    [
+     "Full Platinum Detail, mid-size",
+     "5 hr",
+     "$625"
+    ],
+    [
+     "Full Platinum Detail, large",
+     "5 hr",
+     "$725"
+    ],
+    [
+     "Full Platinum Detail, XL or van",
+     "5 hr",
+     "$800"
+    ]
+   ]
+  ],
+  [
+   "Interior",
+   [
+    [
+     "Interior Refresh, compact",
+     "2 hr",
+     "$170"
+    ],
+    [
+     "Interior Refresh, mid-size",
+     "2 hr",
+     "$225"
+    ],
+    [
+     "Interior Refresh, large",
+     "2 hr",
+     "$250"
+    ],
+    [
+     "Interior Refresh, XL or van",
+     "2 hr",
+     "$330"
+    ],
+    [
+     "Interior Deep Clean, compact",
+     "4 hr",
+     "$300"
+    ],
+    [
+     "Interior Deep Clean, mid-size",
+     "4 hr",
+     "$350"
+    ],
+    [
+     "Interior Deep Clean, large",
+     "4 hr",
+     "$420"
+    ],
+    [
+     "Interior Deep Clean, XL or van",
+     "4 hr",
+     "$550"
+    ],
+    [
+     "Interior Restoration, compact",
+     "6 hr",
+     "$500"
+    ],
+    [
+     "Interior Restoration, mid-size",
+     "6 hr",
+     "$600"
+    ],
+    [
+     "Interior Restoration, large",
+     "6 hr",
+     "$800"
+    ],
+    [
+     "Interior Restoration, XL or van",
+     "6 hr",
+     "$1,000"
+    ],
+    [
+     "Interior deodorizing",
+     "1 hr 20 min",
+     "$120"
+    ]
+   ]
+  ],
+  [
+   "Exterior and paint",
+   [
+    [
+     "Exterior Wash, compact",
+     "1 hr 30 min",
+     "$80"
+    ],
+    [
+     "Exterior Wash, mid-size",
+     "1 hr 30 min",
+     "$100"
+    ],
+    [
+     "Exterior Wash, large",
+     "1 hr 30 min",
+     "$120"
+    ],
+    [
+     "Exterior Wash, XL or van",
+     "1 hr 30 min",
+     "$140"
+    ],
+    [
+     "Exterior Deep Clean and paint refresh, compact",
+     "2 hr",
+     "$160"
+    ],
+    [
+     "Exterior Deep Clean and paint refresh, mid-size",
+     "2 hr",
+     "$200"
+    ],
+    [
+     "Exterior Deep Clean and paint refresh, large",
+     "2 hr",
+     "$240"
+    ],
+    [
+     "Exterior Deep Clean and paint refresh, XL or van",
+     "2 hr",
+     "$280"
+    ],
+    [
+     "Paint Enhancement Polish, compact",
+     null,
+     "$400"
+    ],
+    [
+     "Paint Enhancement Polish, mid-size",
+     null,
+     "$500"
+    ],
+    [
+     "Paint Enhancement Polish, large",
+     null,
+     "$600"
+    ],
+    [
+     "Paint Enhancement Polish, XL or van",
+     null,
+     "$800+"
+    ],
+    [
+     "Full Paint Restoration, compact",
+     null,
+     "$650"
+    ],
+    [
+     "Full Paint Restoration, mid-size",
+     null,
+     "$800"
+    ],
+    [
+     "Full Paint Restoration, large",
+     null,
+     "$1,200"
+    ],
+    [
+     "Full Paint Restoration, XL or van",
+     null,
+     "$1,500"
+    ],
+    [
+     "Ceramic Coating Revival",
+     "2 hr 18 min",
+     "$200"
+    ],
+    [
+     "Headlight restoration",
+     "1 hr 20 min",
+     "$120"
+    ],
+    [
+     "Paint scratch consultation",
+     "25 min",
+     "Free"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a service, your vehicle size and a time."
+  ],
+  [
+   "Check the forecast",
+   "Exterior work depends on the weather. Call or text if no time works."
+  ],
+  [
+   "We come to you",
+   "At your home or work around Bozeman."
+  ]
+ ],
+ "good": [
+  "A local family business serving the Gallatin Valley.",
+  "Free paint scratch consultation."
+ ],
+ "faq": [
+  [
+   "Do you come to me?",
+   "Yes. We come to your home or work around Bozeman."
+  ],
+  [
+   "Are you open in winter?",
+   "Availability depends on the weather. Call or text (406) 600-9023 to check."
+  ],
+  [
+   "How much is a full detail?",
+   "The Full Platinum Detail starts at $500 for a compact car."
+  ],
+  [
+   "Do you do ceramic coating?",
+   "Yes. Call or text for a quote."
+  ]
+ ],
+ "photos": [
+  "1633014041037-f5446fb4ce99",
+  "1780558852670-3f49298ecc1f",
+  "1761312834150-4beefff097a7",
+  "1708805282683-50a060eba80f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E293B",
+  "on": "#FFFFFF",
+  "acc": "#1E40AF"
+ },
+ "fonts": [
+  "Inter:wght@400;500;600;700;800"
+ ],
+ "hfont": "Inter",
+ "bfont": "Inter",
+ "radius": "8px",
+ "quotes": [
+  "Everything from booking to communication was absolutely amazing",
+  "This guy was awesome."
+ ]
+}

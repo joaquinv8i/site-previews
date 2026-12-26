@@ -1,0 +1,302 @@
+{
+ "tz": "America/Chicago",
+ "slug": "platinum-detailing-coatings-plano",
+ "kind": "service",
+ "book_h": null,
+ "name": "Platinum Detailing & Coatings",
+ "h1": "Mobile car detailing in Plano and Dallas",
+ "sub": "Interior and exterior detailing, paint correction and ceramic coating, done where your car is parked. Book online.",
+ "cta": [
+  "Book online",
+  "https://platinumdetailingtx.setmore.com/"
+ ],
+ "phone": "+12145797923",
+ "phone_disp": "(214) 579-7923",
+ "sms": false,
+ "email": "platinumdetailing02023@gmail.com",
+ "instagram": "platinumdetailingtx",
+ "address": "Mobile service across Plano and Dallas, TX",
+ "area": "Plano and Dallas",
+ "rating": "5.0",
+ "reviews": "25",
+ "hours": [
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page. Final price is confirmed when the car is inspected. Travel fees start at $25.",
+ "menu": [
+  [
+   "Full details",
+   [
+    [
+     "Express detail, sedan",
+     "2 hr 30 min",
+     "$200"
+    ],
+    [
+     "Express detail, small SUV or midsize truck",
+     "3 hr",
+     "$250"
+    ],
+    [
+     "Express detail, XL SUV or full-size truck",
+     "4 hr",
+     "$275"
+    ],
+    [
+     "Premium detail, sedan",
+     "3 hr 30 min",
+     "$300"
+    ],
+    [
+     "Premium detail, small SUV or midsize truck",
+     "4 hr",
+     "$375"
+    ],
+    [
+     "Premium detail, XL SUV or truck",
+     "5 hr",
+     "$425"
+    ],
+    [
+     "Platinum Signature detail with paint enhancement and headlight restoration, sedan",
+     "5 hr",
+     "$450"
+    ],
+    [
+     "Platinum Signature detail, small SUV or truck",
+     "5 hr 45 min",
+     "$500"
+    ],
+    [
+     "Platinum Signature detail, XL",
+     "6 hr 30 min",
+     "$575"
+    ]
+   ]
+  ],
+  [
+   "Interior only",
+   [
+    [
+     "Express interior, sedan",
+     "1 hr 30 min",
+     "$150"
+    ],
+    [
+     "Express interior, small SUV or truck",
+     "1 hr 45 min",
+     "$175"
+    ],
+    [
+     "Express interior, XL",
+     "2 hr",
+     "$200"
+    ],
+    [
+     "Premium interior, sedan",
+     "2 hr 30 min",
+     "$225"
+    ],
+    [
+     "Premium interior, small SUV or truck",
+     "3 hr",
+     "$275"
+    ],
+    [
+     "Premium interior, XL",
+     "3 hr 30 min",
+     "$325"
+    ]
+   ]
+  ],
+  [
+   "Exterior only",
+   [
+    [
+     "Express exterior, sedan",
+     "1 hr",
+     "$100"
+    ],
+    [
+     "Express exterior, small SUV or truck",
+     "1 hr 15 min",
+     "$125"
+    ],
+    [
+     "Express exterior, XL",
+     "1 hr 30 min",
+     "$150"
+    ],
+    [
+     "Premium exterior, sedan",
+     "2 hr 30 min",
+     "$250"
+    ],
+    [
+     "Premium exterior, small SUV or truck",
+     "3 hr",
+     "$350"
+    ],
+    [
+     "Premium exterior, XL",
+     "4 hr",
+     "$400"
+    ]
+   ]
+  ],
+  [
+   "Add-ons",
+   [
+    [
+     "Headlight restoration",
+     "1 hr",
+     "$100"
+    ],
+    [
+     "Engine bay detail",
+     "1 hr",
+     "$100"
+    ],
+    [
+     "Ozone odor treatment",
+     "1 hr 30 min",
+     "$100"
+    ],
+    [
+     "Undercarriage cleaning",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Hand-applied paste wax",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Wheel polishing",
+     "2 hr",
+     "$199"
+    ],
+    [
+     "PPF or wrap removal",
+     "3 hr",
+     "$299"
+    ],
+    [
+     "Paint correction and ceramic coating",
+     "5 hr",
+     "from $850"
+    ]
+   ]
+  ],
+  [
+   "Maintenance membership (after a first Express or Premium detail)",
+   [
+    [
+     "Sedan, weekly / every 2 weeks / monthly",
+     null,
+     "$100 / $110 / $125"
+    ],
+    [
+     "Small SUV or truck",
+     null,
+     "$125 / $135 / $150"
+    ],
+    [
+     "XL",
+     null,
+     "$150 / $160 / $175"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a package, your vehicle size and a time."
+  ],
+  [
+   "We come to you",
+   "Your car is detailed where it's parked."
+  ],
+  [
+   "Price confirmed",
+   "Final price is confirmed when we see the car."
+  ]
+ ],
+ "good": [
+  "Paint correction, ceramic coating and boats too.",
+  "Maintenance memberships weekly, every 2 weeks or monthly.",
+  "24 hours' notice to cancel or reschedule."
+ ],
+ "faq": [
+  [
+   "Do you come to me?",
+   "Yes. It's a mobile service. Travel fees start at $25."
+  ],
+  [
+   "How much is a full detail?",
+   "Express details start at $200 for a sedan, Premium at $300."
+  ],
+  [
+   "Can I pay by card?",
+   "No credit cards are accepted."
+  ],
+  [
+   "What if I need to cancel?",
+   "Give 24 hours' notice. Late cancellations and no-shows may be charged a fee."
+  ]
+ ],
+ "photos": [
+  "1780558852670-3f49298ecc1f",
+  "1761312834150-4beefff097a7",
+  "1633014041037-f5446fb4ce99",
+  "1708805282683-50a060eba80f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E293B",
+  "on": "#FFFFFF",
+  "acc": "#B91C1C"
+ },
+ "fonts": [
+  "Inter:wght@600;700;800",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Inter",
+ "bfont": "Work Sans",
+ "radius": "8px",
+ "quotes": [
+  "Great customer service and knowledge!",
+  "The team was very professional, prompt, and proficient! My car looked brand new.",
+  "Results look like AI but trust me, they are real!"
+ ]
+}
