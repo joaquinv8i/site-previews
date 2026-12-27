@@ -1,0 +1,277 @@
+{
+ "tz": "America/Phoenix",
+ "slug": "k-beautyaz-phoenix",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "K-BeautyAZ",
+ "h1": "Nail salon on North 24th Street, Phoenix",
+ "sub": "Acrylic, builder gel, Gel X, pedicures and men's manicures. Monday to Saturday. Book online or call.",
+ "cta": [
+  "Book online",
+  "https://kbeautyaz.setmore.com/"
+ ],
+ "phone": "+16029038184",
+ "phone_disp": "(602) 903-8184",
+ "sms": false,
+ "email": "kbeautyazllc@gmail.com",
+ "instagram": "kbeautyazllc",
+ "address": "4131 N 24th St Ste #25, Phoenix, AZ 85016",
+ "area": "Phoenix",
+ "rating": "5.0",
+ "reviews": "34",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "09:30",
+   "18:00"
+  ],
+  [
+   "09:30",
+   "18:00"
+  ],
+  [
+   "09:30",
+   "18:00"
+  ],
+  [
+   "09:30",
+   "18:00"
+  ],
+  [
+   "09:30",
+   "18:00"
+  ],
+  [
+   "09:30",
+   "18:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page. Prices marked from can go up with length or design.",
+ "menu": [
+  [
+   "Acrylic",
+   [
+    [
+     "Regular full set",
+     "55 min",
+     "from $55"
+    ],
+    [
+     "White tips full set",
+     "55 min",
+     "from $55"
+    ],
+    [
+     "Full set with gel polish",
+     "1 hr 10 min",
+     "from $70"
+    ],
+    [
+     "Powder full set with gel coating",
+     "1 hr 15 min",
+     "from $75"
+    ],
+    [
+     "Liquid gel full set",
+     "1 hr 15 min",
+     "from $75"
+    ],
+    [
+     "Regular fill",
+     "45 min",
+     "from $45"
+    ],
+    [
+     "Fill with gel polish",
+     "1 hr",
+     "from $60"
+    ],
+    [
+     "Back-fill with gel coating",
+     "1 hr 5 min",
+     "from $65"
+    ],
+    [
+     "Liquid gel fill",
+     "1 hr 5 min",
+     "from $65"
+    ],
+    [
+     "Chrome, unicorn or hologram",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Repair one nail",
+     "8 min",
+     "$8"
+    ]
+   ]
+  ],
+  [
+   "Builder gel",
+   [
+    [
+     "Builder gel full set",
+     "1 hr 15 min",
+     "from $75"
+    ],
+    [
+     "Builder gel fill",
+     "1 hr",
+     "from $60"
+    ],
+    [
+     "Gel X",
+     "1 hr 15 min",
+     "from $75"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Spa pedicure",
+     "35 min",
+     "$35"
+    ],
+    [
+     "Detox pedicure",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Gel pedicure",
+     "50 min",
+     "$50"
+    ],
+    [
+     "Vegan pedicure",
+     "1 hr 25 min",
+     "$85"
+    ],
+    [
+     "Biltmore VIP pedicure",
+     "1 hr 31 min",
+     "$91"
+    ],
+    [
+     "French",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Gel polish change (removal +$3)",
+     "32 min",
+     "$32"
+    ],
+    [
+     "Polish change on toes",
+     "15 min",
+     "$15"
+    ]
+   ]
+  ],
+  [
+   "Men's",
+   [
+    [
+     "Pedicure",
+     "42 min",
+     "$42"
+    ],
+    [
+     "Purifying pedicure",
+     "57 min",
+     "$57"
+    ],
+    [
+     "Invigorating pedicure",
+     "1 hr 7 min",
+     "$67"
+    ],
+    [
+     "Manicure",
+     "37 min",
+     "$37"
+    ],
+    [
+     "Purifying manicure",
+     "40 min",
+     "$40"
+    ],
+    [
+     "Moisturizing manicure",
+     "50 min",
+     "$50"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a service and a time, Monday to Saturday."
+  ],
+  [
+   "Come in",
+   "Find us at 4131 North 24th Street, Suite 25."
+  ],
+  [
+   "Show off your nails",
+   "Leave with a clean, even finish."
+  ]
+ ],
+ "good": [
+  "Open Monday to Saturday, 9:30am to 6pm. Closed Sunday.",
+  "Men's manicures and pedicures on the menu."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Monday to Saturday, 9:30am to 6pm. Closed Sunday."
+  ],
+  [
+   "Do you do builder gel?",
+   "Yes. Full set from $75, fill from $60."
+  ],
+  [
+   "Do you do men's nails?",
+   "Yes. Men's pedicures from $42 and manicures from $37."
+  ],
+  [
+   "How do I book?",
+   "Book online or call (602) 903-8184."
+  ]
+ ],
+ "photos": [
+  "1604654894610-df63bc536371",
+  "1632345031435-8727f6897d53",
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#BE185D"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "This woman is amazing!!!!!! There is no one better in phoenix!!!!",
+  "Amazing and thorough work! I get builder gel done and it's so great!",
+  "Kathy is the best! She is great at shaping the nail and does a phenomenal French tip."
+ ]
+}

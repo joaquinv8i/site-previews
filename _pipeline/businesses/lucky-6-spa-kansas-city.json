@@ -1,0 +1,195 @@
+{
+ "tz": "America/Chicago",
+ "slug": "lucky-6-spa-kansas-city",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Lucky 6 Spa",
+ "h1": "Massage spa on West 85th Street, Kansas City",
+ "sub": "Swedish, deep tissue, cupping and couples massage, open every day 9:30am to 9:30pm. Book online or call.",
+ "cta": [
+  "Book online",
+  "https://lucky6spa.setmore.com/"
+ ],
+ "phone": "+19134436607",
+ "phone_disp": "(913) 443-6607",
+ "sms": false,
+ "email": "lucky6spakc@gmail.com",
+ "instagram": "lucky6spakc",
+ "address": "308 W 85th St, Kansas City, MO 64114",
+ "area": "Kansas City",
+ "rating": "4.9",
+ "reviews": "106",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "09:30",
+   "21:30"
+  ],
+  [
+   "09:30",
+   "21:30"
+  ],
+  [
+   "09:30",
+   "21:30"
+  ],
+  [
+   "09:30",
+   "21:30"
+  ],
+  [
+   "09:30",
+   "21:30"
+  ],
+  [
+   "09:30",
+   "21:30"
+  ],
+  [
+   "09:30",
+   "21:30"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Massage",
+   [
+    [
+     "Swedish massage",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Swedish massage",
+     "1 hr",
+     "$80"
+    ],
+    [
+     "Swedish massage",
+     "1 hr 30 min",
+     "$120"
+    ],
+    [
+     "Deep tissue massage",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Deep tissue massage",
+     "1 hr",
+     "$80"
+    ],
+    [
+     "Deep tissue massage",
+     "1 hr 30 min",
+     "$120"
+    ]
+   ]
+  ],
+  [
+   "Wellness",
+   [
+    [
+     "Tui Na (body rolling)",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Cupping",
+     "20 min",
+     "$50"
+    ],
+    [
+     "Body gua sha (body scraping)",
+     "30 min",
+     "$50"
+    ]
+   ]
+  ],
+  [
+   "Couples and head",
+   [
+    [
+     "Couples massage",
+     "1 hr 30 min",
+     "$240"
+    ],
+    [
+     "Head massage with aroma oil",
+     "20 min",
+     "$35"
+    ],
+    [
+     "Head massage with aroma oil",
+     "30 min",
+     "$50"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a massage, a length and a time."
+  ],
+  [
+   "Come in",
+   "Find us at 308 West 85th Street, open 9:30am to 9:30pm."
+  ],
+  [
+   "Relax",
+   "Tell your therapist the pressure you like."
+  ]
+ ],
+ "good": [
+  "Open every day, 9:30am to 9:30pm.",
+  "Couples massage, 90 minutes for $240."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Every day, 9:30am to 9:30pm."
+  ],
+  [
+   "Do you do couples massage?",
+   "Yes, 90 minutes for two people, $240."
+  ],
+  [
+   "What else do you offer besides massage?",
+   "Cupping, Tui Na body rolling, body gua sha and head massage with aroma oil."
+  ],
+  [
+   "How do I book?",
+   "Book online or call (913) 443-6607."
+  ]
+ ],
+ "photos": [
+  "1741522509438-a120c0bb5e88",
+  "1745327883508-b6cd32e5dde5",
+  "1757689314932-bec6e9c39e51",
+  "1515377905703-c4788e51af15"
+ ],
+ "pal": {
+  "bg": "#F0FDF4",
+  "ink": "#14532D",
+  "soft": "#475569",
+  "line": "#BBF7D0",
+  "brand": "#166534",
+  "on": "#FFFFFF",
+  "acc": "#166534"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "One of the best massages I've got ever, definitely coming back!",
+  "Sommer was incredible! One of the best massages I have had.",
+  "You have to check out Lucky 6 Spa they're genuinely great at what they do."
+ ]
+}

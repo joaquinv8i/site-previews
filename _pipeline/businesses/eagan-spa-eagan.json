@@ -1,0 +1,140 @@
+{
+ "tz": "America/Chicago",
+ "slug": "eagan-spa-eagan",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Eagan Spa",
+ "h1": "Deep tissue massage on Eagan Outlets Parkway, Eagan",
+ "sub": "Deep tissue massage in 30, 60 or 90 minutes, open every day 10am to 7pm. Book online or call.",
+ "cta": [
+  "Book online",
+  "https://eaganspa.setmore.com/"
+ ],
+ "phone": "+16123004064",
+ "phone_disp": "(612) 300-4064",
+ "sms": false,
+ "email": "zhanghailing1970@gmail.com",
+ "instagram": null,
+ "address": "3925 Eagan Outlets Pkwy #800, Eagan, MN 55122",
+ "area": "Eagan",
+ "rating": "4.9",
+ "reviews": "211",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Deep tissue massage",
+   [
+    [
+     "Deep tissue massage",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Deep tissue massage",
+     "1 hr",
+     "$80"
+    ],
+    [
+     "Deep tissue massage",
+     "1 hr 30 min",
+     "$105"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick 30, 60 or 90 minutes and a time."
+  ],
+  [
+   "Come in",
+   "Find us at 3925 Eagan Outlets Parkway, Suite 800."
+  ],
+  [
+   "Relax",
+   "Tell your therapist the pressure you like."
+  ]
+ ],
+ "good": [
+  "Open every day, 10am to 7pm.",
+  "Over 200 reviews on the booking page."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Every day, 10am to 7pm."
+  ],
+  [
+   "How long are the massages?",
+   "30 minutes ($50), 60 minutes ($80) or 90 minutes ($105)."
+  ],
+  [
+   "Where are you?",
+   "3925 Eagan Outlets Pkwy, Suite 800, Eagan, MN 55122."
+  ],
+  [
+   "How do I book?",
+   "Book online or call (612) 300-4064."
+  ]
+ ],
+ "photos": [
+  "1757689314932-bec6e9c39e51",
+  "1515377905703-c4788e51af15",
+  "1741522509438-a120c0bb5e88",
+  "1745327883508-b6cd32e5dde5"
+ ],
+ "pal": {
+  "bg": "#F5F5F0",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E2DA",
+  "brand": "#44403C",
+  "on": "#FFFFFF",
+  "acc": "#0E7490"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "Amazing service. Peaceful and relaxing. Highly recommended.",
+  "Very good! It was much needed and he did a great job.",
+  "First time at the Eagan Spa. Absolutely enjoyed every minute of it."
+ ]
+}

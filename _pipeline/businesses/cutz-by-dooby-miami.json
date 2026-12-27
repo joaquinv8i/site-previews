@@ -1,0 +1,183 @@
+{
+ "tz": "America/New_York",
+ "slug": "cutz-by-dooby-miami",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Cutz by Dooby",
+ "h1": "Barbershop on NW 54th Street, Little Haiti, Miami",
+ "sub": "Haircuts, lineups, beards, kids' cuts and locs. Open Friday to Sunday. Book online or call.",
+ "cta": [
+  "Book online",
+  "https://cutzbydooby.setmore.com/"
+ ],
+ "phone": "+17867271729",
+ "phone_disp": "(786) 727-1729",
+ "sms": false,
+ "email": "cutzbydooby@gmail.com",
+ "instagram": null,
+ "address": "1 NW 54th St, Ste 3, Miami, FL 33127",
+ "area": "Little Haiti, Miami",
+ "rating": "4.8",
+ "reviews": "70",
+ "rating_src": "the booking page",
+ "hours": [
+  null,
+  null,
+  null,
+  null,
+  [
+   "09:00",
+   "21:00"
+  ],
+  [
+   "09:00",
+   "21:00"
+  ],
+  [
+   "09:00",
+   "18:30"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Cuts and lineups",
+   [
+    [
+     "Line up only",
+     "15 min",
+     "$30"
+    ],
+    [
+     "Men's line up and beard",
+     "15 min",
+     "$35"
+    ],
+    [
+     "Men's haircut and beard",
+     "20 min",
+     "$50"
+    ],
+    [
+     "Women's haircut",
+     "20 min",
+     "$40"
+    ],
+    [
+     "Women's line up",
+     "15 min",
+     "$30"
+    ]
+   ]
+  ],
+  [
+   "Kids and teens",
+   [
+    [
+     "Teen haircut (high school)",
+     "15 min",
+     "$30"
+    ],
+    [
+     "Kids' haircut (elementary)",
+     "15 min",
+     "$25"
+    ],
+    [
+     "Kids' line up",
+     "15 min",
+     "$15"
+    ]
+   ]
+  ],
+  [
+   "Grooming, locs and units",
+   [
+    [
+     "Dooby grooming experience",
+     "45 min",
+     "$125"
+    ],
+    [
+     "Dread locks wash and re-twist",
+     "2 hr",
+     "$185"
+    ],
+    [
+     "Dreadlocks, crochet extension with real human hair",
+     "3 hr",
+     "$750"
+    ],
+    [
+     "Men's hair unit",
+     "45 min",
+     "$550"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a service and a time, Friday to Sunday."
+  ],
+  [
+   "Come in",
+   "Find us at 1 NW 54th Street, Suite 3."
+  ],
+  [
+   "Leave fresh",
+   "Walk out with a clean cut and a crisp line."
+  ]
+ ],
+ "good": [
+  "Open Friday and Saturday 9am to 9pm, Sunday 9am to 6:30pm.",
+  "Over 29 years cutting hair, starting at age 14."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Friday and Saturday 9am to 9pm, Sunday 9am to 6:30pm. Closed Monday to Thursday."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes. Elementary kids $25, high school $30, kids' line up $15."
+  ],
+  [
+   "Do you do locs?",
+   "Yes. Wash and re-twist is $185, and crochet extensions with real human hair are $750."
+  ],
+  [
+   "How do I book?",
+   "Book online or call (786) 727-1729."
+  ]
+ ],
+ "photos": [
+  "1585747860715-2ba37e788b70",
+  "1621605815971-fbc98d665033",
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#1E293B",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1D4ED8",
+  "on": "#FFFFFF",
+  "acc": "#C2410C"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Best to ever cut my hair.",
+  "Good vibes, very nice and the line up was crispy",
+  "Man I feel good right now because I just got the best low taper fade"
+ ]
+}
