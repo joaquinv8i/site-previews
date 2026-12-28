@@ -1,0 +1,324 @@
+{
+ "tz": "America/New_York",
+ "slug": "4seasons-nails-spa-danvers",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "4Seasons Nails & Spa",
+ "h1": "Nail salon on Andover Street, Danvers",
+ "sub": "Manicures, pedicures, dip, Gel X, acrylic, kids' nails and waxing. Open seven days. Book online or call.",
+ "cta": [
+  "Book online",
+  "https://4seasonsnailsspapswt.setmore.com/"
+ ],
+ "phone": "+19787774346",
+ "phone_disp": "(978) 777-4346",
+ "sms": false,
+ "email": "jandjsalon0125@gmail.com",
+ "instagram": "fourseasonsnailsspa",
+ "address": "136 Andover St, Danvers, MA 01923",
+ "area": "Danvers, MA",
+ "rating": "4.5",
+ "reviews": "126",
+ "hours": [
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "17:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "A selection of prices and times from the booking page. Book online to see every combo.",
+ "menu": [
+  [
+   "Manicures",
+   [
+    [
+     "Regular polish change",
+     "15 min",
+     "$17"
+    ],
+    [
+     "Classic manicure",
+     "20 min",
+     "$25"
+    ],
+    [
+     "Gel color change",
+     "25 min",
+     "$30"
+    ],
+    [
+     "Signature manicure",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Gel manicure",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Dipping powder with soak off",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Dip French",
+     "50 min",
+     "$60"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Regular color change",
+     "20 min",
+     "$20"
+    ],
+    [
+     "Classic pedicure",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Gel pedicure",
+     "45 min",
+     "$55"
+    ],
+    [
+     "Organic pedicure",
+     "50 min",
+     "$55"
+    ],
+    [
+     "4Seasons pedicure (exfoliation, mask, hot stone, paraffin)",
+     "50 min",
+     "$60"
+    ],
+    [
+     "Royal pedicure",
+     "1 hr",
+     "$75"
+    ]
+   ]
+  ],
+  [
+   "Nail extensions",
+   [
+    [
+     "Refill acrylic",
+     "45 min",
+     "$40"
+    ],
+    [
+     "Full set acrylic",
+     "45 min",
+     "$55"
+    ],
+    [
+     "Gel X refill",
+     "45 min",
+     "$55"
+    ],
+    [
+     "Poly gel refill",
+     "45 min",
+     "$55"
+    ],
+    [
+     "Dipping powder with tips",
+     "45 min",
+     "$60"
+    ],
+    [
+     "Full set acrylic with gel color",
+     "1 hr",
+     "$65"
+    ],
+    [
+     "Builder gel full set",
+     "1 hr",
+     "$70"
+    ],
+    [
+     "Gel X full set",
+     "45 min",
+     "$70"
+    ]
+   ]
+  ],
+  [
+   "Mani and pedi",
+   [
+    [
+     "Manicure and pedicure",
+     "1 hr",
+     "$65"
+    ],
+    [
+     "Gel manicure and gel pedicure",
+     "1 hr 30 min",
+     "$95"
+    ],
+    [
+     "Dip and gel pedicure",
+     "1 hr 30 min",
+     "$105"
+    ]
+   ]
+  ],
+  [
+   "Kids",
+   [
+    [
+     "Kids' manicure",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Kids' pedicure (under 5)",
+     "20 min",
+     "$25"
+    ],
+    [
+     "Kids' gel manicure (under 10)",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Kids' manicure and pedicure (under 10)",
+     "30 min",
+     "$40"
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Lips",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Eyebrows",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Under arms",
+     "15 min",
+     "$25"
+    ],
+    [
+     "Traditional bikini",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Full face",
+     "30 min",
+     "$45"
+    ],
+    [
+     "Brazilian bikini",
+     "45 min",
+     "$55"
+    ],
+    [
+     "Full legs",
+     "1 hr",
+     "$70"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a service and a time, any day of the week."
+  ],
+  [
+   "Come in",
+   "Find us at 136 Andover Street."
+  ],
+  [
+   "Relax",
+   "Sit back for your manicure, pedicure or spa treatment."
+  ]
+ ],
+ "good": [
+  "Kids' manicures and pedicures for under 5s and under 10s.",
+  "Want a particular technician? Call to request one."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Monday to Friday 9am to 7pm, Saturday 9am to 6pm, Sunday 10am to 5pm."
+  ],
+  [
+   "Can I request a technician?",
+   "Yes. Call (978) 777-4346 to request one."
+  ],
+  [
+   "What's in the 4Seasons pedicure?",
+   "Exfoliation, a mask, a hot stone massage and paraffin. It takes about 50 minutes and is $60."
+  ],
+  [
+   "How do I book?",
+   "Book online or call (978) 777-4346."
+  ]
+ ],
+ "photos": [
+  "1775500835259-d3b3f6d6e2f2",
+  "1745327883508-b6cd32e5dde5",
+  "1632345031435-8727f6897d53",
+  "1757689314932-bec6e9c39e51"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Playfair+Display:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Love this salon. Clean and friendly and they do a great job.",
+  "Very relaxing, great job on my nails.",
+  "Always flawless!"
+ ]
+}

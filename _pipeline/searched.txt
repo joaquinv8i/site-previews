@@ -682,3 +682,23 @@ site:setmore nail salon gmail from google|Houston Austin San Antonio Plano Katy 
 site:setmore auto repair mechanic upholstery gmail from google|CA TX WA
 site:setmore barber nails gmail from google|Honolulu Kapolei Pearl City Anchorage
 site:setmore barbershop gmail from google|Jacksonville Tallahassee Gainesville FL
+site:setmore barbershop gmail|Wisconsin Minnesota Iowa
+site:setmore nail salon gmail|Ohio Michigan Indiana
+site:setmore hair salon gmail|Georgia Alabama Mississippi
+site:setmore dog grooming gmail|Texas Florida Georgia
+site:setmore auto detailing gmail|North Carolina South Carolina Virginia
+site:setmore barber gmail from google|Louisiana Arkansas Oklahoma
+site:setmore mobile detailing gmail|Georgia Tennessee Alabama
+site:setmore lash studio gmail|Texas Arizona Nevada
+site:setmore braiding salon gmail|Ohio Indiana Illinois
+site:setmore barbershop gmail from google|Texas
+site:setmore nail salon gmail from google|New Jersey New York Connecticut
+site:setmore hair salon gmail from google|Illinois Missouri Kansas
+site:setmore massage gmail from google|Texas Florida
+site:setmore alterations tailor gmail from google|Illinois Ohio Michigan
+site:setmore eyebrow threading gmail from google|Texas Georgia North Carolina
+site:setmore barbershop gmail from google|Pennsylvania Maryland Delaware
+site:setmore nail spa gmail from google|Massachusetts Rhode Island New Hampshire
+site:setmore barber gmail from google|California Nevada
+site:setmore salon gmail from google|Colorado Utah New Mexico
+site:setmore pet grooming gmail from google|US

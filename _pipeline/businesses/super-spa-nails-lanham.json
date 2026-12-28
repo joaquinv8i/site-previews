@@ -1,0 +1,259 @@
+{
+ "tz": "America/New_York",
+ "slug": "super-spa-nails-lanham",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Super Spa & Nails",
+ "h1": "Nail salon on Woodmore Centre Drive, Lanham",
+ "sub": "Gel, dip, builder gel, Gel X, manicures and spa pedicures. Open seven days. Book online or call.",
+ "cta": [
+  "Book online",
+  "https://superspanails.setmore.com/"
+ ],
+ "phone": "+13013221771",
+ "phone_disp": "(301) 322-1771",
+ "sms": true,
+ "email": "superspanails2@gmail.com",
+ "instagram": "superspa_nails",
+ "address": "9101 Woodmore Centre Dr #326, Lanham, MD 20706",
+ "area": "Lanham, MD",
+ "rating": "4.5",
+ "reviews": "796",
+ "hours": [
+  [
+   "09:30",
+   "20:00"
+  ],
+  [
+   "09:30",
+   "20:00"
+  ],
+  [
+   "09:30",
+   "20:00"
+  ],
+  [
+   "09:30",
+   "20:00"
+  ],
+  [
+   "09:30",
+   "20:00"
+  ],
+  [
+   "09:30",
+   "20:00"
+  ],
+  [
+   "11:00",
+   "18:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page. Base prices don't include extra length or shape.",
+ "menu": [
+  [
+   "Enhanced nails",
+   [
+    [
+     "Gel fill in",
+     "45 min",
+     "$40"
+    ],
+    [
+     "Gel full set",
+     "50 min",
+     "$50"
+    ],
+    [
+     "Overlay gel",
+     "40 min",
+     "$50"
+    ],
+    [
+     "Dip powder",
+     "55 min",
+     "$55"
+    ],
+    [
+     "Builder gel refill",
+     "50 min",
+     "$55"
+    ],
+    [
+     "Ombre full set",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "Builder gel overlay",
+     "55 min",
+     "$70"
+    ],
+    [
+     "Custom set",
+     "1 hr 20 min",
+     "$75"
+    ],
+    [
+     "Aprés Gel X nails",
+     "1 hr 15 min",
+     "$75"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Basic pedicure",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Pedicure with treatment",
+     "35 min",
+     "$35"
+    ],
+    [
+     "Simple spa pedicure",
+     "40 min",
+     "$40"
+    ],
+    [
+     "Deluxe pedicure",
+     "45 min",
+     "$48"
+    ],
+    [
+     "Gel polish pedicure",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Milk and honey pedicure",
+     "55 min",
+     "$55"
+    ],
+    [
+     "The Super Spa pedicure",
+     "1 hr",
+     "$65"
+    ],
+    [
+     "Hawaii volcano pedicure",
+     "1 hr 5 min",
+     "$80"
+    ]
+   ]
+  ],
+  [
+   "Natural nails",
+   [
+    [
+     "Basic manicure",
+     "25 min",
+     "$20"
+    ],
+    [
+     "Gel manicure",
+     "40 min",
+     "$40"
+    ]
+   ]
+  ],
+  [
+   "Add-ons",
+   [
+    [
+     "Repairs",
+     "10 min",
+     "$5"
+    ],
+    [
+     "Shiny buff",
+     "5 min",
+     "$10"
+    ],
+    [
+     "Eyebrow wax",
+     "5 min",
+     "$12"
+    ],
+    [
+     "Custom designs",
+     "15 min",
+     "$25"
+    ],
+    [
+     "Gel polish only",
+     "20 min",
+     "$30"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a service and a time, any day of the week."
+  ],
+  [
+   "Confirm",
+   "Text YES to (301) 322-1771 to confirm. Arrive on time: 10 minutes late is cancelled."
+  ],
+  [
+   "Show off your nails",
+   "Gel is recommended, as there's no drying station."
+  ]
+ ],
+ "good": [
+  "Open seven days: Monday to Saturday 9:30am to 8pm, Sunday 11am to 6pm.",
+  "Gel is recommended, as there's no drying station."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Monday to Saturday 9:30am to 8pm, Sunday 11am to 6pm."
+  ],
+  [
+   "How do I confirm my appointment?",
+   "Text YES to (301) 322-1771. Arriving 10 minutes late cancels the appointment."
+  ],
+  [
+   "Do prices include long nails?",
+   "Base prices don't include extra length or shape."
+  ],
+  [
+   "How do I book?",
+   "Book online or call (301) 322-1771."
+  ]
+ ],
+ "photos": [
+  "1515377905703-c4788e51af15",
+  "1604654894610-df63bc536371",
+  "1610992015762-45dca7fa3a85",
+  "1741522509438-a120c0bb5e88"
+ ],
+ "pal": {
+  "bg": "#FFFFFF",
+  "ink": "#171717",
+  "soft": "#404040",
+  "line": "#E5E5E5",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Playfair+Display:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Price is fair, service is good.",
+  "I have been coming now for about 5 years and absolutely love the entire staff.",
+  "Tommy is always excellent."
+ ]
+}

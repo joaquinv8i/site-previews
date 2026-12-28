@@ -1,0 +1,354 @@
+{
+ "tz": "America/New_York",
+ "slug": "your-style-nail-salon-brooklyn",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Your Style Nail Salon",
+ "h1": "Nail salon on Grand Street, Brooklyn",
+ "sub": "Manicures, pedicures, acrylic, Gel X, waxing, lashes and brows. Open seven days. Book online or call.",
+ "cta": [
+  "Book online",
+  "https://yourstylenailsalon.setmore.com/"
+ ],
+ "phone": "+13477213264",
+ "phone_disp": "(347) 721-3264",
+ "sms": false,
+ "email": "brigidacunin@gmail.com",
+ "instagram": "yourstylenailsalon",
+ "address": "791 Grand St, Brooklyn, NY 11211",
+ "area": "Brooklyn, NY",
+ "rating": "4.6",
+ "reviews": "159",
+ "hours": [
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Manicures",
+   [
+    [
+     "Manicure",
+     "30 min",
+     "$18"
+    ],
+    [
+     "French manicure",
+     "30 min",
+     "$20"
+    ],
+    [
+     "Paraffin manicure",
+     "35 min",
+     "$25"
+    ],
+    [
+     "Russian manicure",
+     "40 min",
+     "$25"
+    ],
+    [
+     "Gel manicure",
+     "35 min",
+     "$35"
+    ],
+    [
+     "SNS powder manicure",
+     "40 min",
+     "$48"
+    ],
+    [
+     "Dip powder French manicure",
+     "45 min",
+     "$55"
+    ],
+    [
+     "Gel polish change",
+     "20 min",
+     "$20"
+    ]
+   ]
+  ],
+  [
+   "Artificial nails",
+   [
+    [
+     "Acrylic fill",
+     "40 min",
+     "$30"
+    ],
+    [
+     "Gel X fill",
+     "40 min",
+     "$30"
+    ],
+    [
+     "Acrylic full set",
+     "50 min",
+     "$60"
+    ],
+    [
+     "UV gel",
+     "50 min",
+     "$60"
+    ],
+    [
+     "Dip extension",
+     "45 min",
+     "$60"
+    ],
+    [
+     "UV gel fill with gel",
+     "40 min",
+     "$65"
+    ],
+    [
+     "Gel X nails",
+     "50 min",
+     "$65"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Regular pedicure",
+     "35 min",
+     "$30"
+    ],
+    [
+     "Paraffin pedicure",
+     "40 min",
+     "$40"
+    ],
+    [
+     "Gel pedicure",
+     "50 min",
+     "$42"
+    ],
+    [
+     "Clean up pedicure",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Aroma spa pedicure",
+     "50 min",
+     "$50"
+    ],
+    [
+     "Gel French pedicure",
+     "50 min",
+     "$55"
+    ],
+    [
+     "Milk and honey spa pedicure",
+     "50 min",
+     "$60"
+    ],
+    [
+     "Purissima spa pedicure",
+     "1 hr",
+     "$65"
+    ]
+   ]
+  ],
+  [
+   "Mani and pedi",
+   [
+    [
+     "Regular mani and pedi",
+     "59 min",
+     "$45"
+    ],
+    [
+     "Gel manicure and gel pedicure",
+     "59 min",
+     "$60"
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Lip",
+     "15 min",
+     "$8"
+    ],
+    [
+     "Eyebrows",
+     "5 min",
+     "$10"
+    ],
+    [
+     "Underarm",
+     "15 min",
+     "$12"
+    ],
+    [
+     "Bikini",
+     "25 min",
+     "$20"
+    ],
+    [
+     "Half leg",
+     "20 min",
+     "$25"
+    ],
+    [
+     "Brazilian",
+     "35 min",
+     "$40"
+    ],
+    [
+     "Full leg",
+     "40 min",
+     "$40"
+    ]
+   ]
+  ],
+  [
+   "Lashes and brows",
+   [
+    [
+     "Strip lashes",
+     "30 min",
+     "$15"
+    ],
+    [
+     "Hybrid lashes",
+     "40 min",
+     "$30"
+    ],
+    [
+     "Volume lashes",
+     "45 min",
+     "$30"
+    ],
+    [
+     "Eyebrow lamination",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Henna tint and eyebrow wax",
+     "40 min",
+     "$30"
+    ],
+    [
+     "Lash lift",
+     "30 min",
+     "$35"
+    ]
+   ]
+  ],
+  [
+   "Chair massage",
+   [
+    [
+     "Back massage",
+     "10 min",
+     "$12"
+    ],
+    [
+     "Massage",
+     "15 min",
+     "$18"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a service and a time, any day of the week."
+  ],
+  [
+   "Come in",
+   "Find us at 791 Grand Street. There's a 10 minute grace period."
+  ],
+  [
+   "Show off your nails",
+   "Leave with a clean, even finish."
+  ]
+ ],
+ "good": [
+  "Open every day: Monday to Friday 10am to 8pm, weekends 10am to 6pm.",
+  "Lashes, brow lamination and waxing on the menu too."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Monday to Friday 10am to 8pm, Saturday and Sunday 10am to 6pm."
+  ],
+  [
+   "What if I'm running late?",
+   "There's a 10 minute grace period. After that your service may be shortened or cancelled."
+  ],
+  [
+   "Do you do lashes?",
+   "Yes. Strip, hybrid and volume lashes, lash lifts and brow lamination."
+  ],
+  [
+   "How do I book?",
+   "Book online or call (347) 721-3264."
+  ]
+ ],
+ "photos": [
+  "1604654894610-df63bc536371",
+  "1775500835259-d3b3f6d6e2f2",
+  "1745327883508-b6cd32e5dde5",
+  "1632345031435-8727f6897d53"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#BE185D"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "They are so genuinely kind and they are never trying to sell you on anything.",
+  "Rosa was highly skilled and efficient especially when dealing with my delicate natural nails.",
+  "Thank you so much Rosa you did a great job"
+ ]
+}
