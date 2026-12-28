@@ -1,0 +1,339 @@
+{
+ "tz": "America/New_York",
+ "slug": "posh-and-polish-frederick",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Posh & Polish",
+ "h1": "Nail studio on Buckeystown Pike, Frederick",
+ "sub": "Manicures, pedicures, gel, dip, builder gel, Gel X and kids' nails from a licensed nail tech with over 10 years' experience. Book online.",
+ "cta": [
+  "Book online",
+  "https://poshnpolish.setmore.com/"
+ ],
+ "phone": "+14436537189",
+ "phone_disp": "(443) 653-7189",
+ "sms": true,
+ "email": "poshnpolishllc@gmail.com",
+ "instagram": "poshnpolishllc",
+ "address": "5211 Buckeystown Pike, Sola Salon Studio #38, Frederick, MD 21703",
+ "area": "Frederick, MD",
+ "rating": "5.0",
+ "reviews": "60",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "15:00"
+  ],
+  null,
+  [
+   "10:00",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "15:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Manicures",
+   [
+    [
+     "Classic manicure",
+     "35 min",
+     "$50"
+    ],
+    [
+     "Gel manicure",
+     "45 min",
+     "$55"
+    ],
+    [
+     "Posh Lux spa manicure",
+     "1 hr",
+     "$70"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Classic pedicure",
+     "45 min",
+     "$60"
+    ],
+    [
+     "Deluxe pedicure",
+     "1 hr",
+     "$75"
+    ],
+    [
+     "Hot stone pedicure",
+     "1 hr",
+     "$85"
+    ],
+    [
+     "Jelly pedicure",
+     "1 hr",
+     "$85"
+    ],
+    [
+     "Posh signature spa pedicure",
+     "1 hr 10 min",
+     "$100"
+    ]
+   ]
+  ],
+  [
+   "Enhancements",
+   [
+    [
+     "SNS fill-ins",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "SNS dip full set",
+     "1 hr",
+     "$65"
+    ],
+    [
+     "Builder gel fill-ins",
+     "1 hr",
+     "$65"
+    ],
+    [
+     "Builder gel full set",
+     "1 hr",
+     "$70"
+    ],
+    [
+     "Aprés Gel X full set",
+     "1 hr",
+     "$75"
+    ]
+   ]
+  ],
+  [
+   "Signature combos",
+   [
+    [
+     "The Essentials",
+     "1 hr 30 min",
+     "$110"
+    ],
+    [
+     "Dip and Glow combo",
+     "2 hr",
+     "$125"
+    ],
+    [
+     "The Lux Duo",
+     "1 hr 30 min",
+     "$130"
+    ],
+    [
+     "Builder Babe set",
+     "2 hr",
+     "$135"
+    ],
+    [
+     "The Signature set",
+     "2 hr",
+     "$160"
+    ],
+    [
+     "The POSH Experience",
+     "2 hr 30 min",
+     "$200"
+    ]
+   ]
+  ],
+  [
+   "Designs and add-ons",
+   [
+    [
+     "Nail design, per nail",
+     "10 min",
+     "$5"
+    ],
+    [
+     "Nail repair, per nail",
+     "10 min",
+     "$5"
+    ],
+    [
+     "Chrome",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Cat eye",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Ombre design",
+     "10 min",
+     "$10"
+    ],
+    [
+     "French",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Gel color",
+     "10 min",
+     "$15"
+    ],
+    [
+     "Gel removal",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Cuticle treatment",
+     "10 min",
+     "$15"
+    ],
+    [
+     "Minimal art",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Paraffin treatment",
+     "10 min",
+     "$20"
+    ],
+    [
+     "Gel polish change",
+     "30 min",
+     "$40"
+    ]
+   ]
+  ],
+  [
+   "Kids (12 and under)",
+   [
+    [
+     "Kids' manicure",
+     "20 min",
+     "$35"
+    ],
+    [
+     "Kids' pedicure",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Kids' combo",
+     "1 hr",
+     "$65"
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Lips",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Eyebrows",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Chin",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Face",
+     "30 min",
+     "$35"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Online booking is open 24/7. Text for special scheduling or questions."
+  ],
+  [
+   "Come in",
+   "Find the studio inside Sola Salon Studios, studio 38."
+  ],
+  [
+   "Show off your nails",
+   "Leave with clean, careful work."
+  ]
+ ],
+ "good": [
+  "Licensed nail tech with over 10 years' experience.",
+  "Private studio inside Sola Salon Studios."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Monday, Tuesday and Friday 10am to 6pm, Wednesday and Saturday 10am to 3pm. Closed Thursday and Sunday."
+  ],
+  [
+   "Do you do kids' nails?",
+   "Yes, for ages 12 and under: manicure $35, pedicure $40, or both for $65."
+  ],
+  [
+   "Can I ask about a special time?",
+   "Yes. Text (443) 653-7189 for special scheduling or questions."
+  ],
+  [
+   "How do I book?",
+   "Book online any time, or text (443) 653-7189."
+  ]
+ ],
+ "photos": [
+  "1515377905703-c4788e51af15",
+  "1604654894610-df63bc536371",
+  "1757689314932-bec6e9c39e51",
+  "1632345031435-8727f6897d53"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#1C1917",
+  "soft": "#44403C",
+  "line": "#D6D3D1",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "I wouldn't trust my nails to anyone else.",
+  "She was incredibly professional, clean, thorough, and meticulous.",
+  "Amazing! Cute, clean shop."
+ ]
+}

@@ -702,3 +702,13 @@ site:setmore nail spa gmail from google|Massachusetts Rhode Island New Hampshire
 site:setmore barber gmail from google|California Nevada
 site:setmore salon gmail from google|Colorado Utah New Mexico
 site:setmore pet grooming gmail from google|US
+site:setmore barbershop gmail from google|Ohio Kentucky Tennessee
+site:setmore hair salon gmail from google|Florida Georgia Carolina
+site:setmore auto repair mechanic gmail from google|US
+site:setmore tattoo studio gmail from google|US
+site:setmore nails gmail from google|Virginia Maryland Pennsylvania
+site:setmore barber gmail from google|Illinois Indiana Wisconsin
+site:setmore brows lashes gmail from google|Florida Texas
+site:setmore Sola Salon gmail from google|US
+site:setmore barbershop gmail from google|Arizona New Mexico Colorado
+birdeye setmore.com|mobile detailing, barbershop
