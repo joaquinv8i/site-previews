@@ -1,0 +1,246 @@
+{
+ "tz": "America/New_York",
+ "slug": "his-and-hers-barber-beauty-lounge-greensboro",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "His and Her's Barber and Beauty Lounge",
+ "h1": "Barber and beauty lounge on Adams Farm Lane, Greensboro",
+ "sub": "Custom cuts, razor edge-ups, beard work, shaves, facials and ladies' cuts from a husband-and-wife team. Book online.",
+ "cta": [
+  "Book online",
+  "https://pierremasterbarber.setmore.com/"
+ ],
+ "phone": "+14045566577",
+ "phone_disp": "(404) 556-6577",
+ "sms": false,
+ "email": "pierregriffin8@gmail.com",
+ "instagram": "thextrodinaire",
+ "address": "5500 Adams Farm Ln, Ste 210, Greensboro, NC 27407",
+ "area": "Greensboro",
+ "rating": "5.0",
+ "reviews": "93",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "08:00",
+   "16:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Gents' cuts",
+   [
+    [
+     "Gent's custom cut with razor line",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Exclusive gent cut and beard trim",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Gent's custom cut and cleanse",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Extreme clean gents cut, beard trim and razor line",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Extreme clean bald head with beard trim and razor line",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Gents custom cut, beard blackout and razor line",
+     "1 hr",
+     "$80"
+    ],
+    [
+     "Gent's executive package with beard",
+     "1 hr",
+     "$100"
+    ]
+   ]
+  ],
+  [
+   "Beard and shave",
+   [
+    [
+     "Gent's precision razor edge-up",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Gent's beard cut with razor line",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Beard blackout with razor line",
+     "45 min",
+     "$40"
+    ],
+    [
+     "Gent's luxury shave",
+     "30 min",
+     "$35"
+    ]
+   ]
+  ],
+  [
+   "Boys",
+   [
+    [
+     "Boys precision edge-up",
+     "15 min",
+     "$12"
+    ],
+    [
+     "Trendsetters boys haircut",
+     "30 min",
+     "$25"
+    ]
+   ]
+  ],
+  [
+   "Ladies",
+   [
+    [
+     "Lovely ladies natural haircut",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Lovely ladies cut and cleanse",
+     "45 min",
+     "$45"
+    ]
+   ]
+  ],
+  [
+   "Facials and extras",
+   [
+    [
+     "The black mask treatment",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Gent's deluxe facial",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Gent's premium facial",
+     "45 min",
+     "$50"
+    ],
+    [
+     "The works luxury facial",
+     "45 min",
+     "$100"
+    ],
+    [
+     "Shampoo and condition",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Full head premium color enhancement",
+     "45 min",
+     "$50"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a service and time on the booking page."
+  ],
+  [
+   "Come in",
+   "Suite 210 at 5500 Adams Farm Lane."
+  ],
+  [
+   "Leave fresh",
+   "Clean lines, a sharp cut and a relaxed visit."
+  ]
+ ],
+ "good": [
+  "Husband-and-wife team with over 30 years of combined experience.",
+  "Pierre has more than 25 years behind the chair.",
+  "Cuts for men, ladies and boys."
+ ],
+ "faq": [
+  [
+   "Do you cut ladies' hair?",
+   "Yes. Ladies' natural haircuts start at $30."
+  ],
+  [
+   "Do you do kids?",
+   "Yes. Boys' haircuts are $25 and edge-ups $12."
+  ],
+  [
+   "Are you open Saturday?",
+   "Yes, 8am to 4pm. Closed Sunday."
+  ],
+  [
+   "Where are you?",
+   "5500 Adams Farm Lane, Suite 210, Greensboro."
+  ]
+ ],
+ "photos": [
+  "1621605815971-fbc98d665033",
+  "1585747860715-2ba37e788b70",
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#0C0A09",
+  "soft": "#57534E",
+  "line": "#D6D3D1",
+  "brand": "#1C1917",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "DM+Serif+Display",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "DM Serif Display",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Family oriented business."
+ ]
+}

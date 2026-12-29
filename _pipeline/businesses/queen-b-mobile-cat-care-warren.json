@@ -1,0 +1,124 @@
+{
+ "tz": "America/New_York",
+ "slug": "queen-b-mobile-cat-care-warren",
+ "kind": "service",
+ "book_h": "How to book",
+ "name": "Queen B Mobile Cat Care",
+ "h1": "Mobile cat grooming around Youngstown and Warren",
+ "sub": "Cat grooming in your own home, in a quiet room you choose. Serving Youngstown, Austintown, Boardman, Canfield, Poland, Girard, Niles and Howland.",
+ "cta": [
+  "Email to book",
+  "mailto:queenbcatcare@gmail.com"
+ ],
+ "phone": "",
+ "phone_disp": "",
+ "sms": false,
+ "email": "queenbcatcare@gmail.com",
+ "instagram": "",
+ "address": "Mobile service around Youngstown, Boardman, Niles and Howland, based in Warren, OH 44483",
+ "area": "Youngstown and Warren",
+ "rating": "5.0",
+ "reviews": "22",
+ "rating_src": "the booking page",
+ "hours": [
+  null,
+  null,
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  null,
+  null,
+  [
+   "10:00",
+   "15:00"
+  ]
+ ],
+ "menu_h": "What we do",
+ "menu_intro": "Grooming happens at your home. Ask for prices when you book.",
+ "menu": [
+  [
+   "Service",
+   [
+    [
+     "Mobile cat grooming at your home",
+     null,
+     null
+    ],
+    [
+     "Grooming for long-haired cats, including mats",
+     null,
+     null
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Apply and book",
+   "New clients fill in a short application, then book a visit."
+  ],
+  [
+   "Get a room ready",
+   "A quiet room, ideally a bathroom, with litter boxes out and escape routes blocked."
+  ],
+  [
+   "Relax",
+   "Your cat is groomed at home, with no car ride."
+  ]
+ ],
+ "good": [
+  "Proof of rabies vaccine is needed at the appointment. A tag alone is not enough.",
+  "Pays by cash, Zelle, Cash App, Venmo, check, Visa or Mastercard.",
+  "Areas beyond the usual ones need approval and may cost extra."
+ ],
+ "faq": [
+  [
+   "Where do you groom?",
+   "In your home. A quiet room such as a bathroom works best."
+  ],
+  [
+   "Which areas do you cover?",
+   "Youngstown, Austintown, Boardman, Canfield, Poland, Girard, Niles and Howland."
+  ],
+  [
+   "What do new clients need?",
+   "A completed application and proof of rabies vaccine."
+  ],
+  [
+   "How do I book?",
+   "Online booking is paused for now, so email to book."
+  ]
+ ],
+ "photos": [
+  "1713953442277-e1eed55ec290",
+  "1710254692632-414a9832ae8b",
+  "1642521778181-66753a484773",
+  "1628430332730-06c490cfed22"
+ ],
+ "pal": {
+  "bg": "#FFF7ED",
+  "ink": "#9A3412",
+  "soft": "#475569",
+  "line": "#FED7AA",
+  "brand": "#9A3412",
+  "on": "#FFFFFF",
+  "acc": "#C2410C"
+ },
+ "fonts": [
+  "Varela+Round",
+  "Nunito+Sans:wght@400;600;700"
+ ],
+ "hfont": "Varela Round",
+ "bfont": "Nunito Sans",
+ "radius": "8px",
+ "quotes": [
+  "Very friendly and fast.",
+  "she was SO gentle, patient, and amazing with my fur babies.",
+  "they were magic with him and he smells like a million bucks"
+ ]
+}

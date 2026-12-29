@@ -1,0 +1,195 @@
+{
+ "tz": "America/New_York",
+ "slug": "perfect-cuts-2o-barbershop-sugar-hill",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Perfect Cuts 2.O Barbershop",
+ "h1": "Barbershop on Cumming Highway, Sugar Hill",
+ "sub": "Fades, tapers, classic cuts, beard trims, hot towel shaves and line-ups. Walk-ins welcome, or book online.",
+ "cta": [
+  "Book online",
+  "https://perfectcuts2obarbershop.setmore.com/"
+ ],
+ "phone": "+14705891400",
+ "phone_disp": "(470) 589-1400",
+ "sms": false,
+ "email": "bastida.ak@gmail.com",
+ "instagram": "perfectcuts2.0barbershop",
+ "address": "5690 Cumming Hwy NE, Sugar Hill, GA 30518",
+ "area": "Sugar Hill",
+ "rating": "5.0",
+ "reviews": "65",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "20:00"
+  ],
+  [
+   "10:00",
+   "16:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the shop's booking page.",
+ "menu": [
+  [
+   "Haircuts",
+   [
+    [
+     "Haircut",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Haircut and beard",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Kid friendly services",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Perfect Cuts premium service",
+     "1 hr 30 min",
+     "$80"
+    ]
+   ]
+  ],
+  [
+   "Beard",
+   [
+    [
+     "Beard trim",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Beard with hot towel",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Beard color",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Premium beard treatment",
+     "40 min",
+     "$50"
+    ],
+    [
+     "Beard premium service",
+     "40 min",
+     "$50"
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Ear waxing",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Nostril waxing",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Ear and nose waxing",
+     "20 min",
+     "$15"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Walk in or book",
+   "Walk-ins are welcome. You can also book a time online."
+  ],
+  [
+   "Get your cut",
+   "Fade, taper, classic cut, beard trim or hot towel shave."
+  ],
+  [
+   "Look sharp",
+   "Leave clean and lined up."
+  ]
+ ],
+ "good": [
+  "Walk-ins welcome.",
+  "Open 7 days, until 8pm on Saturday.",
+  "Family-friendly shop."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "No. Walk-ins are welcome, and you can book online to skip the wait."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes. Kid friendly services are $35."
+  ],
+  [
+   "Are you open Sunday?",
+   "Yes, 10am to 4pm."
+  ],
+  [
+   "Where are you?",
+   "5690 Cumming Highway NE, Sugar Hill."
+  ]
+ ],
+ "photos": [
+  "1585747860715-2ba37e788b70",
+  "1503951914875-452162b0f3f1",
+  "1621605815971-fbc98d665033",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#FEF2F2",
+  "ink": "#7F1D1D",
+  "soft": "#475569",
+  "line": "#FECACA",
+  "brand": "#B91C1C",
+  "on": "#FFFFFF",
+  "acc": "#7F1D1D"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "I walked in age 44 and walked out 10 years younger.",
+  "Andres was very on point and I’m definitely coming back"
+ ]
+}

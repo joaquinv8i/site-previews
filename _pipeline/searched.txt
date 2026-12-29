@@ -712,3 +712,35 @@ site:setmore brows lashes gmail from google|Florida Texas
 site:setmore Sola Salon gmail from google|US
 site:setmore barbershop gmail from google|Arizona New Mexico Colorado
 birdeye setmore.com|mobile detailing, barbershop
+site:setmore barbershop gmail from google|Kentucky Indiana
+site:setmore nail salon gmail from google|South Carolina North Carolina
+site:setmore hair salon gmail|Oklahoma Arkansas Louisiana
+site:setmore auto detailing gmail Google|Ohio Pennsylvania Michigan
+site:setmore barber gmail from google|Kentucky Louisville Lexington
+site:setmore nail studio gmail from google|Tennessee Kentucky Alabama
+site:setmore lash studio gmail from google|Ohio Michigan Indiana Illinois
+site:setmore dog grooming pet salon gmail from google|California Oregon Washington
+site:setmore barbershop gmail from google|Missouri Kansas Nebraska Iowa
+site:setmore salon gmail from google|South Carolina Greenville Columbia Charleston
+site:setmore massage spa gmail from google|Georgia Tennessee Carolina
+site:setmore mobile detailing gmail from google|Florida Georgia Texas
+site:setmore braids loctician gmail from google|Georgia Alabama Mississippi
+site:setmore barber shop gmail from google|New Jersey Delaware Connecticut
+site:setmore nails gmail from google|Utah Idaho Nevada Colorado
+site:setmore esthetician waxing gmail from google|Texas Oklahoma
+site:setmore barbershop gmail from google|Virginia West Virginia Maryland
+site:setmore hair studio gmail from google|Ohio Cleveland Cincinnati Columbus Akron
+site:setmore tailor alterations seamstress gmail from google|US
+site:setmore nail salon gmail from google|Arizona New Mexico El Paso TX
+site:setmore barbershop gmail from google|Florida Jacksonville Ocala Sarasota Fort Myers
+site:setmore nail gmail from google|Georgia South Carolina Savannah Augusta Macon
+site:setmore barber gmail from google|Michigan Wisconsin Detroit Milwaukee Grand Rapids
+site:setmore barber gmail from google|North Carolina Greensboro Wilmington Asheville Durham
+site:setmore pet grooming gmail from google|Texas Florida Georgia Ohio
+site:setmore mobile dog grooming gmail from google|US
+site:setmore lash brows gmail from google|Georgia Tennessee Kentucky Alabama
+site:setmore hair salon gmail from google|Kentucky Tennessee West Virginia
+site:setmore barbershop gmail from google|Alabama Mississippi Louisiana
+site:setmore massage therapist gmail from google|Ohio Indiana Michigan Illinois
+site:setmore barbershop gmail from google|Ohio Pennsylvania Pittsburgh Toledo Dayton Erie
+site:setmore nails gmail from google|Missouri Kansas Oklahoma Arkansas

@@ -1,0 +1,180 @@
+{
+ "tz": "America/New_York",
+ "slug": "iris-charlotte-nails",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Iris Charlotte",
+ "h1": "Nail studio on Carmel Commons Boulevard, Charlotte",
+ "sub": "Dry e-file manicures and pedicures, hard gel and gel extensions in a private studio in South Charlotte. By appointment only. Book online.",
+ "cta": [
+  "Book online",
+  "https://irischarlotte.setmore.com/"
+ ],
+ "phone": "+16789863729",
+ "phone_disp": "(678) 986-3729",
+ "sms": true,
+ "email": "iris.studio.charlotte@gmail.com",
+ "instagram": "iris_charllote",
+ "address": "10722 Carmel Commons Blvd, Ste 440, Charlotte, NC 28226",
+ "area": "South Charlotte",
+ "rating": "5.0",
+ "reviews": "45",
+ "rating_src": "the booking page",
+ "hours": [
+  null,
+  null,
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "19:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page. Nail art is priced as a design add-on.",
+ "menu": [
+  [
+   "Manicures",
+   [
+    [
+     "Dry e-file manicure, no polish",
+     "50 min",
+     "$50"
+    ],
+    [
+     "Hard gel manicure with gel polish",
+     "1 hr 30 min",
+     "$75"
+    ],
+    [
+     "Hard gel manicure with gel polish and design",
+     "2 hr",
+     "$85"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Dry e-file pedicure, no polish",
+     "1 hr",
+     "$70"
+    ],
+    [
+     "Pedicure with gel polish",
+     "1 hr 30 min",
+     "$85"
+    ],
+    [
+     "Pedicure with gel polish and design",
+     "1 hr 30 min",
+     "$95"
+    ]
+   ]
+  ],
+  [
+   "Extensions",
+   [
+    [
+     "Hard gel extensions, short",
+     "2 hr 30 min",
+     "$90"
+    ],
+    [
+     "Hard gel extensions, medium",
+     "2 hr 30 min",
+     "$110"
+    ]
+   ]
+  ],
+  [
+   "Holiday offer",
+   [
+    [
+     "Mani and pedi combo, booked by January 15, 2027 (regular $160, no nail art)",
+     "3 hr",
+     "$140"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a service and time on the booking page."
+  ],
+  [
+   "Come to the studio",
+   "A private studio in South Charlotte with free parking."
+  ],
+  [
+   "Leave with neat nails",
+   "Careful dry e-file prep and gel that lasts."
+  ]
+ ],
+ "good": [
+  "Licensed North Carolina nail technician with over 5 years of experience.",
+  "Works by appointment only, in a private studio.",
+  "Men's nail services available."
+ ],
+ "faq": [
+  [
+   "Do you take walk-ins?",
+   "No. The studio works by appointment only."
+  ],
+  [
+   "Is there parking?",
+   "Yes, free parking."
+  ],
+  [
+   "What is a dry e-file manicure?",
+   "Cuticle and nail prep done with an electric file, without soaking."
+  ],
+  [
+   "Where is the studio?",
+   "10722 Carmel Commons Blvd, Suite 440, Charlotte, in the Ballantyne area."
+  ]
+ ],
+ "photos": [
+  "1610992015762-45dca7fa3a85",
+  "1604654894610-df63bc536371",
+  "1632345031435-8727f6897d53",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#6B4A5E",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Playfair+Display:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "She does beautiful, neat work and pays great attention to detail.",
+  "My nails look beautiful and the attention to detail was amazing.",
+  "Nails look and feel great!"
+ ]
+}
