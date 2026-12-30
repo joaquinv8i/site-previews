@@ -1,0 +1,293 @@
+{
+ "tz": "America/New_York",
+ "slug": "cici-nails-salon-spa-horseheads",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Cici Nails Salon & Spa",
+ "h1": "Nail salon on Lake Road, Horseheads",
+ "sub": "UV gel, gel and dip manicures, spa pedicures, nail art and waxing near Elmira. Appointments recommended. Book online.",
+ "cta": [
+  "Book online",
+  "https://cicinailssalonspa.setmore.com/"
+ ],
+ "phone": "+16077398877",
+ "phone_disp": "(607) 739-8877",
+ "sms": false,
+ "email": "songxinliang66@gmail.com",
+ "instagram": "",
+ "address": "3162 Lake Rd, Ste 3, Horseheads, NY 14845",
+ "area": "Horseheads",
+ "rating": "4.8",
+ "reviews": "163",
+ "rating_src": "Birdeye (Google reviews)",
+ "hours": [
+  [
+   "09:30",
+   "19:00"
+  ],
+  null,
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "18:30"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the salon's booking page.",
+ "menu": [
+  [
+   "UV gel",
+   [
+    [
+     "UV gel new set",
+     "1 hr",
+     "$65"
+    ],
+    [
+     "UV gel fill",
+     "1 hr",
+     "$50"
+    ],
+    [
+     "Add French",
+     "10 min",
+     "$10"
+    ]
+   ]
+  ],
+  [
+   "Manicures",
+   [
+    [
+     "Regular manicure",
+     "30 min",
+     "$20"
+    ],
+    [
+     "French manicure",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Gel manicure",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Gel French manicure",
+     "40 min",
+     "$40"
+    ],
+    [
+     "Dipping powder",
+     "1 hr",
+     "$40"
+    ],
+    [
+     "Dipping powder French",
+     "1 hr",
+     "$50"
+    ],
+    [
+     "Dipping powder with tips",
+     "1 hr",
+     "$50"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Regular spa pedicure",
+     "40 min",
+     "$40"
+    ],
+    [
+     "Lavender and lace spa",
+     "1 hr",
+     "$50"
+    ],
+    [
+     "Green tea spa",
+     "1 hr",
+     "$50"
+    ],
+    [
+     "Milk and honey spa",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "Mango spa pedicure",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "Lemon spa",
+     "1 hr",
+     "$70"
+    ]
+   ]
+  ],
+  [
+   "Add-ons",
+   [
+    [
+     "Ombre",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Chrome powder",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Cat eye",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Take off artificial nails",
+     "20 min",
+     "$15"
+    ]
+   ]
+  ],
+  [
+   "Kids",
+   [
+    [
+     "Polish manicure",
+     "15 min",
+     "$10"
+    ],
+    [
+     "Pedicure",
+     "20 min",
+     "$20"
+    ],
+    [
+     "Manicure and pedicure",
+     "30 min",
+     "$30"
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Eyebrows",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Lip",
+     "10 min",
+     "$8"
+    ],
+    [
+     "Chin",
+     "10 min",
+     "$12"
+    ],
+    [
+     "Full face",
+     "10 min",
+     "$25"
+    ],
+    [
+     "Underarm",
+     "10 min",
+     "$25"
+    ],
+    [
+     "Half leg",
+     "10 min",
+     "$30"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick your service on the booking page. Add removal or nail art when you book."
+  ],
+  [
+   "Come to Lake Road",
+   "Suite 3 at 3162 Lake Road, Horseheads."
+  ],
+  [
+   "Relax",
+   "Gel, dip or a spa pedicure, done with care."
+  ]
+ ],
+ "good": [
+  "Appointments are recommended.",
+  "Closed on Tuesdays.",
+  "Select removal and nail design when you book, so the right time is set aside."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "Appointments are recommended. Book online or call (607) 739-8877."
+  ],
+  [
+   "What do you specialize in?",
+   "UV gel nails, gel manicures, pedicures, dip powder and nail art."
+  ],
+  [
+   "Do you do kids' nails?",
+   "Yes. Kids' manicures start at $10 and pedicures at $20."
+  ],
+  [
+   "When are you open?",
+   "Monday and Wednesday to Saturday 9:30am to 7pm, Sunday 10am to 6:30pm. Closed Tuesday."
+  ]
+ ],
+ "photos": [
+  "1610992015762-45dca7fa3a85",
+  "1604654894610-df63bc536371",
+  "1632345031435-8727f6897d53",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Playfair+Display:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Quality work! Everyone here is good at what they do.",
+  "Making an appointment online was easy.",
+  "Wonderful job"
+ ]
+}

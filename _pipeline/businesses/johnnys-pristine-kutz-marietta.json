@@ -1,0 +1,148 @@
+{
+ "tz": "America/New_York",
+ "slug": "johnnys-pristine-kutz-marietta",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Johnnys Pristine Kutz",
+ "h1": "Barber in Marietta",
+ "sub": "Skin fades, modern cuts, beard work, hot towel straight-razor shaves and line-ups. By appointment, Monday to Saturday. Book online.",
+ "cta": [
+  "Book online",
+  "https://johnnyspristinekutz.setmore.com/"
+ ],
+ "phone": "+16789786104",
+ "phone_disp": "(678) 978-6104",
+ "sms": false,
+ "email": "navichoque82@gmail.com",
+ "instagram": "",
+ "address": "Marietta, GA. The exact address comes by text once you book.",
+ "area": "Marietta",
+ "rating": "5.0",
+ "reviews": "114",
+ "rating_src": "the booking page (Google reviews)",
+ "hours": [
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Cuts",
+   [
+    [
+     "Haircut, skin fade or modern cut",
+     "50 min",
+     "$40"
+    ],
+    [
+     "Haircut and beard, trim and razored edge",
+     "50 min",
+     "$50"
+    ],
+    [
+     "Haircut and beard with hot towel shave",
+     "1 hr",
+     "$60"
+    ]
+   ]
+  ],
+  [
+   "Quick",
+   [
+    [
+     "Line-up, trimmer and razor, beard line included",
+     "10 min",
+     "$25"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick Haircut, or Haircut and Beard if you want your beard done too."
+  ],
+  [
+   "Get the address",
+   "A confirmation text with the address comes once you book."
+  ],
+  [
+   "Fresh cut",
+   "A clean fade or modern cut and a sharp finish."
+  ]
+ ],
+ "good": [
+  "Want your beard done? Book Haircut and Beard, not Haircut.",
+  "The address is sent by text after you book.",
+  "Closed on Sundays."
+ ],
+ "faq": [
+  [
+   "Where are you?",
+   "In Marietta, GA. The exact address comes by text once you book."
+  ],
+  [
+   "Does a haircut include the beard?",
+   "No. Book Haircut and Beard ($50) or the hot towel shave option ($60)."
+  ],
+  [
+   "What is a line-up?",
+   "An edge-up with trimmer and razor, no clippers, with the beard line included. $25."
+  ],
+  [
+   "When are you open?",
+   "Monday to Saturday, 10am to 7pm."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f",
+  "1621605815971-fbc98d665033",
+  "1585747860715-2ba37e788b70"
+ ],
+ "pal": {
+  "bg": "#FAF7F2",
+  "ink": "#1C1917",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#7C2D12",
+  "on": "#FAF7F2",
+  "acc": "#9A3412"
+ },
+ "fonts": [
+  "DM+Serif+Display",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "DM Serif Display",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Great haircut and conversation, highly recommend Johnny.",
+  "Phenomenal haircut. Best cut I've had in a long time.",
+  "I received an excellent haircut and beard trim from Johnny!"
+ ]
+}

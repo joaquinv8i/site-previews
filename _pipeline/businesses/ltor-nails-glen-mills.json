@@ -1,0 +1,311 @@
+{
+ "tz": "America/New_York",
+ "slug": "ltor-nails-glen-mills",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "L'TOR Nails",
+ "h1": "Nail salon on Wilmington West Chester Pike, Glen Mills",
+ "sub": "Manicures, spa pedicures, acrylic, gel and dip, waxing, lash extensions and microblading. Open 7 days. Book online.",
+ "cta": [
+  "Book online",
+  "https://ltor.setmore.com/"
+ ],
+ "phone": "+16106750056",
+ "phone_disp": "(610) 675-0056",
+ "sms": false,
+ "email": "ltornails@gmail.com",
+ "instagram": "",
+ "address": "391 Wilmington W Chester Pike, Ste 9, Glen Mills, PA 19342",
+ "area": "Glen Mills",
+ "rating": "4.9",
+ "reviews": "379",
+ "rating_src": "the booking page (Google reviews)",
+ "hours": [
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "18:00"
+  ],
+  [
+   "10:00",
+   "17:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the salon's booking page. Some add-ons and waxing may vary.",
+ "menu": [
+  [
+   "Natural nails",
+   [
+    [
+     "Manicure",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Gel manicure",
+     "45 min",
+     "$34"
+    ],
+    [
+     "Express pedicure",
+     "30 min",
+     "$30"
+    ],
+    [
+     "Pedicure",
+     "40 min",
+     "$36"
+    ],
+    [
+     "Dream spa pedicure",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Gel pedicure",
+     "1 hr",
+     "$51"
+    ],
+    [
+     "Deluxe spa pedicure",
+     "50 min",
+     "$60"
+    ],
+    [
+     "L'TOR spa pedicure",
+     "1 hr",
+     "$70"
+    ]
+   ]
+  ],
+  [
+   "Artificial nails",
+   [
+    [
+     "Acrylic full set",
+     "1 hr",
+     "$44"
+    ],
+    [
+     "Acrylic refill",
+     "50 min",
+     "$33"
+    ],
+    [
+     "Liquid gel full set",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "Color dip full set",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "Dip manicure",
+     "1 hr",
+     "$50"
+    ],
+    [
+     "Pink and white gel full set",
+     "1 hr",
+     "$75"
+    ]
+   ]
+  ],
+  [
+   "Add-ons",
+   [
+    [
+     "French or American",
+     "10 min",
+     "$10"
+    ],
+    [
+     "Ombre color",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Gel color",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Gel color removal",
+     "15 min",
+     "$10"
+    ],
+    [
+     "Art design, from",
+     "10 min",
+     "$4"
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Eyebrows",
+     "10 min",
+     "$11"
+    ],
+    [
+     "Lip",
+     "5 min",
+     "$8"
+    ],
+    [
+     "Face",
+     "25 min",
+     "$55"
+    ],
+    [
+     "Under arms",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Half legs",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Brazilian, may vary",
+     "50 min",
+     "$65"
+    ]
+   ]
+  ],
+  [
+   "Kids under 11",
+   [
+    [
+     "Manicure",
+     "20 min",
+     "$14"
+    ],
+    [
+     "Pedicure",
+     "20 min",
+     "$26"
+    ],
+    [
+     "Gel color",
+     "10 min",
+     "$13"
+    ]
+   ]
+  ],
+  [
+   "Lashes and brows",
+   [
+    [
+     "Classic lash full set",
+     "1 hr 40 min",
+     "$170"
+    ],
+    [
+     "Volume lash full set",
+     "2 hr",
+     "$200"
+    ],
+    [
+     "Microblading consultation",
+     "40 min",
+     "$50"
+    ],
+    [
+     "Eyebrow microblading, two sessions",
+     "2 hr",
+     "$550"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Choose a service and time on the booking page."
+  ],
+  [
+   "Come to Suite 9",
+   "391 Wilmington West Chester Pike, Glen Mills."
+  ],
+  [
+   "Walk out polished",
+   "Nails, brows or lashes, done with attention to detail."
+  ]
+ ],
+ "good": [
+  "Cancelling or moving within 2 hours of your time? Call the salon.",
+  "Microblading includes the first and second session. New clients pay a $100 non-refundable deposit.",
+  "Open 7 days a week."
+ ],
+ "faq": [
+  [
+   "Are you open on Sunday?",
+   "Yes, 10am to 5pm. Monday to Friday 9:30am to 7pm, Saturday 9:30am to 6pm."
+  ],
+  [
+   "Do you do lash extensions?",
+   "Yes. Classic full sets are $170 and volume full sets $200, with refills available."
+  ],
+  [
+   "How much is microblading?",
+   "$550 for eyebrow microblading, including two sessions. Consultations are $50."
+  ],
+  [
+   "How do I cancel?",
+   "Within 2 hours of your appointment, call (610) 675-0056."
+  ]
+ ],
+ "photos": [
+  "1632345031435-8727f6897d53",
+  "1604654894610-df63bc536371",
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#4A1D3F",
+  "soft": "#6B4A5E",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FDF2F8",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Cormorant+Garamond:wght@600;700",
+  "Montserrat:wght@400;500;600"
+ ],
+ "hfont": "Cormorant Garamond",
+ "bfont": "Montserrat",
+ "radius": "0",
+ "quotes": [
+  "Very clean and orderly shop, staff is kind & friendly.",
+  "Absolutely the best nail salon I have been to.",
+  "I get a gel manicure and it’s lasts so long."
+ ]
+}

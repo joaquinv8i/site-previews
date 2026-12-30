@@ -1,0 +1,261 @@
+{
+ "tz": "America/Detroit",
+ "slug": "28-nails-spa-kentwood",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "28 Nails Spa",
+ "h1": "Nail salon on 28th Street, Kentwood",
+ "sub": "Pedicures, gel and regular manicures, Gel X, builder gel, acrylic and dip powder on 28th Street SE. Open 7 days. Book online.",
+ "cta": [
+  "Book online",
+  "https://28nailsllc.setmore.com/"
+ ],
+ "phone": "+16165912549",
+ "phone_disp": "(616) 591-2549",
+ "sms": false,
+ "email": "28nailsllc@gmail.com",
+ "instagram": "",
+ "address": "2929 28th St SE, Grand Rapids, MI 49512",
+ "area": "Kentwood",
+ "rating": "4.7",
+ "reviews": "406",
+ "rating_src": "the booking page (Google reviews)",
+ "hours": [
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "11:00",
+   "16:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the salon's booking page. Prices may change, so check when you book.",
+ "menu": [
+  [
+   "Pedicures",
+   [
+    [
+     "Basic pedicure",
+     "30 min",
+     "$37"
+    ],
+    [
+     "Jelly pedicure",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Hot stone pedicure",
+     "45 min",
+     "$50"
+    ],
+    [
+     "Organic pedicure",
+     "45 min",
+     "$55"
+    ],
+    [
+     "Signature pedicure, with hot stones and paraffin",
+     "1 hr",
+     "$65"
+    ]
+   ]
+  ],
+  [
+   "Pedicure add-ons",
+   [
+    [
+     "Hot stones",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Paraffin wax",
+     "15 min",
+     "$10"
+    ],
+    [
+     "Gel polish",
+     "15 min",
+     "$13"
+    ],
+    [
+     "Acrylic or gel on 10 toes",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Acrylic or gel on 2 big toes",
+     "15 min",
+     "$20"
+    ]
+   ]
+  ],
+  [
+   "Manicures",
+   [
+    [
+     "Regular polish manicure",
+     "30 min",
+     "$25"
+    ],
+    [
+     "Gel polish manicure",
+     "45 min",
+     "$35"
+    ]
+   ]
+  ],
+  [
+   "Enhancements",
+   [
+    [
+     "Gel X new set",
+     "45 min",
+     "$65"
+    ],
+    [
+     "Builder gel new set",
+     "45 min",
+     "$56"
+    ],
+    [
+     "Acrylic or gel new set",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "Acrylic or gel refill",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Dip powder",
+     "1 hr",
+     "$45"
+    ]
+   ]
+  ],
+  [
+   "Nail add-ons",
+   [
+    [
+     "French tip gel",
+     "15 min",
+     "$10"
+    ],
+    [
+     "Deep French tip",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Chrome",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Cat eye gel",
+     "15 min",
+     "$10"
+    ],
+    [
+     "Ombre",
+     "15 min",
+     "$10"
+    ],
+    [
+     "Manicure",
+     "15 min",
+     "$15"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Choose a service and a time on the booking page."
+  ],
+  [
+   "Come to 28th Street",
+   "2929 28th St SE, in Kentwood."
+  ],
+  [
+   "Sit back",
+   "A clean station and an experienced technician."
+  ]
+ ],
+ "good": [
+  "Tools and equipment are cleaned and sterilized to strict standards.",
+  "Call to ask for a specific technician.",
+  "No-shows without notice are charged the full service price."
+ ],
+ "faq": [
+  [
+   "Are you open on Sunday?",
+   "Yes, 11am to 4pm. Monday to Saturday 9:30am to 7pm."
+  ],
+  [
+   "Which pedicure includes hot stones?",
+   "The Signature pedicure ($65) includes hot stones and paraffin. Hot stones can also be added to any pedicure."
+  ],
+  [
+   "Can I request a technician?",
+   "Yes. Call (616) 591-2549 to ask for one."
+  ],
+  [
+   "Do you do Gel X?",
+   "Yes. A Gel X new set is $65."
+  ]
+ ],
+ "photos": [
+  "1632345031435-8727f6897d53",
+  "1610992015762-45dca7fa3a85",
+  "1775500835259-d3b3f6d6e2f2",
+  "1604654894610-df63bc536371"
+ ],
+ "pal": {
+  "bg": "#ECFEFF",
+  "ink": "#164E63",
+  "soft": "#475569",
+  "line": "#A5F3FC",
+  "brand": "#0E7490",
+  "on": "#FFFFFF",
+  "acc": "#047857"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "Never disappoints on the nails or toes.",
+  "Such a great experience!! Highly recommend..",
+  "And you can’t beat the prices especially for the work she does."
+ ]
+}
