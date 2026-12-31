@@ -1,0 +1,327 @@
+{
+ "tz": "America/New_York",
+ "slug": "nail-spa-2-jacksonville",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Nail Spa 2",
+ "h1": "Nail salon on Beach Boulevard, Jacksonville",
+ "sub": "Acrylic, dip and gel nails, spa pedicures, waxing and facials in Hodges Station. Walk-ins welcome. Book online.",
+ "cta": [
+  "Book online",
+  "https://nailspa2.setmore.com/"
+ ],
+ "phone": "+19048217821",
+ "phone_disp": "(904) 821-7821",
+ "sms": false,
+ "email": "roinuum@gmail.com",
+ "instagram": "",
+ "address": "13529 Beach Blvd, Suite 303A, Jacksonville, FL 32224",
+ "area": "Jacksonville",
+ "rating": "4.8",
+ "reviews": "369",
+ "rating_src": "the booking page (Google reviews)",
+ "hours": [
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the salon's booking page. Prices marked from can go up with length or design.",
+ "menu": [
+  [
+   "Nails",
+   [
+    [
+     "Manicure",
+     null,
+     "$20"
+    ],
+    [
+     "Luxury manicure",
+     null,
+     "$50"
+    ],
+    [
+     "Acrylic full set",
+     null,
+     "$40"
+    ],
+    [
+     "Acrylic full set with gel",
+     null,
+     "$55"
+    ],
+    [
+     "Acrylic fill",
+     null,
+     "$30"
+    ],
+    [
+     "Gel fill",
+     null,
+     "$45"
+    ],
+    [
+     "Color full set",
+     null,
+     "$55"
+    ],
+    [
+     "Dip powder",
+     null,
+     "$45"
+    ],
+    [
+     "Dip with tips",
+     null,
+     "$50"
+    ],
+    [
+     "Dip pink and white",
+     null,
+     "$55"
+    ],
+    [
+     "Acrylic pink and white",
+     null,
+     "$65"
+    ],
+    [
+     "Ombre pink and white",
+     null,
+     "$65"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Deluxe spa pedicure",
+     null,
+     "$35"
+    ],
+    [
+     "Special hot stone pedicure",
+     null,
+     "$45"
+    ],
+    [
+     "Voesh pedicure",
+     null,
+     "$55"
+    ],
+    [
+     "Collagen luxury spa pedicure",
+     null,
+     "$65"
+    ],
+    [
+     "Nail Spa II secret pedicure",
+     null,
+     "$80"
+    ],
+    [
+     "Detox spa pedicure",
+     null,
+     "$100"
+    ]
+   ]
+  ],
+  [
+   "Add-ons and extras",
+   [
+    [
+     "Chrome",
+     null,
+     "$10"
+    ],
+    [
+     "Shape",
+     null,
+     "$5"
+    ],
+    [
+     "French tip, from",
+     null,
+     "$5"
+    ],
+    [
+     "Design, from",
+     null,
+     "$8"
+    ],
+    [
+     "Gel polish extra",
+     null,
+     "$15"
+    ],
+    [
+     "Polish change, hands",
+     null,
+     "$10"
+    ],
+    [
+     "Polish change, toes",
+     null,
+     "$15"
+    ],
+    [
+     "Acrylic removal",
+     null,
+     "$15"
+    ],
+    [
+     "Gel removal",
+     null,
+     "$10"
+    ],
+    [
+     "Kids manicure or pedicure, under 10",
+     null,
+     "$30"
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Eyebrows",
+     null,
+     "$15"
+    ],
+    [
+     "Lip",
+     null,
+     "$8"
+    ],
+    [
+     "Chin",
+     null,
+     "$9"
+    ],
+    [
+     "Full face, from",
+     null,
+     "$40"
+    ],
+    [
+     "Underarms",
+     null,
+     "$20"
+    ],
+    [
+     "Half leg",
+     null,
+     "$30"
+    ],
+    [
+     "Full leg",
+     null,
+     "$60"
+    ],
+    [
+     "Back",
+     null,
+     "$60"
+    ]
+   ]
+  ],
+  [
+   "Facial",
+   [
+    [
+     "Facial massage",
+     "1 hr",
+     "$140"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book or walk in",
+   "Walk-ins are welcome. Booking ahead is recommended."
+  ],
+  [
+   "Find us in Hodges Station",
+   "Suite 303A on Beach Boulevard."
+  ],
+  [
+   "Leave refreshed",
+   "Nails, pedicure, waxing or a facial."
+  ]
+ ],
+ "good": [
+  "Walk-ins welcome, appointments recommended.",
+  "Credit cards accepted.",
+  "Closed Sundays."
+ ],
+ "faq": [
+  [
+   "Do I need an appointment?",
+   "No, walk-ins are welcome. Booking online is recommended so you get the time you want."
+  ],
+  [
+   "When are you open?",
+   "Monday to Saturday, 9:30am to 7pm. Closed Sunday."
+  ],
+  [
+   "How much is an acrylic full set?",
+   "$40, or $55 with gel. Fills are $30."
+  ],
+  [
+   "Do you take cards?",
+   "Yes, credit cards are accepted."
+  ]
+ ],
+ "photos": [
+  "1632345031435-8727f6897d53",
+  "1604654894610-df63bc536371",
+  "1775500835259-d3b3f6d6e2f2",
+  "1610992015762-45dca7fa3a85"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#500724",
+  "soft": "#475569",
+  "line": "#FBCFE8",
+  "brand": "#831843",
+  "on": "#FFFFFF",
+  "acc": "#BE185D"
+ },
+ "fonts": [
+  "Playfair+Display:wght@600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Great pedicure! The service was excellent, and the massage was so relaxing. Highly recommend!",
+  "Nu did a great job with my acrylic nails and she was very kind and talkative"
+ ]
+}

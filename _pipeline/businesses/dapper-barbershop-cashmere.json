@@ -1,0 +1,160 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "dapper-barbershop-cashmere",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Dapper Barbershop",
+ "h1": "Barbershop on Cottage Avenue, Cashmere",
+ "sub": "Traditional haircuts with a hot lather neck shave, fades, beard trims, senior and kids cuts. Monday to Friday. Book online.",
+ "cta": [
+  "Book online",
+  "https://dapperbarbershop.setmore.com/"
+ ],
+ "phone": "+15093808449",
+ "phone_disp": "(509) 380-8449",
+ "sms": false,
+ "email": "dapperbarbershop2019@gmail.com",
+ "instagram": "dapper_barbershop_cashmere",
+ "address": "122 1/2 Cottage Ave, Cashmere, WA 98815",
+ "area": "Cashmere",
+ "rating": "4.9",
+ "reviews": "50",
+ "rating_src": "the booking page (Google reviews)",
+ "hours": [
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  null,
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the booking page. Every service includes a hot lather neck shave, except beard trims and buzz cuts.",
+ "menu": [
+  [
+   "Cuts",
+   [
+    [
+     "Regular haircut",
+     null,
+     "$30"
+    ],
+    [
+     "Skin fade or taper",
+     null,
+     "$35"
+    ],
+    [
+     "Haircut and beard trim",
+     null,
+     "$43"
+    ],
+    [
+     "Buzz cut or mustache trim",
+     null,
+     "$15"
+    ],
+    [
+     "Senior cut, 60 and older",
+     null,
+     "$20"
+    ],
+    [
+     "Kids cut, ages 2 to 12",
+     null,
+     "$25"
+    ]
+   ]
+  ],
+  [
+   "Beard",
+   [
+    [
+     "Beard trim, clippers and scissors",
+     null,
+     "$17"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a cut and a time on the booking page."
+  ],
+  [
+   "Come to Cottage Avenue",
+   "122 1/2 Cottage Ave, Cashmere."
+  ],
+  [
+   "Finish with a hot lather shave",
+   "Included with most services."
+  ]
+ ],
+ "good": [
+  "Hot lather neck shave included with every service except beard trims and buzz cuts.",
+  "Seniors 60 and older pay $20.",
+  "Open Monday to Friday, 8am to 5pm."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Monday to Friday, 8am to 5pm. Closed weekends."
+  ],
+  [
+   "How much is a haircut?",
+   "A regular haircut is $30. A skin fade or taper is $35."
+  ],
+  [
+   "Do you cut kids hair?",
+   "Yes, kids cuts for ages 2 to 12 are $25."
+  ],
+  [
+   "Is there a senior price?",
+   "Yes, $20 for 60 and older."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1647140655214-e4a2d914971f",
+  "1621605815971-fbc98d665033",
+  "1585747860715-2ba37e788b70"
+ ],
+ "pal": {
+  "bg": "#FAF7F2",
+  "ink": "#1C1917",
+  "soft": "#57534E",
+  "line": "#E7E5E4",
+  "brand": "#7C2D12",
+  "on": "#FAF7F2",
+  "acc": "#9A3412"
+ },
+ "fonts": [
+  "DM+Serif+Display",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "DM Serif Display",
+ "bfont": "Work Sans",
+ "radius": "0",
+ "quotes": [
+  "Great haircut, really good conversation, nice experience. Highly recommended.",
+  "Best haircut I've had in years, Gilbert is doctor and scholar!",
+  "Gilbert is a master of his craft and yet charges reasonable prices."
+ ]
+}

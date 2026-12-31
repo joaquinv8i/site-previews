@@ -1,0 +1,266 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "u-yi-lash-nail-south-el-monte",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "U Yi Lash & Nail",
+ "h1": "Lash studio on Garvey Avenue, South El Monte",
+ "sub": "Classic, volume and hybrid lash extensions, refills, skincare and nails. Open 7 days. Book online.",
+ "cta": [
+  "Book online",
+  "https://uyibeauty.setmore.com/"
+ ],
+ "phone": "+16264238716",
+ "phone_disp": "(626) 423-8716",
+ "sms": false,
+ "email": "xuemjun1995@gmail.com",
+ "instagram": "uyilashandnail",
+ "address": "9661 Garvey Ave, South El Monte, CA 91733",
+ "area": "South El Monte",
+ "rating": "4.6",
+ "reviews": "27",
+ "rating_src": "the booking page (Google reviews)",
+ "hours": [
+  [
+   "10:00",
+   "18:30"
+  ],
+  [
+   "10:00",
+   "18:30"
+  ],
+  [
+   "10:00",
+   "18:30"
+  ],
+  [
+   "10:00",
+   "18:30"
+  ],
+  [
+   "10:00",
+   "18:30"
+  ],
+  [
+   "10:00",
+   "18:30"
+  ],
+  [
+   "10:00",
+   "18:30"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the studio's booking page.",
+ "menu": [
+  [
+   "Full sets",
+   [
+    [
+     "Classic",
+     "1 hr",
+     "$59"
+    ],
+    [
+     "Flat or 2 tips",
+     "1 hr",
+     "$69"
+    ],
+    [
+     "2D volume",
+     "1 hr",
+     "$69"
+    ],
+    [
+     "3D to 4D volume",
+     "1 hr",
+     "$79"
+    ],
+    [
+     "6D volume",
+     "1 hr 30 min",
+     "$99"
+    ],
+    [
+     "Hybrid or wispy",
+     "1 hr 30 min",
+     "$109"
+    ],
+    [
+     "9D volume",
+     "1 hr 30 min",
+     "$119"
+    ],
+    [
+     "Design set",
+     "1 hr 40 min",
+     "$129"
+    ],
+    [
+     "Mega volume",
+     "1 hr 40 min",
+     "$139"
+    ],
+    [
+     "Fix within 3 days, new sets only",
+     "30 min",
+     "Free"
+    ]
+   ]
+  ],
+  [
+   "Classic refills",
+   [
+    [
+     "1 week",
+     "30 min",
+     "$20"
+    ],
+    [
+     "2 weeks",
+     "30 min",
+     "$35"
+    ],
+    [
+     "3 weeks",
+     "35 min",
+     "$45"
+    ],
+    [
+     "4 weeks",
+     "40 min",
+     "$55"
+    ],
+    [
+     "5 weeks",
+     "50 min",
+     "$59"
+    ]
+   ]
+  ],
+  [
+   "2D volume refills",
+   [
+    [
+     "1 week",
+     "30 min",
+     "$40"
+    ],
+    [
+     "2 weeks",
+     "30 min",
+     "$50"
+    ],
+    [
+     "3 weeks",
+     "30 min",
+     "$60"
+    ],
+    [
+     "4 weeks",
+     "30 min",
+     "$70"
+    ],
+    [
+     "5 weeks",
+     "30 min",
+     "$79"
+    ]
+   ]
+  ],
+  [
+   "3D to 4D volume refills",
+   [
+    [
+     "1 week",
+     "30 min",
+     "$45"
+    ],
+    [
+     "2 weeks",
+     "30 min",
+     "$60"
+    ],
+    [
+     "3 weeks",
+     "30 min",
+     "$70"
+    ],
+    [
+     "4 weeks",
+     "30 min",
+     "$80"
+    ],
+    [
+     "5 weeks",
+     "30 min",
+     "$89"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a lash set or refill and a time."
+  ],
+  [
+   "Come to Garvey Avenue",
+   "Plenty of parking in the plaza."
+  ],
+  [
+   "Free fix",
+   "New sets get a free fix within 3 days."
+  ]
+ ],
+ "good": [
+  "New lash sets come with a free fix within 3 days.",
+  "The studio uses Magnolia Orchid skincare products.",
+  "Open 7 days, 10am to 6:30pm."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Every day, 10am to 6:30pm."
+  ],
+  [
+   "How much is a classic full set?",
+   "$59, about 1 hour. Volume sets start at $69."
+  ],
+  [
+   "How often should I get a refill?",
+   "It is up to you. Classic refills are $20 at 1 week and $55 at 4 weeks."
+  ],
+  [
+   "Is there parking?",
+   "Yes, there is a lot of parking in the plaza."
+  ]
+ ],
+ "photos": [
+  "1589710751893-f9a6770ad71b",
+  "1772236617396-2f8460293c07",
+  "1770999086860-143f54adf01b",
+  "1639629509821-c54cdd984227"
+ ],
+ "pal": {
+  "bg": "#FAFAFA",
+  "ink": "#18181B",
+  "soft": "#52525B",
+  "line": "#E4E4E7",
+  "brand": "#18181B",
+  "on": "#FFFFFF",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Archivo:wght@500;600;700",
+  "Space+Grotesk:wght@400;500;600"
+ ],
+ "hfont": "Archivo",
+ "bfont": "Space Grotesk",
+ "radius": "0",
+ "quotes": [
+  "The owner is very friendly and very accommodating.",
+  "Close by, a lot of parking in the plaza, and lash work is exceptional.",
+  "Every visit has been amazing."
+ ]
+}

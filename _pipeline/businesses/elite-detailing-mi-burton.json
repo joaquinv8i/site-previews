@@ -1,0 +1,268 @@
+{
+ "tz": "America/Detroit",
+ "slug": "elite-detailing-mi-burton",
+ "kind": "service",
+ "book_h": null,
+ "name": "Elite Detailing MI",
+ "h1": "Car detailing in Burton, mobile or at the shop",
+ "sub": "Exterior, interior and full details for cars, trucks, SUVs and larger vehicles. We come to you, or drop off at the Burton shop. Book online.",
+ "cta": [
+  "Book online",
+  "https://elitedetailingmi.setmore.com/"
+ ],
+ "phone": "+18108740231",
+ "phone_disp": "(810) 874-0231",
+ "sms": false,
+ "email": "elitedetailingmi@gmail.com",
+ "instagram": "",
+ "address": "Shop: G-3460 S Saginaw St, Burton, MI 48529. Mobile service also available.",
+ "area": "Burton",
+ "rating": "4.9",
+ "reviews": "40",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "09:00",
+   "17:00"
+  ],
+  [
+   "10:00",
+   "15:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page. Drop-off at the shop costs less than mobile.",
+ "menu": [
+  [
+   "Mobile, cars",
+   [
+    [
+     "Express exterior",
+     "30 min",
+     "$45"
+    ],
+    [
+     "Express interior",
+     "2 hr",
+     "$100"
+    ],
+    [
+     "Exclusive detail",
+     "2 hr 30 min",
+     "$175"
+    ],
+    [
+     "Elite detail",
+     "4 hr",
+     "$250"
+    ]
+   ]
+  ],
+  [
+   "Mobile, trucks and SUVs",
+   [
+    [
+     "Express exterior",
+     "45 min",
+     "$55"
+    ],
+    [
+     "Express interior",
+     "2 hr 30 min",
+     "$115"
+    ],
+    [
+     "Exclusive detail",
+     "3 hr",
+     "$225"
+    ],
+    [
+     "Elite detail",
+     "5 hr",
+     "$300"
+    ]
+   ]
+  ],
+  [
+   "Mobile, XL vehicles",
+   [
+    [
+     "Express exterior",
+     "1 hr",
+     "$65"
+    ],
+    [
+     "Express interior",
+     "2 hr 45 min",
+     "$130"
+    ],
+    [
+     "Exclusive detail",
+     "3 hr 30 min",
+     "$275"
+    ],
+    [
+     "Elite detail",
+     "6 hr",
+     "$350"
+    ]
+   ]
+  ],
+  [
+   "Drop-off, cars",
+   [
+    [
+     "Express exterior",
+     "30 min",
+     "$35"
+    ],
+    [
+     "Express interior",
+     "2 hr",
+     "$85"
+    ],
+    [
+     "Exclusive detail",
+     "2 hr 30 min",
+     "$150"
+    ],
+    [
+     "Elite detail",
+     "4 hr",
+     "$225"
+    ]
+   ]
+  ],
+  [
+   "Drop-off, trucks and SUVs",
+   [
+    [
+     "Express exterior",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Express interior",
+     "2 hr 30 min",
+     "$100"
+    ],
+    [
+     "Exclusive detail",
+     "3 hr",
+     "$200"
+    ],
+    [
+     "Elite detail",
+     "5 hr",
+     "$275"
+    ]
+   ]
+  ],
+  [
+   "Drop-off, XL vehicles",
+   [
+    [
+     "Express exterior",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "Express interior",
+     "2 hr 45 min",
+     "$115"
+    ],
+    [
+     "Exclusive detail",
+     "3 hr 30 min",
+     "$250"
+    ],
+    [
+     "Elite detail",
+     "6 hr",
+     "$325"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Pick a package, your vehicle size, mobile or drop-off."
+  ],
+  [
+   "We come to you, or you drop off",
+   "The Burton shop handles work that needs a controlled space."
+  ],
+  [
+   "Drive away clean",
+   "Inside, outside or both."
+  ]
+ ],
+ "good": [
+  "Mobile service or drop-off at the shop on S Saginaw St, Burton.",
+  "The shop handles paint correction, ceramic coatings and oxidation removal.",
+  "Please read the booking policy before you book."
+ ],
+ "faq": [
+  [
+   "Do you come to me?",
+   "Yes. Mobile detailing comes to your location. You can also drop off at the Burton shop."
+  ],
+  [
+   "How much is a full detail?",
+   "The Elite detail for a car is $250 mobile or $225 at the shop."
+  ],
+  [
+   "Do you do trucks and SUVs?",
+   "Yes, plus XL vehicles. Prices are listed for each size."
+  ],
+  [
+   "When are you open?",
+   "Monday to Friday 9am to 5pm, Saturday 10am to 3pm. Closed Sunday."
+  ]
+ ],
+ "photos": [
+  "1761312834150-4beefff097a7",
+  "1780558852670-3f49298ecc1f",
+  "1633014041037-f5446fb4ce99",
+  "1708805282683-50a060eba80f"
+ ],
+ "pal": {
+  "bg": "#F8FAFC",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E2E8F0",
+  "brand": "#1E3A8A",
+  "on": "#FFFFFF",
+  "acc": "#B45309"
+ },
+ "fonts": [
+  "Outfit:wght@600;700",
+  "Work+Sans:wght@400;500;600"
+ ],
+ "hfont": "Outfit",
+ "bfont": "Work Sans",
+ "radius": "8px",
+ "quotes": [
+  "My car looks & smells new! Excellent work!",
+  "They made my car look brand new!",
+  "You won't be sorry with his service."
+ ]
+}

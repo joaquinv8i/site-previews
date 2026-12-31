@@ -1,0 +1,338 @@
+{
+ "tz": "America/New_York",
+ "slug": "godwin-nail-spa-ridgewood",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Godwin Nail and Spa",
+ "h1": "Nail salon on Godwin Avenue, Ridgewood",
+ "sub": "Manicures, gel and Gel-X, spa pedicures, waxing and back rubs. Open Monday to Saturday. Book online.",
+ "cta": [
+  "Book online",
+  "https://godwinnailandspa4307.setmore.com/"
+ ],
+ "phone": "+12014444455",
+ "phone_disp": "(201) 444-4455",
+ "sms": false,
+ "email": "godwinridgewood@gmail.com",
+ "instagram": "",
+ "address": "83 B Godwin Ave, Ridgewood, NJ 07450",
+ "area": "Ridgewood",
+ "rating": "4.8",
+ "reviews": "294",
+ "rating_src": "the booking page (Google reviews)",
+ "hours": [
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:30",
+   "19:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the salon's booking page.",
+ "menu": [
+  [
+   "Manicures",
+   [
+    [
+     "Manicure",
+     "30 min",
+     "$20"
+    ],
+    [
+     "Dazzle Dry manicure",
+     "35 min",
+     "$30"
+    ],
+    [
+     "Gel manicure",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Hard gel manicure",
+     "45 min",
+     "$55"
+    ],
+    [
+     "Powder gel manicure",
+     "1 hr",
+     "$60"
+    ],
+    [
+     "Gel-X extension",
+     "1 hr 10 min",
+     "$75"
+    ],
+    [
+     "Gel fill-in",
+     "1 hr 10 min",
+     "$70"
+    ],
+    [
+     "Manicure with spa",
+     "50 min",
+     "$60"
+    ],
+    [
+     "Gel manicure with spa",
+     "1 hr",
+     "$80"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Regular pedicure",
+     "40 min",
+     "$35"
+    ],
+    [
+     "Dazzle Dry pedicure",
+     "45 min",
+     "$45"
+    ],
+    [
+     "Gel pedicure",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "Callus pedicure",
+     "50 min",
+     "$55"
+    ],
+    [
+     "The husband pedicure",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "Spa pedicure",
+     "1 hr 10 min",
+     "$85"
+    ],
+    [
+     "Premium massage spa pedicure",
+     "1 hr 20 min",
+     "$100"
+    ],
+    [
+     "Timeless 24K gold spa pedicure",
+     "1 hr 35 min",
+     "$120"
+    ]
+   ]
+  ],
+  [
+   "Combos",
+   [
+    [
+     "Regular manicure and pedicure",
+     "1 hr 10 min",
+     "$55"
+    ],
+    [
+     "Gel manicure and regular pedicure",
+     "1 hr 30 min",
+     "$80"
+    ],
+    [
+     "Gel manicure and gel pedicure",
+     "1 hr 40 min",
+     "$105"
+    ],
+    [
+     "Spa manicure and spa pedicure",
+     "2 hr 10 min",
+     "$140"
+    ]
+   ]
+  ],
+  [
+   "Kids 12 and under",
+   [
+    [
+     "Kids pedicure",
+     "25 min",
+     "$30"
+    ],
+    [
+     "Kids manicure and pedicure",
+     "40 min",
+     "$40"
+    ],
+    [
+     "Kids spa manicure and pedicure",
+     "1 hr",
+     "$60"
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Eyebrows",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Lip",
+     "10 min",
+     "$15"
+    ],
+    [
+     "Chin",
+     "10 min",
+     "$15"
+    ],
+    [
+     "Brow, lip and chin",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Full face",
+     "35 min",
+     "$60"
+    ],
+    [
+     "Underarms",
+     "15 min",
+     "$20"
+    ],
+    [
+     "Bikini",
+     "30 min",
+     "$45"
+    ],
+    [
+     "Brazilian bikini",
+     "50 min",
+     "$85"
+    ],
+    [
+     "Half leg",
+     "30 min",
+     "$40"
+    ],
+    [
+     "Full leg",
+     "1 hr 15 min",
+     "$80"
+    ]
+   ]
+  ],
+  [
+   "Back rub",
+   [
+    [
+     "10 minutes",
+     "10 min",
+     "$15"
+    ],
+    [
+     "15 minutes",
+     "15 min",
+     "$20"
+    ],
+    [
+     "20 minutes",
+     "20 min",
+     "$30"
+    ],
+    [
+     "30 minutes",
+     "35 min",
+     "$40"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book online",
+   "Choose a service and a time on the booking page."
+  ],
+  [
+   "Come to Godwin Avenue",
+   "83 B Godwin Ave, Ridgewood."
+  ],
+  [
+   "Relax",
+   "Add a back rub or extra massage time if you like."
+  ]
+ ],
+ "good": [
+  "There is a $20 fee for no-shows or last-minute cancellations.",
+  "Appointment times and technicians can change depending on availability.",
+  "Closed Sundays."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Monday to Friday 9:30am to 7pm, Saturday 9am to 6pm. Closed Sunday."
+  ],
+  [
+   "Do you do Gel-X?",
+   "Yes. A Gel-X extension set is $75 and takes about 70 minutes."
+  ],
+  [
+   "Do you have kids services?",
+   "Yes, for kids 12 and under. A kids pedicure is $30."
+  ],
+  [
+   "What if I need to cancel?",
+   "Please let the salon know early. No-shows and last-minute cancellations have a $20 fee."
+  ]
+ ],
+ "photos": [
+  "1610992015762-45dca7fa3a85",
+  "1632345031435-8727f6897d53",
+  "1604654894610-df63bc536371",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#ECFEFF",
+  "ink": "#164E63",
+  "soft": "#475569",
+  "line": "#A5F3FC",
+  "brand": "#0E7490",
+  "on": "#FFFFFF",
+  "acc": "#047857"
+ },
+ "fonts": [
+  "Lora:wght@500;600;700",
+  "Raleway:wght@400;500;600"
+ ],
+ "hfont": "Lora",
+ "bfont": "Raleway",
+ "radius": "0",
+ "quotes": [
+  "I had a wonderful pedicure by Jane.",
+  "Hannah is an absolute nail artist!",
+  "She is the very best in her field."
+ ]
+}
