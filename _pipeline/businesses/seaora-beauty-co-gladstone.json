@@ -1,0 +1,59 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "seaora-beauty-co-gladstone",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Seaora Beauty Co",
+ "h1": "Nail and skin studio on Princeton Avenue, Gladstone",
+ "sub": "Russian and structured gel manicures, Gel-X, dip, pedicures, facials, brows and scalp treatments. Book online.",
+ "cta": ["Book online", "https://seaorabeautyco.setmore.com/"],
+ "phone": "+15416690704",
+ "phone_disp": "(541) 669-0704",
+ "sms": false,
+ "email": "helloseaorabeauty@gmail.com",
+ "instagram": "seaorabeautyco",
+ "address": "250 Princeton Ave, Ste 201, Gladstone, OR 97027",
+ "area": "Gladstone, OR",
+ "rating": "5.0",
+ "reviews": "36",
+ "rating_src": "the booking page",
+ "hours": [null, ["10:00","17:00"], ["09:00","18:00"], ["09:00","18:00"], ["09:00","17:00"], ["10:00","14:00"], null],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the studio's booking page. Prices marked from can go up with length or detail.",
+ "menu": [
+  ["Manicures", [["Classic gel manicure", "1 hr", "from $65"], ["Dip manicure", "1 hr", "from $65"], ["Structured gel manicure", "1 hr 30 min", "from $75"], ["Russian manicure", "1 hr 30 min", "from $100"]]],
+  ["Extensions and fills", [["Gel-X extensions", "1 hr 30 min", "from $85"], ["Customized nail extensions", "1 hr 30 min", "from $105"], ["Gel and extension fill", "1 hr 30 min", "from $70"], ["Nail repair, per nail", "15 min", "from $15"]]],
+  ["Nail art and finishes", [["Refined detail, per nail", "15 min", "$3"], ["Curated design, per nail", "20 min", "$5"], ["Editorial art, per nail", "30 min", "from $8"], ["Chrome finish, full set", "15 min", "$15"], ["Cat-eye finish, full set", "30 min", "$25"], ["French finish, full set", "30 min", "$25"], ["Medium length", "10 min", "$5"], ["Non-square shape", "10 min", "$5"]]],
+  ["Pedicures", [["Signature pedicure", "1 hr", "from $75"], ["Sacred foot and calf ritual", "1 hr", "$105"]]],
+  ["Facials", [["House facial", "1 hr", "$125"], ["Lymphatic flow facial", "1 hr", "$145"], ["Hydrate and renew facial", "1 hr", "$150"], ["Dermaplane facial", "1 hr 30 min", "$165"], ["Nano facial", "1 hr 30 min", "$185"]]],
+  ["Brows and waxing", [["Lip wax", "10 min", "$16"], ["Brow shaping", "15 min", "$25"], ["Brow and lip", "20 min", "$36"], ["Eyebrow tinting", "30 min", "$35"], ["Brow lamination and tint", "1 hr", "$95"]]],
+  ["Scalp and hair play", [["Hair play, 45 minutes", "45 min", "$95"], ["Hair play, 60 minutes", "1 hr", "$120"], ["Scalp renewal, 45 minutes", "45 min", "$95"]]],
+  ["Removals", [["Gel polish removal", "20 min", "$15"], ["Enhancement removal", "30 min", "from $35"], ["Dip removal", "45 min", "from $35"]]]
+ ],
+ "steps": [
+  ["Pick a service", "Nails, facials, brows or scalp care."],
+  ["Book a time", "Book online. Saturdays are by request."],
+  ["Take your time", "Appointments are never rushed."]
+ ],
+ "good": [
+  "Saturday appointments are limited each month and available by request.",
+  "Certified Russian manicure and structured gel methods."
+ ],
+ "faq": [
+  ["When are you open?", "Tuesday 10am to 5pm, Wednesday and Thursday 9am to 6pm, Friday 9am to 5pm. Saturdays 10am to 2pm by request. Closed Sunday and Monday."],
+  ["Can I book a Saturday?", "Saturday spots are limited each month. Contact the studio to ask about availability."],
+  ["Do you do facials too?", "Yes: house, lymphatic flow, hydrate and renew, dermaplane and nano facials. Prices are on this page."],
+  ["How do I book?", "Online through the booking page, or call (541) 669-0704."]
+ ],
+ "photos": ["1604654894610-df63bc536371", "1515377905703-c4788e51af15", "1632345031435-8727f6897d53", "1757689314932-bec6e9c39e51"],
+ "pal": {"bg": "#FDF2F8", "ink": "#831843", "soft": "#6B4A5E", "line": "#FBCFE8", "brand": "#9D174D", "on": "#FFFFFF", "acc": "#9D174D"},
+ "fonts": ["Playfair+Display:wght@500;600;700", "Inter:wght@400;500;600"],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "Don't question it, just book an appointment!",
+  "a truly wonderful experience.",
+  "Fantastic."
+ ]
+}
