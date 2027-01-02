@@ -1,0 +1,272 @@
+{
+ "tz": "America/New_York",
+ "slug": "prolific-details-jacksonville",
+ "kind": "service",
+ "book_h": null,
+ "name": "Prolific Details",
+ "h1": "Mobile car detailing in Jacksonville",
+ "sub": "Interior, exterior and full details for sedans, SUVs, trucks and minivans, done where your car is parked. Book online.",
+ "cta": [
+  "Book online",
+  "https://prolificdetails.setmore.com/"
+ ],
+ "phone": "+13472624058",
+ "phone_disp": "(347) 262-4058",
+ "sms": false,
+ "email": "prolificdetails07@gmail.com",
+ "instagram": "prolific.details_",
+ "address": "Mobile service in Jacksonville, FL",
+ "area": "Jacksonville",
+ "rating": "5.0",
+ "reviews": "56",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Starting prices from the booking page. The final price depends on the vehicle's condition.",
+ "menu": [
+  [
+   "Premium detail, 1 hr 50 min",
+   [
+    [
+     "Sedan",
+     null,
+     "from $150"
+    ],
+    [
+     "SUV",
+     null,
+     "from $160"
+    ],
+    [
+     "Truck",
+     null,
+     "from $160"
+    ],
+    [
+     "Minivan",
+     null,
+     "from $170"
+    ]
+   ]
+  ],
+  [
+   "Signature detail, 2 hr 30 min",
+   [
+    [
+     "Sedan",
+     null,
+     "from $200"
+    ],
+    [
+     "SUV",
+     null,
+     "from $225"
+    ],
+    [
+     "Truck",
+     null,
+     "from $225"
+    ],
+    [
+     "Minivan",
+     null,
+     "from $250"
+    ]
+   ]
+  ],
+  [
+   "Full elite detail, 3 hr",
+   [
+    [
+     "Sedan",
+     null,
+     "from $300"
+    ],
+    [
+     "SUV",
+     null,
+     "from $340"
+    ],
+    [
+     "Truck",
+     null,
+     "from $340"
+    ],
+    [
+     "Minivan",
+     null,
+     "from $370"
+    ]
+   ]
+  ],
+  [
+   "Interior makeover, 2 hr",
+   [
+    [
+     "Sedan",
+     null,
+     "from $200"
+    ],
+    [
+     "SUV",
+     null,
+     "from $225"
+    ],
+    [
+     "Truck",
+     null,
+     "from $225"
+    ],
+    [
+     "Minivan",
+     null,
+     "from $270"
+    ]
+   ]
+  ],
+  [
+   "Exterior wash and wax, 45 min",
+   [
+    [
+     "Sedan",
+     null,
+     "from $70"
+    ],
+    [
+     "SUV",
+     null,
+     "from $80"
+    ],
+    [
+     "Truck",
+     null,
+     "from $85"
+    ]
+   ]
+  ],
+  [
+   "Add-ons and extras",
+   [
+    [
+     "Excessive pet hair",
+     "20 min",
+     "$30"
+    ],
+    [
+     "Carpet and seat shampoo",
+     "45 min",
+     "$100"
+    ],
+    [
+     "Steam cleaning",
+     "30 min",
+     "$50"
+    ],
+    [
+     "Leather conditioner",
+     "15 min",
+     "$15"
+    ],
+    [
+     "Clay bar",
+     "15 min",
+     "$60"
+    ],
+    [
+     "Golf cart",
+     "30 min",
+     "$60"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Pick a package",
+   "Choose the detail and your vehicle type."
+  ],
+  [
+   "Book a time",
+   "Book online, Monday to Saturday."
+  ],
+  [
+   "We come to you",
+   "Your car is detailed where it's parked."
+  ]
+ ],
+ "good": [
+  "Works Monday to Saturday, 8am to 5pm.",
+  "Golf carts detailed too."
+ ],
+ "faq": [
+  [
+   "Do you come to me?",
+   "Yes. It's a mobile service in Jacksonville."
+  ],
+  [
+   "Why are prices shown as from?",
+   "They are starting prices. The final price depends on the vehicle's condition."
+  ],
+  [
+   "Can you get rid of pet hair?",
+   "Yes, excessive pet hair removal is a $30 add-on."
+  ],
+  [
+   "How do I book?",
+   "Online through the booking page, or call (347) 262-4058."
+  ]
+ ],
+ "photos": [
+  "1780558852670-3f49298ecc1f",
+  "1761312834150-4beefff097a7",
+  "1633014041037-f5446fb4ce99",
+  "1708805282683-50a060eba80f"
+ ],
+ "pal": {
+  "bg": "#FAFAF9",
+  "ink": "#0C0A09",
+  "soft": "#475569",
+  "line": "#D6D3D1",
+  "brand": "#1C1917",
+  "on": "#FFFFFF",
+  "acc": "#A16207"
+ },
+ "fonts": [
+  "Cormorant:wght@500;600;700",
+  "Montserrat:wght@400;500;600"
+ ],
+ "hfont": "Cormorant",
+ "bfont": "Montserrat",
+ "radius": "8px",
+ "quotes": [
+  "Left our car looking brand new, got it down to the smallest detail.",
+  "Extremely efficient while being friendly and helpful.",
+  "She used different equipment for different sections of the vehicle."
+ ]
+}

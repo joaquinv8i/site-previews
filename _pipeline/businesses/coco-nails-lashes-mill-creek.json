@@ -1,0 +1,371 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "coco-nails-lashes-mill-creek",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Coco Nails & Lashes",
+ "h1": "Nail and lash salon on Mill Creek Boulevard, Mill Creek",
+ "sub": "Manicures, pedicures, acrylic, SNS, Gel X, builder gel, lash extensions and waxing. Book online.",
+ "cta": [
+  "Book online",
+  "https://coconailslashes.setmore.com/"
+ ],
+ "phone": "+14257878802",
+ "phone_disp": "(425) 787-8802",
+ "sms": false,
+ "email": "ngocquyen2013vn@gmail.com",
+ "instagram": "coconailsandlashesmc",
+ "address": "16300 Mill Creek Blvd #104, Mill Creek, WA 98012",
+ "area": "Mill Creek, WA",
+ "rating": "4.7",
+ "reviews": "194",
+ "rating_src": "the booking page",
+ "hours": null,
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the salon's booking page. Prices marked from can go up with length or detail.",
+ "menu": [
+  [
+   "Manicures",
+   [
+    [
+     "Classic manicure",
+     null,
+     "$28"
+    ],
+    [
+     "Coco signature manicure",
+     null,
+     "$35"
+    ],
+    [
+     "Shellac manicure",
+     null,
+     "$43"
+    ],
+    [
+     "Polish change, hands",
+     null,
+     "$15"
+    ],
+    [
+     "Gel polish change, hands",
+     null,
+     "$33"
+    ]
+   ]
+  ],
+  [
+   "Pedicures",
+   [
+    [
+     "Classic pedicure",
+     null,
+     "$37, gel $52"
+    ],
+    [
+     "Peppermint pedicure",
+     null,
+     "$45, gel $60"
+    ],
+    [
+     "Signature pedicure",
+     null,
+     "$50, gel $65"
+    ],
+    [
+     "Coco special pedicure",
+     null,
+     "$55, gel $70"
+    ],
+    [
+     "Ultimate pedicure",
+     null,
+     "$65, gel $80"
+    ],
+    [
+     "Polish change, toes",
+     null,
+     "$18"
+    ],
+    [
+     "Gel polish change, toes",
+     null,
+     "$28"
+    ]
+   ]
+  ],
+  [
+   "Enhancements",
+   [
+    [
+     "Acrylic full set with gel",
+     null,
+     "$60"
+    ],
+    [
+     "Acrylic refill",
+     null,
+     "$50"
+    ],
+    [
+     "Ombre full set",
+     null,
+     "$65"
+    ],
+    [
+     "French full set with gel top",
+     null,
+     "$55"
+    ],
+    [
+     "SNS, no tip",
+     null,
+     "$50"
+    ],
+    [
+     "SNS with tip",
+     null,
+     "$60"
+    ],
+    [
+     "SNS French full set",
+     null,
+     "$58"
+    ],
+    [
+     "Gel X",
+     null,
+     "from $60"
+    ],
+    [
+     "Builder gel full set",
+     null,
+     "$65, with tip from $75"
+    ],
+    [
+     "Tap gel",
+     null,
+     "$55"
+    ]
+   ]
+  ],
+  [
+   "Lash extensions",
+   [
+    [
+     "Classic full set",
+     null,
+     "$150"
+    ],
+    [
+     "Classic refill",
+     null,
+     "$75"
+    ],
+    [
+     "Hybrid full set",
+     null,
+     "$160"
+    ],
+    [
+     "Hybrid refill",
+     null,
+     "$80"
+    ],
+    [
+     "Volume full set",
+     null,
+     "$170"
+    ],
+    [
+     "Volume refill",
+     null,
+     "$85"
+    ]
+   ]
+  ],
+  [
+   "Waxing",
+   [
+    [
+     "Eyebrow",
+     null,
+     "$15"
+    ],
+    [
+     "Lip",
+     null,
+     "$10"
+    ],
+    [
+     "Chin",
+     null,
+     "from $15"
+    ],
+    [
+     "Full face",
+     null,
+     "$50"
+    ],
+    [
+     "Underarm",
+     null,
+     "from $30"
+    ],
+    [
+     "Half arm",
+     null,
+     "from $30"
+    ],
+    [
+     "Full arm",
+     null,
+     "from $55"
+    ],
+    [
+     "Half leg",
+     null,
+     "from $50"
+    ],
+    [
+     "Full leg",
+     null,
+     "from $65"
+    ],
+    [
+     "Stomach",
+     null,
+     "$35"
+    ],
+    [
+     "Back",
+     null,
+     "from $55"
+    ],
+    [
+     "Bikini",
+     null,
+     "from $40"
+    ],
+    [
+     "Brazilian",
+     null,
+     "from $60"
+    ]
+   ]
+  ],
+  [
+   "Extras and kids",
+   [
+    [
+     "Nail design",
+     null,
+     "from $7"
+    ],
+    [
+     "French",
+     null,
+     "from $10"
+    ],
+    [
+     "Nail shape",
+     null,
+     "$5"
+    ],
+    [
+     "Long nails",
+     null,
+     "from $5"
+    ],
+    [
+     "Cuticle trim",
+     null,
+     "$10"
+    ],
+    [
+     "Gel removal",
+     null,
+     "$8"
+    ],
+    [
+     "Dip or acrylic removal",
+     null,
+     "$10"
+    ],
+    [
+     "Kids manicure, under 10",
+     null,
+     "$20"
+    ],
+    [
+     "Kids pedicure, under 10",
+     null,
+     "$30"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Pick a service",
+   "Nails, lashes or waxing."
+  ],
+  [
+   "Book a time",
+   "Book online or call the salon."
+  ],
+  [
+   "Come in",
+   "Find the salon at 16300 Mill Creek Blvd, suite 104."
+  ]
+ ],
+ "good": [
+  "Lash extensions in classic, hybrid and volume.",
+  "Kids manicures and pedicures for under 10s."
+ ],
+ "faq": [
+  [
+   "Do you do lash extensions?",
+   "Yes: classic, hybrid and volume full sets and refills. Prices are on this page."
+  ],
+  [
+   "Do you do kids' nails?",
+   "Yes, manicures, pedicures and polish changes for kids under 10."
+  ],
+  [
+   "Do you offer waxing?",
+   "Yes, from brows and lip to full leg and Brazilian."
+  ],
+  [
+   "How do I book?",
+   "Online through the booking page, or call (425) 787-8802."
+  ]
+ ],
+ "photos": [
+  "1610992015762-45dca7fa3a85",
+  "1604654894610-df63bc536371",
+  "1632345031435-8727f6897d53",
+  "1775500835259-d3b3f6d6e2f2"
+ ],
+ "pal": {
+  "bg": "#FDF2F8",
+  "ink": "#831843",
+  "soft": "#6B4A5E",
+  "line": "#FBCFE8",
+  "brand": "#9D174D",
+  "on": "#FFFFFF",
+  "acc": "#9D174D"
+ },
+ "fonts": [
+  "Playfair+Display:wght@500;600;700",
+  "Inter:wght@400;500;600"
+ ],
+ "hfont": "Playfair Display",
+ "bfont": "Inter",
+ "radius": "0",
+ "quotes": [
+  "My nails were absolutely stunning! My nail tech was amazing!",
+  "Hands down, one of the best pedicures I've had in over 5 years.",
+  "Very professional, loved it will definitely be back"
+ ]
+}

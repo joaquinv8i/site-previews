@@ -1,0 +1,205 @@
+{
+ "tz": "America/Los_Angeles",
+ "slug": "alvarenga-detailing-bakersfield",
+ "kind": "service",
+ "book_h": null,
+ "name": "Alvarenga Detailing",
+ "h1": "Mobile car detailing in Bakersfield",
+ "sub": "Silver and gold packages for sedans, SUVs and trucks, plus shampoo, headlights, engine bays and pressure washing. Book online.",
+ "cta": [
+  "Book online",
+  "https://alvarengadetailing.setmore.com/"
+ ],
+ "phone": "+16619326828",
+ "phone_disp": "(661) 932-6828",
+ "sms": false,
+ "email": "alvarengacruz23@gmail.com",
+ "instagram": "alvarenga.detailing",
+ "address": "Mobile service across Bakersfield, CA",
+ "area": "Bakersfield",
+ "rating": "5.0",
+ "reviews": "25",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  [
+   "08:00",
+   "17:00"
+  ],
+  null
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices and times from the booking page.",
+ "menu": [
+  [
+   "Silver package",
+   [
+    [
+     "Sedan",
+     "1 hr",
+     "$55"
+    ],
+    [
+     "SUV",
+     "1 hr",
+     "$75"
+    ],
+    [
+     "Truck",
+     "1 hr",
+     "$85"
+    ]
+   ]
+  ],
+  [
+   "Gold package",
+   [
+    [
+     "Sedan",
+     "2 hr 40 min",
+     "$145"
+    ],
+    [
+     "SUV",
+     "3 hr 10 min",
+     "$155"
+    ],
+    [
+     "Truck",
+     "3 hr 20 min",
+     "$170"
+    ]
+   ]
+  ],
+  [
+   "Interior",
+   [
+    [
+     "Interior detail",
+     "45 min",
+     "$125"
+    ],
+    [
+     "Shampoo seats",
+     "40 min",
+     "$75"
+    ],
+    [
+     "Shampoo carpets",
+     "35 min",
+     "$60"
+    ],
+    [
+     "Shampoo floor mats",
+     "20 min",
+     "$35"
+    ]
+   ]
+  ],
+  [
+   "Extras",
+   [
+    [
+     "Headlight restoration",
+     "25 min",
+     "$50"
+    ],
+    [
+     "Plastic restoration",
+     "20 min",
+     "$50"
+    ],
+    [
+     "Engine bay",
+     "25 min",
+     "$80"
+    ],
+    [
+     "Pressure washing",
+     "1 hr",
+     "$100"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Pick a package",
+   "Silver, gold or a single service."
+  ],
+  [
+   "Book a time",
+   "Book online, Monday to Saturday."
+  ],
+  [
+   "We come to you",
+   "Your car is detailed where it's parked."
+  ]
+ ],
+ "good": [
+  "Locally owned mobile service.",
+  "Works Monday to Saturday, 8am to 5pm."
+ ],
+ "faq": [
+  [
+   "Do you come to me?",
+   "Yes. It's a mobile detailing service in Bakersfield."
+  ],
+  [
+   "What's the difference between silver and gold?",
+   "Gold is the longer, more complete package. Times and prices for each vehicle are listed above."
+  ],
+  [
+   "Do you do pressure washing?",
+   "Yes, pressure washing is $100 for about an hour."
+  ],
+  [
+   "How do I book?",
+   "Online through the booking page, or call (661) 932-6828."
+  ]
+ ],
+ "photos": [
+  "1761312834150-4beefff097a7",
+  "1708805282683-50a060eba80f",
+  "1780558852670-3f49298ecc1f",
+  "1633014041037-f5446fb4ce99"
+ ],
+ "pal": {
+  "bg": "#F0F9FF",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E4ECFC",
+  "brand": "#1D4ED8",
+  "on": "#FFFFFF",
+  "acc": "#B91C1C"
+ },
+ "fonts": [
+  "Poppins:wght@500;600;700",
+  "Open+Sans:wght@400;500;600"
+ ],
+ "hfont": "Poppins",
+ "bfont": "Open Sans",
+ "radius": "8px",
+ "quotes": [
+  "THE BEST CAR DETAIL I HAVE EVER GOTTEN! Never Disappoints!"
+ ]
+}

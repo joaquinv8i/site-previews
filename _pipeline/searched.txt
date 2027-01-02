@@ -816,3 +816,32 @@ site:setmore alterations tailor gmail from Google|New York
 site:setmore hair salon gmail from Google|Minnesota Missouri Illinois
 site:setmore nail salon gmail from Google|New Jersey Massachusetts Connecticut
 site:setmore massage gmail from Google|Washington Nevada Utah
+site:setmore barbershop gmail from Google|Indiana Indianapolis
+site:setmore nail salon gmail from Google|Wisconsin
+site:setmore dog grooming gmail from Google|Ohio Pennsylvania
+site:setmore lash studio gmail from Google|North Carolina Virginia
+site:setmore dog grooming gmail from Google|TX FL GA OH CA AZ NV NC TN VA PA LA AL OK KY AR WA OR CO UT ID MI IL IN WI MO
+site:setmore dog training boarding daycare gmail from Google|US
+site:setmore mobile pet grooming gmail from Google|FL TX US
+site:setmore barbershop gmail from Google|Memphis Nashville Knoxville Chattanooga Clarksville TN
+site:setmore barber gmail from Google|Chicago Elgin Berwyn Joliet Naperville Springfield IL
+site:setmore barbershop gmail from Google|Louisville Lexington KY
+site:setmore barbershop gmail from Google|Minneapolis St Paul Milwaukee Madison Des Moines Omaha Lincoln
+site:setmore barbershop gmail from Google|St Louis Kansas City Wichita Tulsa Oklahoma City Topeka
+site:setmore barbershop gmail from Google|Little Rock Baton Rouge Shreveport Huntsville Montgomery Birmingham New Orleans Jackson MS
+site:setmore hair braiding gmail from Google|MO TN AL LA MS IL WI MN NE IA KS
+site:setmore hair salon gmail from Google|Illinois Wisconsin Minnesota
+site:setmore nail salon gmail from Google|Colorado Denver Aurora Boulder
+site:setmore nails lash massage gmail from Google|Washington Seattle Tacoma Spokane
+site:setmore nails lash massage gmail from Google|Las Vegas Henderson Reno NV
+site:setmore nails lash massage gmail from Google|Portland Salem Eugene OR
+site:setmore nails lash massage gmail from Google|Utah Idaho New Mexico
+site:setmore nails lash massage brow esthetics gmail from Google|MA CT RI NH ME DE WV
+site:setmore nail salon gmail from Google|Charleston Greenville Columbia Myrtle Beach SC
+facebook gmail nail salon|Boise ID Salt Lake City UT Albuquerque NM Providence RI
+site:setmore mobile detailing gmail from Google|OH TX FL GA AZ NV CO TN KY AL NC IN MO KS OK IA VA MD PA NJ CA WA OR MI IL WI MN
+site:setmore alterations tailor gmail from Google|US TX CA IL NY OH FL GA NC
+site:setmore mobile mechanic auto repair gmail from Google|US TX FL OH GA CA AZ NV NC
+site:setmore tattoo gmail from Google|US TX FL CA NY OH
+site:setmore cleaning services gmail from Google|US TX FL NC GA OH MI PA VA TN
+site:setmore photography studio gmail from Google|US

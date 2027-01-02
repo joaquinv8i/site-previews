@@ -1,0 +1,168 @@
+{
+ "tz": "America/Chicago",
+ "slug": "big-leagues-barbershop-milwaukee",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "Big Leagues Barbershop",
+ "h1": "Barbershop on West National Avenue, Milwaukee",
+ "sub": "Fades, tapers, beard work, kids cuts and designs. Open seven days. Book online.",
+ "cta": [
+  "Book online",
+  "https://bigleaguesbarbershop.setmore.com/"
+ ],
+ "phone": "+14142319497",
+ "phone_disp": "(414) 231-9497",
+ "sms": false,
+ "email": "edudesing@live.com",
+ "instagram": "Bigleaguesbarbershop",
+ "address": "1101 W National Ave, Milwaukee, WI 53204",
+ "area": "Milwaukee, WI",
+ "rating": "4.8",
+ "reviews": "157",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "10:00",
+   "19:00"
+  ],
+  [
+   "11:00",
+   "15:00"
+  ]
+ ],
+ "menu_h": "Prices",
+ "menu_intro": "Prices from the shop's booking page.",
+ "menu": [
+  [
+   "Cuts",
+   [
+    [
+     "Regular haircut, all even and lining",
+     null,
+     "$30"
+    ],
+    [
+     "Fade",
+     null,
+     "$35"
+    ],
+    [
+     "Blowout or taper",
+     null,
+     "$40"
+    ],
+    [
+     "Kids haircut, under 10",
+     null,
+     "$30"
+    ]
+   ]
+  ],
+  [
+   "With beard",
+   [
+    [
+     "Fade and beard",
+     null,
+     "$45"
+    ],
+    [
+     "Blowout or taper and beard",
+     null,
+     "$35"
+    ]
+   ]
+  ],
+  [
+   "Extras",
+   [
+    [
+     "Designs",
+     null,
+     "from $10"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Pick a cut",
+   "Fade, taper, regular cut or kids cut."
+  ],
+  [
+   "Book a time",
+   "Book online or call the shop."
+  ],
+  [
+   "Sit down",
+   "Come to 1101 W National Ave."
+  ]
+ ],
+ "good": [
+  "Open seven days: Monday to Saturday 10am to 7pm, Sunday 11am to 3pm.",
+  "Kids cuts for under 10s."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Monday to Saturday 10am to 7pm, Sunday 11am to 3pm."
+  ],
+  [
+   "Do you cut kids' hair?",
+   "Yes, kids haircuts for under 10s are $30."
+  ],
+  [
+   "Do you do designs?",
+   "Yes, designs start at $10."
+  ],
+  [
+   "How do I book?",
+   "Online through the booking page, or call (414) 231-9497."
+  ]
+ ],
+ "photos": [
+  "1503951914875-452162b0f3f1",
+  "1585747860715-2ba37e788b70",
+  "1621605815971-fbc98d665033",
+  "1647140655214-e4a2d914971f"
+ ],
+ "pal": {
+  "bg": "#FEF2F2",
+  "ink": "#7F1D1D",
+  "soft": "#57534E",
+  "line": "#FECACA",
+  "brand": "#B91C1C",
+  "on": "#FFFFFF",
+  "acc": "#B91C1C"
+ },
+ "fonts": [
+  "Bebas+Neue",
+  "Source+Sans+3:wght@400;500;600"
+ ],
+ "hfont": "Bebas Neue",
+ "bfont": "Source Sans 3",
+ "radius": "0",
+ "quotes": [
+  "Tony is an amazing barber! Very professional, friendly, and pays great attention to detail."
+ ]
+}

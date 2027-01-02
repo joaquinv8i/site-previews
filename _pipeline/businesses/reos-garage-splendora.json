@@ -1,0 +1,176 @@
+{
+ "tz": "America/Chicago",
+ "slug": "reos-garage-splendora",
+ "kind": "place",
+ "book_h": "How to book",
+ "name": "REO'S Garage",
+ "h1": "Auto repair shop on Memorial Drive, Splendora",
+ "sub": "Diagnosis, suspension work and towing, Monday to Friday. Book a drop-off online or call the shop.",
+ "cta": [
+  "Book a drop-off",
+  "https://reosgarage.setmore.com/"
+ ],
+ "phone": "+12816221696",
+ "phone_disp": "(281) 622-1696",
+ "sms": false,
+ "email": "reosgarage1776@gmail.com",
+ "instagram": null,
+ "address": "15073 Memorial Dr, Splendora, TX 77372",
+ "area": "Splendora, TX",
+ "rating": "4.8",
+ "reviews": "77",
+ "rating_src": "the booking page",
+ "hours": [
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  [
+   "09:00",
+   "18:00"
+  ],
+  null,
+  null
+ ],
+ "menu_h": "Services",
+ "menu_intro": "From the shop's booking page. Drop-offs are free to book. The base diagnostic fee is $120 if you don't go ahead with a service agreement.",
+ "menu": [
+  [
+   "Drop-off and pickup",
+   [
+    [
+     "Drop off for diagnosis",
+     "20 min",
+     "Free to book"
+    ],
+    [
+     "Drop off for suspension work",
+     "20 min",
+     "Free to book"
+    ],
+    [
+     "Pick up your finished vehicle",
+     "15 min",
+     "Free"
+    ]
+   ]
+  ],
+  [
+   "Towing",
+   [
+    [
+     "Tow in, within 20 miles",
+     "1 hr 30 min",
+     "$150"
+    ],
+    [
+     "Tow in, beyond 20 miles",
+     "2 hr",
+     "$300"
+    ]
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Book a drop-off",
+   "Pick a time online or call the shop."
+  ],
+  [
+   "Get the diagnosis",
+   "The shop checks the vehicle and tells you what it needs."
+  ],
+  [
+   "Pick it up",
+   "Book a pickup time once the work is done."
+  ]
+ ],
+ "good": [
+  "Open Monday to Friday, 9am to 6pm.",
+  "Towing in from inside or outside a 20 mile radius."
+ ],
+ "faq": [
+  [
+   "When are you open?",
+   "Monday to Friday, 9am to 6pm. Closed Saturday and Sunday."
+  ],
+  [
+   "How much is a diagnosis?",
+   "Booking a drop-off is free. The base diagnostic fee is $120 if you don't go ahead with a service agreement."
+  ],
+  [
+   "Can you tow my car in?",
+   "Yes. $150 within 20 miles, $300 beyond that."
+  ],
+  [
+   "How do I book?",
+   "Online through the booking page, or call (281) 622-1696."
+  ]
+ ],
+ "photos": [
+  "1625047509248-ec889cbff17f",
+  "1771340012378-3c86cb649193",
+  "1775590766345-c117265f0c1b"
+ ],
+ "pal": {
+  "bg": "#F0F9FF",
+  "ink": "#0F172A",
+  "soft": "#475569",
+  "line": "#E4ECFC",
+  "brand": "#1D4ED8",
+  "on": "#FFFFFF",
+  "acc": "#B91C1C"
+ },
+ "fonts": [
+  "Poppins:wght@500;600;700",
+  "Open+Sans:wght@400;500;600"
+ ],
+ "hfont": "Poppins",
+ "bfont": "Open Sans",
+ "radius": "0",
+ "quotes": [
+  "Very knowledgeable and professional staff",
+  "They are really nice and do good work.",
+  "Awesome service and rates. Highly recommend."
+ ],
+ "form": {
+  "h": "Ask for a quote",
+  "intro": "Tell the shop about the car. This opens an email to the shop.",
+  "subject": "Quote request",
+  "button": "Send request",
+  "fields": [
+   [
+    "Your name",
+    "text"
+   ],
+   [
+    "Phone",
+    "tel"
+   ],
+   [
+    "Year, make and model",
+    "text"
+   ],
+   [
+    "Mileage",
+    "text"
+   ],
+   [
+    "What's the car doing?",
+    "textarea"
+   ]
+  ]
+ }
+}
